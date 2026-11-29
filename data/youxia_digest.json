@@ -1,76 +1,106 @@
 {
-  "generated_at": "2026-11-28T04:01:00.968228+00:00",
+  "generated_at": "2026-11-29T03:08:33.463256+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-11-28",
-      "article_count": 17,
-      "game_count": 10,
-      "untagged_count": 5,
-      "digest": "Team Cherry公布《空洞骑士：丝之歌》首个大型免费DLC“悲恸之海”将于12月11日上线，引发玩家热议；游侠早报同步报道《影之刃零》推送7GB更新，新增战斗辅助与视角控制选项；此外，GOG限时免费赠送《尸变纪元2》，《绝地求生》官宣12月2日上线5v5“拆弹”模式，YouTube频道则展示了《荒野大镖客2》启用DLSS 5后的非官方测试效果。",
+      "article_count": 40,
+      "game_count": 24,
+      "untagged_count": 10,
+      "digest": "11月28日游戏行业资讯聚焦于《GTA6》的民间移植、剧情剧透及破解风波，以及《空洞骑士：丝之歌》免费DLC定档等重磅动态。此外，《影之刃零》推送更新优化战斗体验，EA《FC27》利用AI重现已故解说员引发争议，多款新作如《世界虚幻管理联盟》与《战锤40K：战争黎明4》公布发售计划或测试信息。",
       "digest_source": "llm",
-      "input_hash": "887561d9145f830f",
+      "input_hash": "47a066cbfaa9a79e",
       "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 5,
+          "summary": "民间开发者将游戏移植至Mac引发关注，男子陪产玩《GTA6》遭网友批评，游戏被破解后大范围传播，制作人透露曾祈祷儿子剧情不泄露。",
+          "summary_source": "llm"
+        },
         {
           "name": "丝之歌",
           "count": 2,
-          "summary": "《丝之歌》「悲恸之海」实机公布！12月11日免费上线；《丝之歌》免费DLC定档！玩家很开心并直言愿意付费。",
-          "summary_source": "rules"
+          "summary": "Team Cherry公布首个大型免费DLC“悲恸之海”实机预告，官方宣布该DLC将于2026年12月11日上线。",
+          "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "全平台推送约7GB版本更新，新增战斗辅助与视角控制选项。",
+          "summary": "游戏推送版本1.0304629更新，新增战斗辅助与视角控制选项，补丁大小约7GB。",
           "summary_source": "llm"
         },
         {
-          "name": "GTA6",
+          "name": "FC27",
           "count": 1,
-          "summary": "民间开发者通过非官方手段将游戏移植至Mac，但帧率表现极低。",
+          "summary": "EA在《EA SPORTS FC 27》中使用AI重建已故解说员莫特森的声音，家属同意并获得付费授权，此举引发争议。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Fate",
+          "count": 1,
+          "summary": "Aniplex与TYPE-MOON公布《Fate/EXTRA Record》第二弹卧藤阵营角色预告，该作计划于2027年1月28日登陆多平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "世界虚幻管理联盟：WPCA",
+          "count": 1,
+          "summary": "KRAFTON与5minlab公布新世界预告，宣布首次封闭测试将于12月16日至22日在PS5和PC举行。",
           "summary_source": "llm"
         },
         {
           "name": "只管拔草",
           "count": 1,
-          "summary": "日本团队C-Chicken开发的解压新作上线Steam，支持6人联机拔除10万株草。",
+          "summary": "日本团队C-Chicken解压新作《只管拔草》上线Steam，支持6人联机，目标拔光10万株草。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭",
+          "count": 1,
+          "summary": "独立开发者keklick1337发布Silent Hill PC项目，可在Windows、Linux、macOS和安卓平台原生运行初代《寂静岭》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "尤卡莱莉与无妄巢穴",
+          "count": 1,
+          "summary": "Playtonic宣布《尤卡莱莉与无妄巢穴》决定版12月15日登陆PS5、Switch 2与PC，但不会登陆Xbox。",
           "summary_source": "llm"
         },
         {
           "name": "尸变纪元2",
           "count": 1,
-          "summary": "GOG平台限时免费赠送该回合制丧尸生存游戏，玩家可永久加入游戏库。",
+          "summary": "GOG平台限时免费赠送回合制丧尸生存游戏《尸变纪元2》，玩家可在11月30日前免费领取。",
           "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 1,
-          "summary": "如龙工作室制作人坂本宽之表示将提供休闲模式和自动回血选项。",
+          "summary": "如龙工作室制作人坂本宽之表示游戏将提供休闲模式和自动回血选项，方便不擅长动作的玩家体验。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪物仙境4",
+          "count": 1,
+          "summary": "制作人白石拓磨接受采访，介绍新怪物名称与造型由总监督堀井雄二最终拍板，并介绍了带宠探索等新玩法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战锤40K：战争黎明4",
+          "count": 1,
+          "summary": "Deep Silver宣布免费涂装演示已在Steam上线，游戏计划12月3日发售。",
           "summary_source": "llm"
         },
         {
           "name": "数码宝贝：阿利西翁",
           "count": 1,
-          "summary": "卡牌手游在183个国家移动端免费上线，预约超45万。",
+          "summary": "卡牌手游《数码宝贝：阿利西翁》在183个国家移动端免费上线，预约超45万。",
           "summary_source": "llm"
         },
         {
           "name": "斯普拉遁3",
           "count": 1,
-          "summary": "推送12.0.1补丁修复蛮颓比赛挑战匹配故障，并公布联机与回放兼容规则。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "绝地求生",
-          "count": 1,
-          "summary": "正式官宣常驻街机模式“拆弹”，将于12月2日上线5v5战术对决。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "荒野大镖客2",
-          "count": 1,
-          "summary": "YouTube频道展示启用DLSS 5神经渲染技术的非官方测试效果。",
+          "summary": "游戏推送12.0.1补丁，修复蛮颓比赛挑战匹配故障，并公布联机与回放版本兼容规则。",
           "summary_source": "llm"
         }
       ]
@@ -801,107 +831,6 @@
           "name": "神力科莎 拉力",
           "count": 1,
           "summary": "505 Games携手 Supernova Games Studios，并与 KUNOS Simulazioni 展开技术合作，正式宣布旗下硬核拉力模拟游戏《神力科莎 拉力》迎来重磅0.7版本更新。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "article_count": 99,
-      "game_count": 20,
-      "untagged_count": 33,
-      "digest": "当日游侠网共发布99条新闻，涉及游戏20款，整体围绕GTA6相关画面与周边内容、极限竞速地平线6获奖情况、Dota2及七日世界等核心游戏动态展开，同时涵盖多款游戏的新版本上线、平台活动及开发产品信息发布，市场关注度集中在热门玩法与游戏竞标信息上。",
-      "digest_source": "llm",
-      "input_hash": "a61f3ffc3b3ff4c4",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 46,
-          "summary": "《GTA6》女主亲子照、地图疑似不全引发关注，同时《GTA6》杰森手机相册藏新细节，露西娅有小孩相关内容持续发酵",
-          "summary_source": "llm"
-        },
-        {
-          "name": "极限竞速：地平线 6",
-          "count": 2,
-          "summary": "《极限竞速：地平线 6》获2026 TGA最佳体育/竞速与无障碍创新双提名，延续开放世界驾驶体验，提供550余款车型，S7赛季新增东京赛道",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Dota2",
-          "count": 1,
-          "summary": "《Dota2》7.42大型更新上线，围绕地图/野怪/英雄机制开展改动，调整范围覆盖英雄属性、金钱经验、地图结构等多维度",
-          "summary_source": "llm"
-        },
-        {
-          "name": "七日世界",
-          "count": 1,
-          "summary": "《七日世界》S5异象「万念共鸣」11月19日开启，天穹巨影下玩家用枪射击音符拼成完美乐章",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光与影：33号远征队",
-          "count": 1,
-          "summary": "《光与影：33号远征队》续作前夕，首席编剧Jennifer Svedberg-Yen分道扬镳，其呼吁行业改善薪酬、医疗和休假等基础保障",
-          "summary_source": "llm"
-        },
-        {
-          "name": "单机游戏开发宝典",
-          "count": 1,
-          "summary": "《单机游戏开发宝典》由IndieLoop开发，公开Steam商店页，是面向游戏创作者的交互式开发题库，涵盖全流程7大科目、3档难度、3000余道考题",
-          "summary_source": "llm"
-        },
-        {
-          "name": "时空悍匪",
-          "count": 1,
-          "summary": "《时空悍匪》11月20日开启 Steam 抢先体验，以时间旅行为核心机制，支持1至4+人联机合作及单人模式，售价58元，首发支持简体中文",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星球大战：绝地3",
-          "count": 1,
-          "summary": "曝近期将公布，前两作或登陆NS2，仅第三部处于开发阶段",
-          "summary_source": "llm"
-        },
-        {
-          "name": "横冲直撞",
-          "count": 1,
-          "summary": "GTA6车辆碰撞系统曝光，高速相撞展现电影化慢动作与金属变形火花，硬核车损影响车辆操控",
-          "summary_source": "llm"
-        },
-        {
-          "name": "珊瑚岛",
-          "count": 1,
-          "summary": "《珊瑚岛》12月7日登陆Switch2，新增孩子成长剧情与1.4版“孩子长大了”更新，支持多人合作",
-          "summary_source": "llm"
-        },
-        {
-          "name": "砍与售",
-          "count": 1,
-          "summary": "《砍与售》确认参展WePlay上海，动作RPG×砍杀类Roguelike与商店经营组合，售后销量突破10.9万份",
-          "summary_source": "llm"
-        },
-        {
-          "name": "空之轨迹the 1st",
-          "count": 1,
-          "summary": "《空之轨迹the 1st》推出1.0.8版更新，登陆Switch和Switch2，Switch2新增画质模式30帧锁定选项",
-          "summary_source": "llm"
-        },
-        {
-          "name": "第一只丧尸",
-          "count": 1,
-          "summary": "《第一只丧尸》定档12月17日，登陆PC与Switch，玩家化身丧尸讨伐东京街区，玩法与剧情已放出",
-          "summary_source": "llm"
-        },
-        {
-          "name": "第五人格",
-          "count": 1,
-          "summary": "《第五人格》第四十六赛季·精华1今日上线，稀世时装及奇珍时装配套服务更新，来自异世界的故事欢迎访客加入",
-          "summary_source": "llm"
-        },
-        {
-          "name": "索尼克赛车 交叉世界",
-          "count": 1,
-          "summary": "“SEGA 黑五大促 Part2”开跑，该作与《女神异闻录３ Reload》加入促销阵容，部分PS5/PS4/Nintendo Switch游戏限时特惠",
           "summary_source": "llm"
         }
       ]

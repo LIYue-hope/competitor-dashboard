@@ -1,100 +1,129 @@
 {
-  "generated_at": "2026-11-28T04:00:03.180993+00:00",
+  "generated_at": "2026-11-29T03:07:18.771779+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-11-28",
-      "article_count": 18,
-      "game_count": 14,
-      "untagged_count": 1,
-      "digest": "今日游戏行业资讯聚焦于《GTA6》非授权移植项目遭下架、BioWare前负责人马克·达拉回顾《龙腾世纪3：审判》与《星球大战：旧共和国》的发售历史，以及《使命召唤》电影启动选角等热点。此外，万代等厂商联合查获137件仿冒周边，Motive工作室开发的《钢铁侠》游戏被推测或亮相TGA。",
+      "date": "2026-11-29",
+      "article_count": 2,
+      "game_count": 2,
+      "untagged_count": 0,
+      "digest": "当日共发布2条新闻，涉及2款游戏，其中侠盗猎车6围绕角色饰演者感谢与玩家评价展开，质量效应则记录EA关停BioWare官网、粉丝抢救历史存档及相关争议情况，整体内容聚焦于游戏宣发反馈、项目调整与粉丝应对，信息呈现围绕游戏运营、热点与应对方式。",
       "digest_source": "llm",
-      "input_hash": "0d9ee35f0e269e9e",
+      "input_hash": "9dfb2d29c0c4491b",
+      "game_digests": [
+        {
+          "name": "侠盗猎车6",
+          "count": 1,
+          "summary": "GTA6露西娅配音演员坦言 饰演角色已近十年时间。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "质量效应：传奇版",
+          "count": 1,
+          "summary": "EA关停BioWare官网 质量效应粉丝自发抢救历史存档。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "article_count": 43,
+      "game_count": 27,
+      "untagged_count": 4,
+      "digest": "3DMGame今日共报道43条资讯，涉及27款游戏。GTA6相关讨论热度最高，玩家恶搞女主形象引发热议，R星回应暂不走出美国，FuturLab团队调侃其洗船任务缺少提示音。此外，Steam生存游戏《未知伤亡》好评率98%，《寂静岭》PC版引擎上线，GOG限时免费赠送《尸变纪元2》，《恶意不息》公布12月17日公测，Moon Studios解释延期原因。",
+      "digest_source": "llm",
+      "input_hash": "178a4ac9774114f4",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 3,
-          "summary": "非授权PC移植项目Leonida遭GitHub下架，其他移植项目仍在推进，网上已出现借PC版之名散布恶意软件的假下载。",
+          "count": 11,
+          "summary": "玩家嫌弃露西亚太丑，恶搞换金发美女形象，称能多赚10亿美元，引发大量讨论。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "未知伤亡",
+          "count": 2,
+          "summary": "Steam生存游戏《未知伤亡》于11月9日发售，好评率高达98%，超5600条评价。",
           "summary_source": "llm"
         },
         {
           "name": "龙腾世纪3：审判",
           "count": 2,
-          "summary": "前BioWare负责人马克·达拉称团队曾承诺随Xbox One首发，但从未按该日期排期，发售日期后来推迟了一年又六周。",
+          "summary": "前BioWare负责人马克·达拉称团队曾为争取EA支持承诺随Xbox One首发，但从未按该日期排期。",
           "summary_source": "llm"
         },
         {
           "name": "使命召唤",
           "count": 1,
-          "summary": "彼得·博格执导的电影已启动选角，影片以《现代战争》世界观为背景，计划于2028年6月30日登陆院线。",
+          "summary": "彼得·博格执导的电影启动选角，导演称可期待普莱斯上尉登场，计划2028年6月30日上映。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "侠盗猎车6",
+          "count": 1,
+          "summary": "R星联合主管罗布·纳尔逊表示，系列始终选择美国作为背景，因为美国是取之不尽的创意宝库。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "冲就完事模拟器2",
+          "count": 1,
+          "summary": "开发团队FuturLab点评GTA6洗船任务，认为船洗得太快且缺少提示音，建议增加更多层污垢。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "奥日",
+          "count": 1,
+          "summary": "《奥日》主创托马斯·马勒认为小团队可借AI工具和沙盒玩法挑战《GTA6》的领先地位。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭",
+          "count": 1,
+          "summary": "独立开发者推出Silent Hill PC项目，新引擎支持在Windows、Linux、macOS和安卓上原生运行。",
           "summary_source": "llm"
         },
         {
           "name": "尤卡莱莉与无妄巢穴",
           "count": 1,
-          "summary": "开发商Playtonic因“技术挑战与成本限制”决定版缺席Xbox Series X/S平台，将于12月15日上线。",
+          "summary": "开发商Playtonic宣布《尤卡莱莉与无妄巢穴：决定版》缺席Xbox Series X/S平台，原因是技术挑战与成本限制。",
           "summary_source": "llm"
         },
         {
           "name": "尸变纪元2",
           "count": 1,
-          "summary": "GOG限时免费赠送该作，拥有账号的PC用户可在11月30日前领取并永久保留，平时售价17.99美元。",
+          "summary": "GOG限时免费赠送《尸变纪元2》，拥有GOG账号的PC用户可在11月30日前领取并永久保留。",
           "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 1,
-          "summary": "如龙工作室负责人横山昌义详解战斗系统，玩家可独立控制主角身体左右两侧进行格挡与反击。",
+          "summary": "如如工作室负责人横山昌义详解《天外奇谭》战斗系统，玩家可独立控制身体左右两侧进行格挡与反击。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "弹丸论破",
+          "count": 1,
+          "summary": "《弹丸论破》系列制作人主张应对游戏直播设置限制，认为这对叙事向游戏不利。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "恶意不息",
+          "count": 1,
+          "summary": "Moon Studios公布12月17日至1月4日公测，测试重做后的24个职业，原定发售日推迟至2027年3月。",
           "summary_source": "llm"
         },
         {
           "name": "星球大战：旧共和国",
           "count": 1,
-          "summary": "马克·达拉称EA收购BioWare主要看中该作，意在挑战《魔兽世界》。",
+          "summary": "达拉称EA收购BioWare主要看中《星球大战：旧共和国》，意在挑战《魔兽世界》。",
           "summary_source": "llm"
         },
         {
-          "name": "暗黑破坏神5",
+          "name": "星球大战：旧共和国武士 重制版",
           "count": 1,
-          "summary": "作者建议死灵法师、亚马逊和吟游诗人等职业回归首发阵容，暴雪承诺提供系列迄今规模最大的首发职业阵容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "机动战士高达",
-          "count": 1,
-          "summary": "万代、史克威尔艾尼克斯和卡普空联合查获137件仿冒周边，店铺经营者被捕，这批周边估值约3100万日元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "漫威1943",
-          "count": 1,
-          "summary": "黑豹演员卡里·佩顿驳斥单键操作传言，称其十分荒谬，并透露游戏制作水准精妙。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "灰烬奥兹",
-          "count": 1,
-          "summary": "开发商宣布首席动画师大卫·O于11月16日突发离世，开发者盼世人看见其创作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "赛博朋克2077",
-          "count": 1,
-          "summary": "前CDPR任务主管表示《女神异闻录5》的手机短信交互设计影响了该作的叙事。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "辛普森：横冲直撞",
-          "count": 1,
-          "summary": "网传Radical Entertainment重制项目遭取消，设计师称即便成品惊艳也难逃行业寒冬。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "钢铁侠",
-          "count": 1,
-          "summary": "外媒推测EA旗下Motive Studio开发的《钢铁侠》可能在本届TGA颁奖典礼上亮相，此前鲜有公开消息。",
+          "summary": "前员工约翰·温斯基回忆《旧共和国武士》开发期间曾连续加班五个月，一周七天每天12小时。",
           "summary_source": "llm"
         }
       ]
@@ -104,99 +133,99 @@
       "article_count": 100,
       "game_count": 58,
       "untagged_count": 17,
-      "digest": "11月27日 3DMGame 共 100 条新闻，涉及 58 款游戏。报道最集中的是《GTA6》（21 条）、《侠盗猎车6》（3 条）、《天外来袭》（2 条）。另有 17 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
+      "digest": "今日游戏行业资讯聚焦于《GTA6》的周边生态与发售预热，玩家通过PlayMyPS5网站远程体验游戏，Kotaku试玩报告揭示了食物互动细节。此外，Gamirror Games发售了像素战棋《天外来袭》，Daedalic宣布《潜渊症》DLC《家园与港湾》将于12月2日推出，11 bit studios公布了《冰汽时代1886》的开发进度。",
+      "digest_source": "llm",
       "input_hash": "c0213274aa737fc2",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 21,
-          "summary": "玩家共享PS5运行《GTA6》！网友可在浏览器免费轮玩；消息称《GTA6》PS5版已有作弊菜单和60帧补丁！非官方PC移植仍在开发；《GTA6》首周直播创两项纪录 观看4.2亿小时、峰值791万人（当天共 21 条）",
-          "summary_source": "rules"
+          "summary": "玩家共享PS5运行《GTA6》！网友可在浏览器免费轮玩，一名玩家上线了PlayMyPS5网站，访客可以免费在浏览器里排队，远程操控网站创建者的PS5，每人每轮最多玩5分钟。",
+          "summary_source": "llm"
         },
         {
           "name": "侠盗猎车6",
           "count": 3,
-          "summary": "《侠盗猎车6》里的食物会逐口变小，试玩作者难觅一顿正餐；贝塞斯达资深开发者称《侠盗猎车6》宛如魔法，或多年难被超越；PS5和Xbox单周销量均超去年同期两倍，回升或与《侠盗猎车6》有关。",
-          "summary_source": "rules"
+          "summary": "《侠盗猎车6》里的食物会逐口变小，试玩作者难觅一顿正餐，Kotaku一名玩家留意到食物随角色一口口吃下去而变小的细节，并发现游戏里的餐饮互动主要围绕手持食物展开。",
+          "summary_source": "llm"
         },
         {
           "name": "天外来袭",
           "count": 2,
-          "summary": "像素战棋《天外来袭》登陆Steam，勇士沿途换位并在终点自动攻击；走位就是进攻！Roguelike策略战棋游戏《天外来袭》今日发售。",
-          "summary_source": "rules"
+          "summary": "像素战棋《天外来袭》登陆Steam，勇士沿途换位并在终点自动攻击，发行商Gamirror Games今日宣布本作在Steam正式发售，操控三名勇士步步为营迎战天外大军。",
+          "summary_source": "llm"
         },
         {
           "name": "恶魔之魂",
           "count": 2,
-          "summary": "《恶魔之魂》PS5版凹槽铠甲可动手办将于2027年7月首次再版！；《恶魔之魂》PS5重制版非官方PC移植更新，4090多处接近60帧。",
-          "summary_source": "rules"
+          "summary": "《恶魔之魂》PS5版凹槽铠甲可动手办将于2027年7月首次再版，Good Smile Company宣布可动人偶「figma フリューテッドアーマー（PS5）」将于2027年7月再版，含税售价为15800日元。",
+          "summary_source": "llm"
         },
         {
           "name": "潜渊症",
           "count": 2,
-          "summary": "《潜渊症》扩展包《家园与港湾》12月2日推出，新增可建前哨站；《潜渊症》“港以为家”DLC将于12.2发布，第三期开发者日志现已上线。",
-          "summary_source": "rules"
+          "summary": "《潜渊症》扩展包《家园与港湾》12月2日推出，新增可建前哨站，发行商Daedalic Entertainment宣布DLC将于12月2日推出，并介绍了“遗族”派系及“奇点反应堆”等新内容。",
+          "summary_source": "llm"
         },
         {
           "name": "EA SPORTS FC 27",
           "count": 1,
-          "summary": "《EA SPORTS FC 27》全平台推出补丁 加强门将近门柱防守。",
-          "summary_source": "rules"
+          "summary": "《EA SPORTS FC 27》全平台推出补丁加强门将近门柱防守，主机端显示的版本号为1.11｜1.000.012，此次更新调整了不同身高球员的身体对抗、门将对近门柱射门的处理。",
+          "summary_source": "llm"
         },
         {
           "name": "GT赛车",
           "count": 1,
-          "summary": "《GT赛车》世界赛决赛选手称参与《GTA6》车辆操控调校三年半。",
-          "summary_source": "rules"
+          "summary": "《GT赛车》世界赛决赛选手称参与《GTA6》车辆操控调校三年半，前GT职业选手Lewis Bentley表示过去三年半一直与Rockstar的物理团队共事，负责改善游戏中车辆开起来的手感。",
+          "summary_source": "llm"
         },
         {
           "name": "Near The Sun",
           "count": 1,
-          "summary": "2D动作冒险《Near The Sun》发售 造访地点与获取情报的顺序会改变剧情。",
-          "summary_source": "rules"
+          "summary": "2D动作冒险《Near The Sun》发售，造访地点与获取情报的顺序会改变剧情，Phoenixx于11月27日在PC平台Steam发售了由Nonlinear开发的单人2D动作冒险游戏。",
+          "summary_source": "llm"
         },
         {
           "name": "Normal Fishing钓了个诡",
           "count": 1,
-          "summary": "《Normal Fishing钓了个诡》入围2026GameMaker Awards最受期待游戏大奖。",
-          "summary_source": "rules"
+          "summary": "《Normal Fishing钓了个诡》入围2026GameMaker Awards最受期待游戏大奖，由英国独立游戏团队The Bworg开发的复古风格恐怖冒险游戏成功入围「最受期待游戏」奖项。",
+          "summary_source": "llm"
         },
         {
           "name": "VAMPIR：血之继承者",
           "count": 1,
-          "summary": "《VAMPIR：血之继承者》首个钻石狂潮服「ONE」开放预约，预计12月9日开服。",
-          "summary_source": "rules"
+          "summary": "《VAMPIR：血之继承者》首个钻石狂潮服「ONE」开放预约，预计12月9日开服，网石集团宣布首个钻石狂潮服务器「ONE」即日起开放事前预约，并将于12月9日正式开放。",
+          "summary_source": "llm"
         },
         {
           "name": "万智牌",
           "count": 1,
-          "summary": "《万智牌》联动《星际迷航》：皮卡德签名卡限量250张，最高挂牌3万美元。",
-          "summary_source": "rules"
+          "summary": "《万智牌》联动《星际迷航》：皮卡德签名卡限量250张，最高挂牌3万美元，限量250张的皮卡德舰长签名卡由帕特里克·斯图尔特亲笔签名，挂牌价最高达到3万美元。",
+          "summary_source": "llm"
         },
         {
           "name": "东北往事",
           "count": 1,
-          "summary": "原作者执导，原版演员回归！游戏版《东北往事》登陆主机平台。",
-          "summary_source": "rules"
+          "summary": "原作者执导，原版演员回归！游戏版《东北往事》登陆主机平台，由孔二狗亲自执导，原班明星阵容回归，真人互动影视作品《东北往事》现已正式登陆Xbox、PlayStation 5和任天堂Switch。",
+          "summary_source": "llm"
         },
         {
           "name": "信的折叠旅途",
           "count": 1,
-          "summary": "一封蜕变的折纸信！《信的折叠旅途》现已登陆主机平台。",
-          "summary_source": "rules"
+          "summary": "一封蜕变的折纸信！《信的折叠旅途》现已登陆主机平台，开发商Space Sauce Studio与发行商Assemble Entertainment宣布游戏登陆PlayStation 5和Nintendo Switch。",
+          "summary_source": "llm"
         },
         {
           "name": "内在之丑",
           "count": 1,
-          "summary": "日式生存恐怖新作《内在之丑》公布！双主角分别侧重潜行解谜与正面迎敌。",
-          "summary_source": "rules"
+          "summary": "日式生存恐怖新作《内在之丑》公布！双主角分别侧重潜行解谜与正面迎敌，游戏以日本为背景，修以潜行解谜为主，驱魔者玲子可以正面迎敌，正在为PC、PS5、Switch 2和Xbox Series X|S开发。",
+          "summary_source": "llm"
         },
         {
           "name": "冰汽时代1886",
           "count": 1,
-          "summary": "11 bit studios公布8个项目进展 《冰汽时代1886》目标2028年上半年发售。",
-          "summary_source": "rules"
+          "summary": "11 bit studios公布8个项目进展《冰汽时代1886》目标2028年上半年发售，采用虚幻引擎5重制的《冰汽时代1886》计划于2027年上半年完成Alpha版，目标是在2028年上半年发售。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -891,107 +920,6 @@
           "name": "卡拉德里乌斯2",
           "count": 1,
           "summary": "主机版延期至2027年1月28日发售，PS5与Switch版已明确该日期，Steam版发售日期仍在调整",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "article_count": 134,
-      "game_count": 54,
-      "untagged_count": 7,
-      "digest": "今日游戏行业资讯聚焦于《GTA6》的硬件模拟测试与媒体评分，以及《红色沙漠》斩获韩国游戏大奖。此外，《007：初露锋芒》因TGA提名引发争议，多款新作如《红铃的恸哭》《纸牌巫：魔女决战》等陆续发售或开启测试，同时《乐高詹姆斯·邦德》传闻重启，行业动态丰富。",
-      "digest_source": "llm",
-      "input_hash": "4f2a36240d77bc0e",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 70,
-          "summary": "GameGPU利用RTX 5090与DLSS 5技术模拟PS5 Pro版画面，在露西亚监狱场景中通过帧生成技术将帧率从30飙升至280FPS。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "机动战士高达",
-          "count": 2,
-          "summary": "BANDAI SPIRITS公布18款高达模型新品，涵盖HG套件及零件，计划于2027年4月至6月发售，多款商品暂用代号。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "红色沙漠",
-          "count": 2,
-          "summary": "Pearl Abyss开发的《红色沙漠》在釜山G-STAR颁奖礼上斩获2026韩国游戏大奖最高奖，相关荣誉共八项。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "红铃的恸哭",
-          "count": 2,
-          "summary": "女性向黑暗奇幻冒险游戏《红铃的恸哭》于11月19日登陆Steam，标准价8140日元，12月3日前享九折优惠。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "纸牌巫：魔女决战",
-          "count": 2,
-          "summary": "美少女卡牌构筑动作游戏《纸牌巫：魔女决战》选择与《GTA6》同日开启Steam抢先体验，融合实时弹反与卡组策略。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "007：初露锋芒",
-          "count": 1,
-          "summary": "主播Asmongold批评《007：初露锋芒》入围TGA年度游戏候选名单，认为其缺乏文化影响力，引发玩家关于游戏质量与提名资格的争论。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Capsule Hotel",
-          "count": 1,
-          "summary": "心理恐怖游戏《Capsule Hotel》公开Steam页面，玩家需在东京下町胶囊旅馆完成四晚夜班，通过行动导向四种不同结局。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA6/",
-          "count": 1,
-          "summary": "《GTA6》在Metacritic收录168篇评测后综合分仍维持在99分，与《塞尔达传说：时之笛》并列成为该站历史最高分。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Gate of Gates",
-          "count": 1,
-          "summary": "Webzen宣布策略塔防新作《Gate of Gates》将于2026年12月在日韩开启PC及移动端封闭测试，招募已启动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Gloomwood",
-          "count": 1,
-          "summary": "New Blood Interactive宣布Arkane前设计师Julien Eveillé加入《幽暗森林》开发团队，计划于年末推出包含“第一国家银行”关卡的大型更新。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "世界摔角娱乐2K26",
-          "count": 1,
-          "summary": "Visual Concepts为《世界摔角娱乐2K26》推出1.021版本更新，修复入场演出、比赛解说及自定义内容中的多项视听与稳定性问题。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "乐高詹姆斯·邦德",
-          "count": 1,
-          "summary": "传闻称曾被取消的《乐高詹姆斯·邦德》游戏项目可能重启，目前开发方与发行方尚未正式确认。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "任天堂明星大乱斗特别版",
-          "count": 1,
-          "summary": "任天堂修正《任天堂明星大乱斗特别版》世界战斗力系统中的非法数据交换及服务器异常数值，并对相关账号进行处理。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 1,
-          "summary": "《使命召唤：现代战争4》DMZ模式据称已调整匹配逻辑，更加重视玩家技术水平，Infinity Ward尚未正式公布此项变化。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "侦探已经死了。",
-          "count": 1,
-          "summary": "太东宣布Switch冒险游戏《侦探已经死了。》将于2027年发售，采用原作者监修的原创剧情，玩家选择与女主角亲密度将影响结局。",
           "summary_source": "llm"
         }
       ]
