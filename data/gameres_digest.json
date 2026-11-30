@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-11-29T03:16:15.290222+00:00",
+  "generated_at": "2026-11-30T03:34:20.019041+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-11-30",
+      "article_count": 9,
+      "game_count": 3,
+      "untagged_count": 6,
+      "digest": "今日游戏行业资讯聚焦于《喵喵工厂》的正式上线与优惠活动，以及《太吾绘卷》制作人关于AI创作的观点分享。此外，硬核生存游戏《未知伤亡》在Steam上线首周取得12.5万份销量，跻身畅销榜前五。",
+      "digest_source": "llm",
+      "input_hash": "866d77822b5b8902",
+      "game_digests": [
+        {
+          "name": "喵喵工厂",
+          "count": 1,
+          "summary": "工业模拟新作《喵喵工厂》现已在Steam正式上线，支持中文配音，主打猫咪承包生产的反差玩法，首周享85折优惠，还可叠加多款捆绑包折上折。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "太吾绘卷",
+          "count": 1,
+          "summary": "《太吾绘卷》制作人茄子表示，用AI做游戏时不应丢掉创作者的灵魂，并探讨了在创意与制作团队缺失的情况下如何进行游戏开发。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "未知伤亡",
+          "count": 1,
+          "summary": "2D洞穴探索硬核生存游戏《未知伤亡》2026年11月登陆Steam，首周销量12.5万份、进入畅销榜前五，此前Demo及愿望单成绩亮眼。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "article_count": 10,
@@ -187,53 +216,6 @@
       "digest_source": "rules",
       "input_hash": "9aae91468ac07c44",
       "game_digests": []
-    },
-    {
-      "date": "2026-11-20",
-      "article_count": 11,
-      "game_count": 6,
-      "untagged_count": 4,
-      "digest": "当日游资网发布11条新闻，涉及6款游戏，整体围绕游戏开发成本、厂商裁员、新作发布与游资动向展开，重点呈现GTA 6相关报道、文明开发商裁员、牛来单机开发及多款新游戏动态，呈现行业开发挑战、更新动向与产品聚焦等多元现象。",
-      "digest_source": "llm",
-      "input_hash": "b181699f73afc44c",
-      "game_digests": [
-        {
-          "name": "GTA 6",
-          "count": 2,
-          "summary": "《GTA6》开发成本超10亿美元，远超独立游戏开发投入，公司余额不足一份《GTA 6》，涉及多家相关独游工作室，新作即将上线。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "文明",
-          "count": 1,
-          "summary": "《文明》《XCOM》开发商Firaxis Games遭母公司Take-Two主导裁员三分之一约60人，工作室负责人Heather Hazen被解职，后续将聚焦核心策略游戏开发。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "牛来",
-          "count": 1,
-          "summary": "靠弹幕游戏年流水13亿的星辰无双投入1亿研发国产科幻单机《时空低语》，该作首曝PV因晦涩引争议，创始人称只求完成游戏不希望作品成《牛来》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "超能战队",
-          "count": 1,
-          "summary": "4399新测产品《超能战队》为接近原型阶段的极简美术风格地牢割草+肉鸽RPG，采用迷雾大陆式摇杆地牢闯关，含远程割草、宝箱肉鸽BD、装备合成升星等玩法，成长体系目标感待完善。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔兽世界：无限",
-          "count": 1,
-          "summary": "《魔兽世界：无限》国服开服同时在线破百万，创系列多项纪录，解析其火爆的多重原因及游戏在内容、玩法等层面的改进方向。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔域",
-          "count": 1,
-          "summary": "《魔域》年终养成福利「世界树：天痕之上」将于2026年12月18日上线，梳理活动日常好礼、战力冲榜奖励、全民庆典福利及常见问题。",
-          "summary_source": "llm"
-        }
-      ]
     }
   ]
 }

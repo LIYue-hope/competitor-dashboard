@@ -1,63 +1,19 @@
 {
-  "generated_at": "2026-11-23T02:58:26.722922+00:00",
-  "week_start": "2026-11-16",
-  "week_end": "2026-11-22",
-  "article_count": 2341,
-  "game_count": 178,
-  "digest": "上周游戏行业资讯总量达2341条，涵盖178款游戏，其中热度最高的当属《GTA6》，相关新闻高达978条，主要围绕玩家在游戏中发送不当照片遭PSN封禁30天、ATM操作繁琐引发吐槽、新增非二元角色引发争议以及频繁崩溃报错CE-108255-1导致索尼与R星相互推诿等话题展开。国产游戏方面，《影之刃零》表现抢眼，凭借获TGA五项提名、与《GTA6》同台竞争年度最佳以及致敬《生化危机》名场面和联动海底捞等动态，收获了45条资讯。此外，网易旗下的《无限大》因Q3研发投入高位而备受关注，预约量达399万；光荣授权的《三国志：王道天下》公测定档12月24日；《伍六七：暗影交锋》则凭借实测手感出色引发讨论；而《星布谷地》在主创访谈中着眼于长期运营规划，预约量达175万。",
+  "generated_at": "2026-11-30T03:35:28.648530+00:00",
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "article_count": 2089,
+  "game_count": 190,
+  "digest": "上周游戏行业资讯总量达2089条，涉及190款游戏，其中《GTA6》以747条资讯领跑综合热度榜，相关视频走红后引发林子祥和叶蒨文确认红馆演唱《敢爱敢做》的热议，同时R星借助Claude技术禁止AI复刻非官方PC版，并透露开发耗时久、持物动画打磨数月等细节。热度榜前十中，《伍六七：暗影交锋》、《无限大》、《镇魂街王者归来》、《星眠》、《拉尼亚》、《三国志：王道天下》、《剑隐侠踪录》等游戏均无具体资讯条数，但预约量分别达到254万、402万、32万、21万、16万、24万和39万。其他重点游戏动态方面，《影之刃零》更新了内存占用优化及相机设置，并修复了高负载卡顿问题，制作人还晒出与角色脸模的合影；《昭和米国物语》则集中发布了发售日、延期至2027年10月28日、已全部开发完成等消息，引发市场关注。",
   "digest_source": "llm",
   "heat_formula": "热度 = 资讯量 30% + 跨源覆盖 15% + 预约量 18% + 社区（周内新增关注/评价/讨论）15% + TapTap 榜单名次 12% + 官方动态 7% + 评测讨论 3%；各项先对数归一（资讯满格 200 条），缺测的维度计 0、不倒扣，满分 100。",
-  "input_hash": "d69bd66565d70fd0",
+  "input_hash": "65b38d96dcbf7796",
   "hot_ranking": [
     {
       "rank": 1,
-      "name": "星布谷地",
-      "heat_score": 51.8,
-      "media_count": 1,
-      "source_count": 1,
-      "reservation_label": "175万",
-      "follow_delta_label": "7万",
-      "best_rank": 2,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": [
-        {
-          "title": "Fami 通《星布谷地》主创访谈：着眼于长期运营规划",
-          "url": "https://mp.weixin.qq.com/s/l6fImBXTE1UR4kUBtUz77A",
-          "source": "游资网",
-          "published_at": "2026-11-16"
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "name": "无限大",
-      "heat_score": 50.5,
-      "media_count": 1,
-      "source_count": 1,
-      "reservation_label": "399万",
-      "follow_delta_label": "4万",
-      "best_rank": 5,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": [
-        {
-          "title": "网易Q3研发投入保持高位：《无限大》《诡影藏锋》等新品加速推进",
-          "url": "https://www.gameres.com/901203641.html",
-          "source": "游资网",
-          "published_at": "2026-11-19"
-        }
-      ]
-    },
-    {
-      "rank": 3,
       "name": "GTA6",
-      "heat_score": 49.3,
-      "media_count": 978,
+      "heat_score": 48.8,
+      "media_count": 747,
       "source_count": 5,
       "reservation_label": null,
       "follow_delta_label": null,
@@ -66,49 +22,57 @@
       "official_count": 0,
       "news": [
         {
-          "title": "《GTA6》4年前泄露场景再现！正式版对比令人意外",
-          "url": "https://www.gamersky.com/news/202611/2250880.shtml",
+          "title": "《GTA6》在印度火成社会现象！发售日集体狂欢",
+          "url": "https://www.gamersky.com/news/202611/2255696.shtml",
           "source": "游民星空",
-          "published_at": "2026-11-22"
+          "published_at": "2026-11-29"
         },
         {
-          "title": "《GTA6》争议不断！玩家担心舆论影响PC销量",
-          "url": "https://www.gamersky.com/news/202611/2250940.shtml",
+          "title": "《GTA6》更新后被质疑画面缩水 博主实测称根本没变",
+          "url": "https://www.gamersky.com/news/202611/2255595.shtml",
           "source": "游民星空",
-          "published_at": "2026-11-22"
+          "published_at": "2026-11-29"
         }
       ]
     },
     {
-      "rank": 4,
-      "name": "三国志：王道天下",
-      "heat_score": 48.7,
-      "media_count": 2,
-      "source_count": 2,
-      "reservation_label": "23万",
-      "follow_delta_label": "2万",
-      "best_rank": 23,
+      "rank": 2,
+      "name": "伍六七：暗影交锋",
+      "heat_score": 42.2,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "254万",
+      "follow_delta_label": "3万",
+      "best_rank": 6,
       "rank_lists": [
         "reserve"
       ],
       "official_count": 0,
-      "news": [
-        {
-          "title": "光荣正版授权！三国SLG沙盘策略旗舰新作《三国志：王道天下》公测定档12月24日",
-          "url": "https://www.gamersky.com/news/202611/2247249.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-16"
-        }
-      ]
+      "news": []
     },
     {
-      "rank": 5,
-      "name": "饥困荒野",
-      "heat_score": 43.1,
+      "rank": 3,
+      "name": "无限大",
+      "heat_score": 41.8,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "256万",
-      "follow_delta_label": "4万",
+      "reservation_label": "402万",
+      "follow_delta_label": "3万",
+      "best_rank": 8,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 4,
+      "name": "镇魂街王者归来",
+      "heat_score": 40.4,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "32万",
+      "follow_delta_label": "3万",
       "best_rank": 4,
       "rank_lists": [
         "reserve"
@@ -117,25 +81,10 @@
       "news": []
     },
     {
-      "rank": 6,
-      "name": "镇魂街王者归来",
-      "heat_score": 38.2,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "29万",
-      "follow_delta_label": "3万",
-      "best_rank": 13,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "name": "影之刃零",
-      "heat_score": 36.7,
-      "media_count": 45,
+      "heat_score": 36.4,
+      "media_count": 43,
       "source_count": 4,
       "reservation_label": null,
       "follow_delta_label": null,
@@ -144,28 +93,58 @@
       "official_count": 0,
       "news": [
         {
-          "title": "曝《影之刃零》Steam销量已达500万份！首月就卖351万",
-          "url": "https://www.gamersky.com/news/202611/2248184.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-17"
+          "title": "《影之刃零》更新缩减内存占用 新增相机设置修复任务",
+          "url": "https://www.3dmgame.com/news/202611/3961567.html",
+          "source": "3DMGame",
+          "published_at": "2026-11-29"
         },
         {
-          "title": "发售20天！超35%玩家通关《影之刃零》",
-          "url": "https://www.gamersky.com/news/202611/2248129.shtml",
+          "title": "《影之刃零》更新利好日本玩家！帮日本人读汉字",
+          "url": "https://www.gamersky.com/news/202611/2254390.shtml",
           "source": "游民星空",
-          "published_at": "2026-11-17"
+          "published_at": "2026-11-29"
         }
       ]
     },
     {
-      "rank": 8,
-      "name": "拉尼亚",
+      "rank": 6,
+      "name": "星眠",
       "heat_score": 35.5,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "14万",
+      "reservation_label": "21万",
       "follow_delta_label": "2万",
-      "best_rank": 18,
+      "best_rank": 20,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 7,
+      "name": "拉尼亚",
+      "heat_score": 35.3,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "16万",
+      "follow_delta_label": "1万",
+      "best_rank": 16,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 8,
+      "name": "三国志：王道天下",
+      "heat_score": 34.3,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "24万",
+      "follow_delta_label": "1万",
+      "best_rank": 22,
       "rank_lists": [
         "reserve"
       ],
@@ -174,40 +153,44 @@
     },
     {
       "rank": 9,
-      "name": "伍六七：暗影交锋",
-      "heat_score": 35.5,
-      "media_count": 1,
-      "source_count": 1,
-      "reservation_label": "251万",
-      "follow_delta_label": null,
-      "best_rank": 10,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": [
-        {
-          "title": "《伍六七：暗影交锋》实测：小鸡岛回来了，这手感比动画还上头！",
-          "url": "https://www.ali213.net/news/html/2026-11/1056219.html",
-          "source": "游侠网",
-          "published_at": "2026-11-22"
-        }
-      ]
-    },
-    {
-      "rank": 10,
-      "name": "星眠",
-      "heat_score": 34.3,
+      "name": "剑隐侠踪录",
+      "heat_score": 31.8,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "19万",
+      "reservation_label": "39万",
       "follow_delta_label": "1万",
-      "best_rank": 21,
+      "best_rank": 35,
       "rank_lists": [
         "reserve"
       ],
       "official_count": 0,
       "news": []
+    },
+    {
+      "rank": 10,
+      "name": "昭和米国物语",
+      "heat_score": 30.3,
+      "media_count": 14,
+      "source_count": 4,
+      "reservation_label": null,
+      "follow_delta_label": null,
+      "best_rank": null,
+      "rank_lists": [],
+      "official_count": 0,
+      "news": [
+        {
+          "title": "《昭和米国物语》再次跳票：2027年10月28日发售、内容已全部完成",
+          "url": "http://www.gamelook.com.cn/2026/11/607274/",
+          "source": "GameLook",
+          "published_at": "2026-11-26"
+        },
+        {
+          "title": "《昭和米国物语》定档2027年!首曝到发售要花6年",
+          "url": "https://www.gamersky.com/news/202611/2253115.shtml",
+          "source": "游民星空",
+          "published_at": "2026-11-25"
+        }
+      ]
     }
   ]
 }

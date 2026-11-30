@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-11-29T03:14:38.163228+00:00",
+  "generated_at": "2026-11-30T03:33:11.142384+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-11-30",
+      "article_count": 7,
+      "game_count": 1,
+      "untagged_count": 6,
+      "digest": "在《GTA 6》引发全球主机与3A市场格局巨变的背景下，行业目光聚焦于下一个能扛起超大跨度、超大体量旗帜的超级作品。索尼对CDPR新作《巫师4》寄予厚望，CDPR更是豪言其将成为下一个《GTA》，索尼已正式押注该作。",
+      "digest_source": "llm",
+      "input_hash": "23be279263cd2f99",
+      "game_digests": [
+        {
+          "name": "巫师4",
+          "count": 1,
+          "summary": "CDPR放出豪言称《巫师4》要成为下一个《GTA》，索尼已正式押注该作。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-11-27",
       "article_count": 6,
@@ -96,7 +113,7 @@
       "article_count": 6,
       "game_count": 0,
       "untagged_count": 6,
-      "digest": "2026-11-24当日游戏行业资讯共发布6条新闻，涉及游戏0款，未指向具体游戏6条，整体呈现信息分散、无明确热点游戏的态势，行业动态层面缺乏针对具体游戏的聚焦内容，相关信息多为泛行业概述，未形成清晰的专项游戏报道脉络。",
+      "digest": "今日 GameLook 共收录 6 条行业资讯，内容主要围绕游戏出海、监管政策及行业趋势展开。其中，多家厂商加速布局海外市场，同时针对未成年人防沉迷及游戏出海合规性的讨论持续升温，行业整体在政策引导下寻求新的发展路径。",
       "digest_source": "llm",
       "input_hash": "a84735eacd73dfe5",
       "game_digests": []
@@ -133,23 +150,6 @@
           "count": 1,
           "summary": "不只有堆版本，什么是同行羡慕不来的《梦幻西游》手游长青生命力？",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "article_count": 7,
-      "game_count": 1,
-      "untagged_count": 6,
-      "digest": "当日共发布 GameLook 新闻 7 条，涉及 1 款游戏，其余多为未指向具体游戏的条目。其中 GTA6 相关报道聚焦其上线与全球销售表现，反映了《GTA6》上市后在全球市场取得显著进展，GameLook 对游戏行业奇迹有专题报道，整体呈现出头部游戏在市场扩张与行业关注突出的情况。",
-      "digest_source": "llm",
-      "input_hash": "abb0fb8b275b1104",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 1,
-          "summary": "《GTA6》首日横扫全球！一个注定无法复制的游戏业奇迹。",
-          "summary_source": "rules"
         }
       ]
     }

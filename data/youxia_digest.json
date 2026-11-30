@@ -1,107 +1,172 @@
 {
-  "generated_at": "2026-11-29T03:08:33.463256+00:00",
+  "generated_at": "2026-11-30T03:29:28.913748+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-11-28",
-      "article_count": 40,
-      "game_count": 24,
-      "untagged_count": 10,
-      "digest": "11月28日游戏行业资讯聚焦于《GTA6》的民间移植、剧情剧透及破解风波，以及《空洞骑士：丝之歌》免费DLC定档等重磅动态。此外，《影之刃零》推送更新优化战斗体验，EA《FC27》利用AI重现已故解说员引发争议，多款新作如《世界虚幻管理联盟》与《战锤40K：战争黎明4》公布发售计划或测试信息。",
+      "date": "2026-11-29",
+      "article_count": 24,
+      "game_count": 9,
+      "untagged_count": 7,
+      "digest": "R星针对《GTA6》的交互打磨、道德系统设计及PS5版更新问题展开多轮回应，引发玩家热议；国产游戏《影之刃零》优化性能并公布脸模合影，《黑神话》制作人冯骥发布8000字长文探讨AI时代议题；EA关停BioWare官网，粉丝抢救历史档案，《愤怒的小鸟》确定12月30日重返大陆。",
       "digest_source": "llm",
-      "input_hash": "47a066cbfaa9a79e",
+      "input_hash": "0f8c19f860b714df",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 5,
-          "summary": "民间开发者将游戏移植至Mac引发关注，男子陪产玩《GTA6》遭网友批评，游戏被破解后大范围传播，制作人透露曾祈祷儿子剧情不泄露。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丝之歌",
-          "count": 2,
-          "summary": "Team Cherry公布首个大型免费DLC“悲恸之海”实机预告，官方宣布该DLC将于2026年12月11日上线。",
+          "count": 8,
+          "summary": "R星动画总监透露团队为每种物品交互制作三套独立动画，并回应道德系统设计初衷及PS5版更新掉帧问题，引发玩家对画质与流畅度的讨论。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "游戏推送版本1.0304629更新，新增战斗辅助与视角控制选项，补丁大小约7GB。",
+          "summary": "游戏推送约7GB更新，重点降低显存与系统内存占用，改善过场动画与雪地区域表现，脸模演员贾雄凯也晒出与主创团队的合影。",
           "summary_source": "llm"
+        },
+        {
+          "name": "大迁离",
+          "count": 1,
+          "summary": "PC配置公布，硬件门槛从1080p/30帧的RTX 2060提升至4K/60帧的RTX 5080。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭3",
+          "count": 1,
+          "summary": "游侠早报提及社区正在公测《寂静岭3》饭制免费终极版。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "愤怒的小鸟",
+          "count": 1,
+          "summary": "经典手游《愤怒的小鸟：经典归来》确定将于2026年12月30日重返中国大陆，由金山世游独家发行并运营。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "瓦里奥",
+          "count": 1,
+          "summary": "Switch 2相关社交帖文被外界解读为暗示新作，引发玩家对经典阵容回归的猜测。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "质量效应",
+          "count": 1,
+          "summary": "EA无预警关停BioWare官网，粉丝发起请愿抢救归档官网历史资料，搭建专属站点留存BioWare的创作遗产。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "超级变色龙",
+          "count": 1,
+          "summary": "DAY1项目首场对局因网络与系统问题被迫中止，整个项目随后取消。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黑神话",
+          "count": 1,
+          "summary": "游戏科学创始人冯骥发布约8000字长文《后AI时代最重要的问题》，探讨人工智能时代游戏开发者面临的挑战与思考。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "article_count": 51,
+      "game_count": 24,
+      "untagged_count": 19,
+      "digest": "11月28日 游侠网 共 51 条新闻，涉及 24 款游戏。报道最集中的是《GTA6》（7 条）、《丝之歌》（2 条）、《影之刃零》（2 条）。另有 19 条未指向具体游戏的行业或平台资讯。另外还有《FC27》（1 条）、《Fate》（1 条）、《世界虚幻管理联盟：WPCA》（1 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "d5da5ef0da99ef91",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 7,
+          "summary": "民间硬核移植《GTA6》至Mac：帧率低至\"幻灯片\"！；《GTA6》制作人剧透：曾祈祷儿子剧情不要提前泄露；男子陪产玩《GTA6》遭网友批评！女方证实是自己提议（当天共 7 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "丝之歌",
+          "count": 2,
+          "summary": "《丝之歌》「悲恸之海」实机公布！12月11日免费上线；《丝之歌》免费DLC定档！玩家很开心并直言愿意付费。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "游侠早报：丝之歌免费DLC定档 《影之刃零》推送更新；《影之刃零》推送更新：新增战斗辅助与视角控制选项。",
+          "summary_source": "rules"
         },
         {
           "name": "FC27",
           "count": 1,
-          "summary": "EA在《EA SPORTS FC 27》中使用AI重建已故解说员莫特森的声音，家属同意并获得付费授权，此举引发争议。",
-          "summary_source": "llm"
+          "summary": "《FC27》用AI重现已故解说莫特森 家属授权仍引争议。",
+          "summary_source": "rules"
         },
         {
           "name": "Fate",
           "count": 1,
-          "summary": "Aniplex与TYPE-MOON公布《Fate/EXTRA Record》第二弹卧藤阵营角色预告，该作计划于2027年1月28日登陆多平台。",
-          "summary_source": "llm"
+          "summary": "《Fate/EXTRA Record》公开第二弹卧藤阵营角色预告。",
+          "summary_source": "rules"
         },
         {
           "name": "世界虚幻管理联盟：WPCA",
           "count": 1,
-          "summary": "KRAFTON与5minlab公布新世界预告，宣布首次封闭测试将于12月16日至22日在PS5和PC举行。",
-          "summary_source": "llm"
+          "summary": "《世界虚幻管理联盟: WPCA》12月16日开启封闭测试。",
+          "summary_source": "rules"
         },
         {
           "name": "只管拔草",
           "count": 1,
-          "summary": "日本团队C-Chicken解压新作《只管拔草》上线Steam，支持6人联机，目标拔光10万株草。",
-          "summary_source": "llm"
+          "summary": "解压游戏《只管拔草》登陆Steam 六人联机拔除10万株草。",
+          "summary_source": "rules"
         },
         {
           "name": "寂静岭",
           "count": 1,
-          "summary": "独立开发者keklick1337发布Silent Hill PC项目，可在Windows、Linux、macOS和安卓平台原生运行初代《寂静岭》。",
-          "summary_source": "llm"
+          "summary": "粉丝自制《寂静岭》PC版引擎！安卓手机也能玩初代。",
+          "summary_source": "rules"
         },
         {
           "name": "尤卡莱莉与无妄巢穴",
           "count": 1,
-          "summary": "Playtonic宣布《尤卡莱莉与无妄巢穴》决定版12月15日登陆PS5、Switch 2与PC，但不会登陆Xbox。",
-          "summary_source": "llm"
+          "summary": "决定版不登Xbox！《尤卡莱莉与无妄巢穴》开发商致歉。",
+          "summary_source": "rules"
         },
         {
           "name": "尸变纪元2",
           "count": 1,
-          "summary": "GOG平台限时免费赠送回合制丧尸生存游戏《尸变纪元2》，玩家可在11月30日前免费领取。",
-          "summary_source": "llm"
+          "summary": "GOG喜加一：丧尸生存游戏《尸变纪元2》 限时免费领。",
+          "summary_source": "rules"
         },
         {
           "name": "异于天堂",
           "count": 1,
-          "summary": "如龙工作室制作人坂本宽之表示游戏将提供休闲模式和自动回血选项，方便不擅长动作的玩家体验。",
-          "summary_source": "llm"
+          "summary": "《异于天堂》制作人访谈：将加休闲模式与自动回血！。",
+          "summary_source": "rules"
         },
         {
           "name": "怪物仙境4",
           "count": 1,
-          "summary": "制作人白石拓磨接受采访，介绍新怪物名称与造型由总监督堀井雄二最终拍板，并介绍了带宠探索等新玩法。",
-          "summary_source": "llm"
+          "summary": "制作人谈《怪物仙境4》：新怪物由堀井雄二最终拍板。",
+          "summary_source": "rules"
         },
         {
           "name": "战锤40K：战争黎明4",
           "count": 1,
-          "summary": "Deep Silver宣布免费涂装演示已在Steam上线，游戏计划12月3日发售。",
-          "summary_source": "llm"
+          "summary": "《战锤40K：战争黎明4》免费涂装演示上线可导入成品。",
+          "summary_source": "rules"
         },
         {
           "name": "数码宝贝：阿利西翁",
           "count": 1,
-          "summary": "卡牌手游《数码宝贝：阿利西翁》在183个国家移动端免费上线，预约超45万。",
-          "summary_source": "llm"
+          "summary": "《数码宝贝：阿利西翁》登陆移动端 183个国家免费上线。",
+          "summary_source": "rules"
         },
         {
           "name": "斯普拉遁3",
           "count": 1,
-          "summary": "游戏推送12.0.1补丁，修复蛮颓比赛挑战匹配故障，并公布联机与回放版本兼容规则。",
-          "summary_source": "llm"
+          "summary": "匹配卡住bug修好了！《斯普拉遁3》12.0.1补丁更新上线。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -730,107 +795,6 @@
           "name": "黑色洛城2",
           "count": 1,
           "summary": "曾精准爆料GTA6的消息源再传《黑色洛城2》传闻，舞台设在旧金山，围绕十二宫杀手，R星暂未官宣。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "article_count": 120,
-      "game_count": 24,
-      "untagged_count": 42,
-      "digest": "今日游戏资讯聚焦于《GTA6》发售后的持续热度，Sensor Tower数据显示其销量突破2450万份，营收预估达23.6亿美元，Xbox云游戏实测也证明了老主机玩家的游玩可行性。此外，多款新作与老游戏迎来发售、更新或特惠，《博德之门3》Mod通过主机审核，《人类一败涂地》登陆Switch 2，《战地6》Steam史低价促销，国产科幻单机《时空低语》发布首支预告。",
-      "digest_source": "llm",
-      "input_hash": "89b064d51e199130",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 54,
-          "summary": "Rockstar Games开放世界大作《GTA6》现已正式发售，Sensor Tower数据显示其销量突破2450万份，预估营收23.6亿美元，Xbox云游戏实测也证明了老主机玩家的游玩可行性。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "博德之门3",
-          "count": 2,
-          "summary": "Good Smile Company旗下Q版可动系列\"粘土人\"再添新员，阿斯塔利翁与夏芮丝两款手办已在Hobby Genki开启预售，单款售价约21美元，拉瑞安新一批12款社区Mod也通过主机审核登陆PS5与Xbox Series X/S。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA7",
-          "count": 1,
-          "summary": "Take-Two首席执行官施特劳斯・泽尔尼克在播客采访中回应了玩家对系列下一部作品《GTA7》的追问，调侃大家目光太长远。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人类一败涂地",
-          "count": 1,
-          "summary": "《人类一败涂地》Switch 2 Edition今日正式上市，滑鼠操控、更高帧率、游戏分享与聊天功能全面解锁，超过30个梦境世界等待玩家体验。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "卧龙2",
-          "count": 1,
-          "summary": "光荣特库摩与Team NINJA近日公开了暗黑三国动作RPG《卧龙2：凤火连天》的「诸葛亮」角色介绍视频。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "哈玛雷特",
-          "count": 1,
-          "summary": "剧情向肉鸽卡牌新作《哈玛雷特》发售仅3天，就在Steam收获“特别好评”，目前114条评测中超半数来自国内玩家，开发者Kim专门学中文录制视频致谢。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "嗜血法医",
-          "count": 1,
-          "summary": "随着《GTA6》正式上线，玩家在罪恶城挖出一处惊悚彩蛋，完整致敬经典美剧《嗜血法医》，玩家找到名为三一公寓的临水楼房，外观和德克斯特在迈阿密的住处几乎一模一样。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "幻世录 重制版",
-          "count": 1,
-          "summary": "经典战棋SRPG《幻世录 重制版》今日宣布即将于今年12月推出免费DLC《残烬之痕》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "战地6",
-          "count": 1,
-          "summary": "EA和Battlefield Studios在Steam开启《战地6》限时折扣，活动持续至12月3日，标准版降价幅度达67%，来到65.34元，为发售以来最低价。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "时空低语",
-          "count": 1,
-          "summary": "国产科幻动作单机《时空低语》放出全球首支预告，项目由濮冠楠带队打造，融合敦煌、墨家等东方文化与世界艺术符号，计划2028年上线。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "旺达与巨像",
-          "count": 1,
-          "summary": "《生化危机》系列创始人三上真司在与《剑星》制作人金亨泰的对谈中表示，自己设计游戏时刻意拒绝在屏幕上堆砌过多信息，更愿意留出让玩家自行想象的空间，盛赞上田文人的《旺达与巨像》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "深渊之印",
-          "count": 1,
-          "summary": "Epic本周送出的游戏是叙事探索类魂游戏《深渊之印》，玩家将扮演新发现的印记守护者，在深渊进行探索和战斗。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "现代战争4",
-          "count": 1,
-          "summary": "2026年10月美国游戏市场总支出为42.4亿美元，同比下滑12%，但《使命召唤：现代战争4》毫无悬念登顶月榜，延续系列19年首发月夺冠神话。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化危机",
-          "count": 1,
-          "summary": "《生化危机》之父三上真司在与《剑星》制作人金亨泰的对谈中抛出惊人言论，他有时希望AI从整个世界上彻底消失，但他同时承认自己正在试验AI工具。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神力科莎 拉力",
-          "count": 1,
-          "summary": "505 Games携手 Supernova Games Studios，并与 KUNOS Simulazioni 展开技术合作，正式宣布旗下硬核拉力模拟游戏《神力科莎 拉力》迎来重磅0.7版本更新。",
           "summary_source": "llm"
         }
       ]

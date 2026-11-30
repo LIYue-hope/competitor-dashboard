@@ -1,47 +1,196 @@
 {
-  "generated_at": "2026-11-29T03:13:30.968306+00:00",
+  "generated_at": "2026-11-30T03:31:56.369725+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-11-29",
-      "article_count": 18,
-      "game_count": 5,
-      "untagged_count": 5,
-      "digest": "2026年11月29日当天，当日游民星空发布新闻18条，涉及游戏5款，其中未指向具体游戏的报道为5条。游戏类动态主要围绕GTA6的发售、性能优化及玩家争议展开，涉及开发商Rockstar North等；堕落之主2官方回应设计理念以尊重玩家时间；寂静岭3发布饭制免费终极版及光追等技术功能；影之刃零出现脸模新照更新；瓦里奥曝新作即将揭晓但相关信息未获官方确认，整体呈现发布与信息更新为主的特点。",
+      "date": "2026-11-30",
+      "article_count": 33,
+      "game_count": 13,
+      "untagged_count": 11,
+      "digest": "今日游戏资讯聚焦于《GTA6》的通关机制、MOD争议及热度讨论，同时《战神：劳菲》延期至2027年引发PC版猜测。此外，《大镖客2》Steam在线人数创新高，黑曜石新《辐射》项目获官方提及，《黑神话：悟空》八戒脸模更新，以及《影之刃零》成人MOD数量突破80个。",
       "digest_source": "llm",
-      "input_hash": "5417b009c772c814",
+      "input_hash": "721f9f92731205a4",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 9,
-          "summary": "《GTA6》跳票原因找到了:官方称大量小细节打磨了数个月；《GTA6》PS5 Pro破解实现4K/120帧 突破性能瓶颈；主播否认85万刀购入《GTA6》房屋原型：因为不太像（当天共 9 条）",
-          "summary_source": "rules"
+          "summary": "玩家发现通关后杰森与露西亚关系数值可能锁定，MOD移除暗角效果引发争议，前暴雪高管批评其恋爱线并建议用MOD删掉。",
+          "summary_source": "llm"
         },
         {
-          "name": "堕落之主2",
-          "count": 1,
-          "summary": "《堕落之主2》官方承诺尊重玩家时间！摒弃陋习 官方回应。",
-          "summary_source": "rules"
+          "name": "战神：劳菲",
+          "count": 2,
+          "summary": "PS5版延期至2027年5月20日，粉丝猜测延期与PC版同步发行有关，但索尼尚未公布相关计划。",
+          "summary_source": "llm"
         },
         {
-          "name": "寂静岭3",
+          "name": "2077",
           "count": 1,
-          "summary": "《寂静岭3》饭制免费终极版发布 光追DLSS等技术全有。",
-          "summary_source": "rules"
+          "summary": "CDPR开发者透露短信设计灵感来自《女神异闻录5》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴6：哨兵",
+          "count": 1,
+          "summary": "陶德·霍华德表示团队每天都会游玩内部版本，全力开发中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堡垒之夜",
+          "count": 1,
+          "summary": "分析师看好《GTA6》在线模式未来营收潜力，认为其有望超过《堡垒之夜》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "大镖客2",
+          "count": 1,
+          "summary": "Steam同时在线峰值达到105,033人，刷新历史纪录。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭f",
+          "count": 1,
+          "summary": "Steam今日史低折扣，价格跌至两位数。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "少前",
+          "count": 1,
+          "summary": "散爆发布《少女前线：蓝蝶契约》新PV，展示大量美少女打枪内容。",
+          "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 1,
-          "summary": "《影之刃零》魂脸模大量新照！合影梁其伟 沐小葵。",
-          "summary_source": "rules"
+          "summary": "PC平台成人MOD数量爆发式增长，目前已累计达到81个。",
+          "summary_source": "llm"
         },
         {
-          "name": "瓦里奥",
+          "name": "死神",
           "count": 1,
-          "summary": "Switch 2再添新作 曝《瓦里奥》新作很快揭晓。",
-          "summary_source": "rules"
+          "summary": "爆料称万代南梦宫正在开发开放世界RPG，计划2028年推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "荒野大镖客：救赎2",
+          "count": 1,
+          "summary": "Steam同时在线人数峰值达到约10.5万人，刷新历史纪录。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "辐射",
+          "count": 1,
+          "summary": "黑曜石新《辐射》项目获官方提及，但细节待公布。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黑神话：悟空",
+          "count": 1,
+          "summary": "八戒人形形态脸模演员胡涛晒出生活近照。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "article_count": 113,
+      "game_count": 23,
+      "untagged_count": 22,
+      "digest": "今日资讯聚焦于《GTA6》的深度解析与《影之刃零》的通关率讨论，前者涉及载具物理系统重写及结局设计争议，后者Steam通关率近45%。此外，《赛博朋克2077》黑五重返Steam榜首，多款大作如《上古卷轴6》、《巫师4》及《女神异闻录6》均有新进展或传闻流出。",
+      "digest_source": "llm",
+      "input_hash": "055600598cbbf29c",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 62,
+          "summary": "外媒大赞游戏细节丰富，载具系统曾彻底重写，结局设计引发玩家关于通关后世界的激烈讨论。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 8,
+          "summary": "Steam上近45%玩家已打通主线，通关率持续上涨，外媒将其评为史上20佳游戏配乐之一。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2077",
+          "count": 1,
+          "summary": "《赛博朋克2077》在促销期重返Steam畅销榜前列，在线人数维持较高水平。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA7",
+          "count": 1,
+          "summary": "首批情报汇总显示开发正在提速，背景设定仍在美国，但Rockstar与Take-Two尚未正式公布该作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Project Rabbit",
+          "count": 1,
+          "summary": "日媒力荐这款韩游，将其定义为暗黑奇幻世界的魂类动作游戏，已公开多人功能但发售日期未定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "陶德·霍华德称开发进展顺利，B社多数开发者正参与制作，团队已确定舞台、主题和故事方向。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "卧龙2",
+          "count": 1,
+          "summary": "开发商Team Ninja表示已使用AI辅助测试与质量保证，旨在提升流程效率。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堕落之主2",
+          "count": 1,
+          "summary": "官方承诺尊重玩家时间，摒弃令人烦躁的设计，强调游戏应让玩家感受到挑战而非消耗耐心。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女神异闻录6",
+          "count": 1,
+          "summary": "系列总监放话希望注入新鲜血液，邀请更多年轻开发者参与未来方向讨论，具体内容未定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭3",
+          "count": 1,
+          "summary": "饭制免费终极版公共测试版上线，支持DX12、光追、DLSS与FSR等技术。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师4",
+          "count": 1,
+          "summary": "总监发布含希里动图的帖文，引发玩家对TGA 2026新预告的猜测，游戏目标在2028年推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异形",
+          "count": 1,
+          "summary": "新作确认异形依旧无法被杀死，玩家只能跑，续作将加入室外区域，具体发售日期未公布。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "我的世界",
+          "count": 1,
+          "summary": "个人开发者Thijs Simonian宣布以1:1真实比例还原地球的“WorldCraft”项目，引发海外热议。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星球大战",
+          "count": 1,
+          "summary": "网传画面疑似来自EA已取消的《星球大战》项目Orca，展示了早期第三人称动作设计。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星际牛仔",
+          "count": 1,
+          "summary": "一批据称来自取消项目的概念图泄露，玩家普遍反应庆幸该作未制作完成。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -148,41 +297,41 @@
     },
     {
       "date": "2026-11-27",
-      "article_count": 130,
-      "game_count": 27,
+      "article_count": 128,
+      "game_count": 26,
       "untagged_count": 38,
-      "digest": "今日游戏资讯聚焦于《GTA6》的防泄露讨论、玩家对自由度的期待及低配硬件的实测挑战，同时《影之刃零》好评率回升引发热议，此外《丝之歌》DLC公布、仁王3登陆Xbox、仙剑4重制实体版官宣以及《全境封锁2》跨平台新赛季上线等动态也备受关注。",
+      "digest": "今日游戏资讯聚焦于《GTA6》的防泄露讨论与硬件性能实测，以及《影之刃零》口碑回升、FGO新作测试开启等动态。此外，《仙剑奇侠传4重制》官宣实体版与发行商，《仁王3》首次登陆Xbox，《空洞骑士：丝之歌》DLC定档，多款游戏更新与发售计划同步公布。",
       "digest_source": "llm",
-      "input_hash": "162acc59c6f4f37f",
+      "input_hash": "6b06e874de8a346b",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 64,
-          "summary": "一位玩家分享在搭载GTX 1650显卡和24GB内存的PC上运行非官方移植版《GTA6》的测试结果，游戏运行时的帧率仅有2 FPS。",
+          "summary": "一位玩家分享了自己在一台配置较低的PC上运行非官方移植版《GTA6》的测试结果，该设备搭载GTX 1650显卡，配备24GB内存，游戏运行时的帧率却仅有2 FPS。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
-          "count": 3,
-          "summary": "有玩家在讨论中呼吁《影之刃零》增加Boss复战模式，或提供能够自由调整配置、磨炼战斗技巧的练兵场。",
+          "count": 2,
+          "summary": "玩家呼吁《影之刃零》加入Boss复战模式，认为这是目前最需要加入的新内容。",
           "summary_source": "llm"
         },
         {
           "name": "007初露锋芒",
           "count": 1,
-          "summary": "《007初露锋芒》角色客串杀手，完成可获海盗套装，任务在12月24日前向游戏拥有者免费开放。",
+          "summary": "《杀手：暗杀世界》上线《007 First Light》角色Bawma相关难寻目标任务，任务在12月24日前向游戏拥有者免费开放，完成可获得带手套的海盗套装。",
           "summary_source": "llm"
         },
         {
           "name": "FGO",
           "count": 1,
-          "summary": "Fahrenheit 213 Inc宣布将同时举办面向PC的两款全新独立游戏《神剑少女战记》与《冥月悸动》的“封闭战斗β测试”。",
+          "summary": "Fahrenheit 213 Inc于今日宣布，将同时举办面向PC的两款全新独立游戏《神剑少女战记》与《冥月悸动》的“封闭战斗β测试”。",
           "summary_source": "llm"
         },
         {
           "name": "GTA",
           "count": 1,
-          "summary": "曾在《GTA5》中饰演迈克尔·德圣塔的演员内德·卢克回应部分玩家对《GTA6》女性主角露西亚的批评，称露西亚是很酷的角色。",
+          "summary": "曾在《GTA5》中饰演迈克尔·德圣塔的演员内德·卢克回应部分玩家对《GTA6》女性主角露西亚的批评，并称露西亚是很酷的角色。",
           "summary_source": "llm"
         },
         {
@@ -194,7 +343,7 @@
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "Team Cherry正式公布了《空洞骑士：丝之歌》首个大型免费DLC“悲恸之海”最新情报，定于12月11日免费上线。",
+          "summary": "Team Cherry正式公布了《空洞骑士：丝之歌》首个大型免费DLC“悲恸之海”最新情报，定档12月11日免费上线。",
           "summary_source": "llm"
         },
         {
@@ -206,7 +355,7 @@
         {
           "name": "仙剑奇侠传4重制",
           "count": 1,
-          "summary": "咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商，官方表示游戏即将与大家相见。",
+          "summary": "咪咕游戏成为《仙剑奇侠传四：重制》实体版独家发行商，游戏即将与玩家见面。",
           "summary_source": "llm"
         },
         {
@@ -218,25 +367,25 @@
         {
           "name": "全境封锁2",
           "count": 1,
-          "summary": "《全境封锁2》全新赛季“锋矛覆灭”现已上线，“白牙”正向华盛顿特区发起进攻，全新传奇难度内容、装备与配装系统改进也将同步登场。",
+          "summary": "《全境封锁2》全新赛季“锋矛覆灭”现已上线，跨平台游戏正式开放，全新传奇难度内容、装备与配装系统改进也将同步登场。",
           "summary_source": "llm"
         },
         {
           "name": "剑星",
           "count": 1,
-          "summary": "Shift Up技术总监李东基分享《剑星》开发复盘，称团队在发售约两年前开启首轮测试，68名测试人员共发现并推动解决549项问题。",
+          "summary": "Shift Up技术总监李东基分享《剑星》开发复盘，团队在发售约两年前开启首轮测试，68名测试人员共发现并推动解决549项问题。",
           "summary_source": "llm"
         },
         {
           "name": "卧龙2：凤火连天",
           "count": 1,
-          "summary": "《卧龙2：凤火连天》新片公布，野心家曹丕登场，游戏预计于2027年3月4日正式发售。",
+          "summary": "《卧龙2：凤火连天》公布新片，野心家曹丕登场，游戏预计于2027年3月4日正式发售。",
           "summary_source": "llm"
         },
         {
           "name": "堕落之主",
           "count": 1,
-          "summary": "《堕落之主》官方发布了最新的2.5.338版本更新公告，重点围绕中文本地化质量、近距离PvP战斗体验、反作弊系统以及游戏稳定性进行了全面优化与修复。",
+          "summary": "《堕落之主》官方发布2.5.338版本更新公告，重点围绕中文本地化质量、近距离PvP战斗体验、反作弊系统以及游戏稳定性进行了全面优化与修复。",
           "summary_source": "llm"
         },
         {
@@ -249,101 +398,101 @@
     },
     {
       "date": "2026-11-26",
-      "article_count": 147,
+      "article_count": 146,
       "game_count": 29,
       "untagged_count": 40,
-      "digest": "11月26日游戏资讯聚焦于R星《GTA6》的持续热度，其直播观看时长破纪录且非官方PC移植引发乱象，同时《影之刃零》公布11月28日重大更新。此外，《美末2》多人MOD卷土重来引发争议，而《寂静岭》新作与《巫师3》重制版均迎来史低折扣或大版本更新。",
+      "digest": "今日游戏资讯以《GTA6》为核心，R星透露关键剧情未公开且担忧泄露，非官方PC移植引发乱象，直播观看破纪录。国产武侠《影之刃零》宣布11月28日更新，并冲击TGA奖项。此外，《美末2》多人MOD卷土重来引发争议，《巫师3》重制版发布超40款MOD，微软《神鬼寓言4》回应DEI争议，多款经典与新作同步更新或发售。",
       "digest_source": "llm",
-      "input_hash": "e6dca60bd5be991a",
+      "input_hash": "bf12ff9309c7e7ad",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 70,
-          "summary": "R星称关键剧情从未计划公开，黑客泄露文件致民间PC移植乱象，直播观看时长破4.2亿小时。",
+          "summary": "R星透露关键剧情未计划公开，非官方PC移植引发乱象，直播观看破纪录。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
-          "count": 5,
-          "summary": "S-GAME宣布11月28日推出约7GB更新，新增日文假名标注功能以辅助日本玩家阅读汉字。",
+          "count": 4,
+          "summary": "官方宣布11月28日发布约7GB更新补丁，并冲击TGA年度最佳奖项。",
           "summary_source": "llm"
         },
         {
           "name": "美末2",
           "count": 3,
-          "summary": "多人MOD制作者借助生成式AI完成开发，索尼虽要求停止但难以彻底阻止其传播，艾比演员家人遭侮辱引发争议。",
+          "summary": "多人MOD卷土重来，开发者称借助AI开发且索尼难以阻止，艾比演员家人遭侮辱引发争议。",
           "summary_source": "llm"
         },
         {
           "name": "寂静岭",
           "count": 2,
-          "summary": "科乐美《寂静岭：小镇陷落》发售仅两月即达新史低，Steam今日开启史低折扣。",
+          "summary": "《寂静岭：小镇陷落》发售两月后再次打折，Steam史低推荐。",
           "summary_source": "llm"
         },
         {
           "name": "巫师3",
           "count": 2,
-          "summary": "官方发布超过40款全新跨平台MOD宣传视频，重制版5.02版本补丁登陆全平台。",
+          "summary": "官方宣布游戏迎来超40款全新跨平台MOD，重制版5.02版本补丁登陆全平台。",
           "summary_source": "llm"
         },
         {
           "name": "神鬼寓言4",
           "count": 2,
-          "summary": "Playground Games表示游戏配音台词超15万句，超过100名英国配音演员参与录制。",
+          "summary": "官方回应DEI争议，称配音台词超15万句，还原现代英国。",
           "summary_source": "llm"
         },
         {
           "name": "Embers of the Uncrowned",
           "count": 1,
-          "summary": "官方YouTube频道公开展示会视频，宣布将于12月4日开启全球测试。",
+          "summary": "将于12月4日开启全球测试。",
           "summary_source": "llm"
         },
         {
           "name": "GTA7",
           "count": 1,
-          "summary": "Take-Two首席执行官Strauss Zelnick回应玩家关于新作发售时间的提问。",
+          "summary": "Take-Two CEO再次回应玩家关于发售时间的提问。",
           "summary_source": "llm"
         },
         {
           "name": "PICROSS S CLIMAX",
           "count": 1,
-          "summary": "系列首款实体版将于12月10日在香港发售，收录1,020道谜题。",
+          "summary": "将于12月10日登陆NS，收录1,020道谜题。",
           "summary_source": "llm"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "官方宣布将于11月28日举办发布会公布扩展内容《Sea of Sorrow》。",
+          "summary": "官宣将于11月28日举办发布会公布扩展内容。",
           "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "光荣特库摩发布天草四郎人物宣传片，系列完全版首次登陆Xbox。",
+          "summary": "新DLC宣传片公开，天草四郎人物宣传片发布。",
           "summary_source": "llm"
         },
         {
           "name": "勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉",
           "count": 1,
-          "summary": "公布最终PV，PC版发售时间比主机版晚一天，国区定价298元。",
+          "summary": "最终PV公开，PC版晚一天发售，国区298元。",
           "summary_source": "llm"
         },
         {
           "name": "地平线6",
           "count": 1,
-          "summary": "开发商Playground Games发布声明回应痛车封禁争议，公布处罚数据并解释审核标准。",
+          "summary": "官方回应痛车封禁争议，公布处罚数据并解释审核标准。",
           "summary_source": "llm"
         },
         {
           "name": "塞尔达传说",
           "count": 1,
-          "summary": "《时之笛 重制版》推送Ver.1.1.2版本更新，官方说明仅提及修复章节无法推进问题。",
+          "summary": "新作速通BUG被封，官方更新未提及BUG调整。",
           "summary_source": "llm"
         },
         {
           "name": "塞尔达传说：时之笛 重制版",
           "count": 1,
-          "summary": "发售后首次更新，官方未在说明中提及BUG相关调整。",
+          "summary": "发售后首次更新，Ver.1.1.2版本推送。",
           "summary_source": "llm"
         }
       ]
@@ -825,107 +974,6 @@
           "name": "赛博朋克2077",
           "count": 1,
           "summary": "演员伊德里斯·艾尔巴表示，如果基努·里维斯出演《赛博朋克2077》真人电影，他愿意加入。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "article_count": 148,
-      "game_count": 26,
-      "untagged_count": 30,
-      "digest": "今日游戏资讯聚焦于《GTA6》的深度测评、角色争议及专辑上线，同时《影之刃零》因红魔手机适配及TGA话题引发关注，任天堂因邓紫棋新歌《任天堂》登上热搜，育碧多款老游戏受诺兰电影带动销量回暖。",
-      "digest_source": "llm",
-      "input_hash": "eb980cb865d81066",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 90,
-          "summary": "IGN实测淋浴与亲密场景可裸体，镜头始终避开正面；佛州小丑劳伦斯·沙利文因形象相似威胁R星索赔千万美元；PS5版被曝频繁闪退，液金散热或为元凶；R星官宣原创专辑上线，网易云QQ音乐均可收听。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 3,
-          "summary": "3D负责人王琛在ArtStation更新斩骑、老冥主沐天邈等角色建模；红魔12 Pro+手机通过PC模拟器成功启动游戏，最高能跑60帧；TGA年度最佳评选中，玩家在完成愿望单任务后有机会获得《GTA6》或《影之刃零》激活码。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "任天堂",
-          "count": 2,
-          "summary": "邓紫棋新歌《任天堂》在零点无预热上线各大音乐平台，引发粉丝热议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA",
-          "count": 1,
-          "summary": "随着《GTA6》发售，玩家涌入游戏体验罪恶都市，有玩家在游戏中苦找露西娅无果。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "《仁王3》与《如龙8》开启新史低促销，使用代金券购买可再减5元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条4：黑旗 记忆重置",
-          "count": 1,
-          "summary": "该作销量远超育碧预期，尽管如此育碧仍宣布将继续裁员。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条：侠隐",
-          "count": 1,
-          "summary": "育碧更新游戏近况，确认其以中国秦朝为背景，登陆移动端，目前尚未推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条：奥德赛",
-          "count": 1,
-          "summary": "受诺兰电影《奥德赛》上映影响，该作销量出现暴涨。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "剑星：血雨",
-          "count": 1,
-          "summary": "新作新片因使用AI被玩家狂喷，金亨泰宣布坚持人工打造。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "卧龙2：凤火连天",
-          "count": 1,
-          "summary": "续作公布，诸葛亮设定曝光，预计于2027年3月4日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "反恐精英2",
-          "count": 1,
-          "summary": "MOUZ在英特尔极限大师赛决赛中以3比0击败The MongolZ，夺得冠军。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说：时之笛 重制版",
-          "count": 1,
-          "summary": "Switch2平台M站评分经历波动后再度回升，重新回到96分。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录6",
-          "count": 1,
-          "summary": "制作人和田和久称开发进展顺利，新作会来的更快，但未说明具体发售日期。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦：风/波",
-          "count": 1,
-          "summary": "知名爆料账号放出消息，新作将迎来历史性改动，主角有望首次拥有跳跃能力。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师",
-          "count": 1,
-          "summary": "Netflix确认《巫师》真人剧最终季列入2027年及以后播出名单，最快2027年播出。",
           "summary_source": "llm"
         }
       ]
