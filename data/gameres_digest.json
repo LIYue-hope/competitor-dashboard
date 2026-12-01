@@ -1,34 +1,99 @@
 {
-  "generated_at": "2026-11-30T03:34:20.019041+00:00",
+  "generated_at": "2026-12-01T11:13:43.549207+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-11-30",
-      "article_count": 9,
-      "game_count": 3,
-      "untagged_count": 6,
-      "digest": "今日游戏行业资讯聚焦于《喵喵工厂》的正式上线与优惠活动，以及《太吾绘卷》制作人关于AI创作的观点分享。此外，硬核生存游戏《未知伤亡》在Steam上线首周取得12.5万份销量，跻身畅销榜前五。",
+      "date": "2026-12-01",
+      "article_count": 8,
+      "game_count": 6,
+      "untagged_count": 2,
+      "digest": "2026年12月1日当天游资网发布8条新闻，涉及6款游戏，重点围绕《CaTHaRSiS》首发8折登陆Steam、游民专访《Rain98》创作理念、橙光古风探案AI影游《京门之下》定档上线、国产标杆《异环》表现亮眼带动厂商利润增长、米哈游《星布谷地》分享项目设计思路及维塔士解析联合开发复杂度等问题展开，整体呈现游戏内容动态多样、涉及领域多元、行业观点探讨丰富的特征。",
       "digest_source": "llm",
-      "input_hash": "866d77822b5b8902",
+      "input_hash": "0159f366bc8a737f",
       "game_digests": [
+        {
+          "name": "CaTHaRSiS",
+          "count": 1,
+          "summary": "沉浸式艺术冒险游戏《CaTHaRSiS》于2026年12月1日登陆Steam，以梵高、莫奈等名家名画打造10个探索世界，开启两周首发8折活动，并亮相INDIE Live Expo特惠环节。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Rain98",
+          "count": 1,
+          "summary": "游民在刚刚结束的Weplay文化展上采访制作团队，了解《Rain98》创作理念，包括游戏总监、美术总监、过场演出总监的职业背景与创作思路。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "京门之下",
+          "count": 1,
+          "summary": "橙光经典古风探案IP改编的《京门之下》定档12月4日上线Steam，该游戏定价29.9元，首发14天享8折，包含探案、多分支剧情及角色感情线。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异环",
+          "count": 1,
+          "summary": "国产“都市开放世界”游戏《异环》1.5版本海内外表现突出，入围TGA2026最佳移动游戏，其自主全球化发行、多端布局模式获验证，带动完美世界游戏利润增长。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星布谷地",
+          "count": 1,
+          "summary": "米哈游《星布谷地》主创团队分享项目立项逻辑、球形世界设计难点、反效率玩法、外观付费商业化及轻社交的设计思路。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "联合开发",
+          "count": 1,
+          "summary": "结合维塔士高级游戏制作人唐萌佳的一线经验，解析全平台游戏开发的复杂度来源，探讨联合开发的模式选择、组织难点与实际效用。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "article_count": 12,
+      "game_count": 6,
+      "untagged_count": 6,
+      "digest": "2026年11月30日，国家新闻出版署公布当月网游审批信息，205款国产网络游戏、7款进口网络游戏版号获批，涉及网易、B站等旗下产品，另有14款游戏变更审批信息；同日多款游戏陆续发布或上线，包括物理模拟合作搬家游戏《一起搬家吧！Carry On Together》上线Steam、工业模拟新作《喵喵工厂》上线Steam、Roguelike策略战棋游戏《天外来袭》正式发售、《太吾绘卷》发布制作理念、2D洞穴生存游戏《未知伤亡》上线并展现亮眼销量。",
+      "digest_source": "llm",
+      "input_hash": "d6fcf551abbdb018",
+      "game_digests": [
+        {
+          "name": "2026年11月",
+          "count": 1,
+          "summary": "205款国产网络游戏、7款进口网络游戏版号获批，含网易、B站等旗下产品，另有14款游戏变更审批信息。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "一起搬家吧！Carry On Together",
+          "count": 1,
+          "summary": "搭把手，别撒手！《一起搬家吧！Carry On Together》现已上线Steam，最多四人合伙接单，为Butiq Games开发、Red Axe Games发行的物理模拟合作搬家游戏，支持单人及最多4人在线合作，含搬运、驾驶、经营玩法，支持简中。",
+          "summary_source": "llm"
+        },
         {
           "name": "喵喵工厂",
           "count": 1,
-          "summary": "工业模拟新作《喵喵工厂》现已在Steam正式上线，支持中文配音，主打猫咪承包生产的反差玩法，首周享85折优惠，还可叠加多款捆绑包折上折。",
+          "summary": "打工猫反向炸厂！《喵喵工厂》Steam正式上线，支持中文配音，主打猫咪承包生产的反差玩法，首周享85折优惠，还可叠加多款捆绑包折上折。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "天外来袭",
+          "count": 1,
+          "summary": "走位就是进攻！Roguelike策略战棋游戏《天外来袭》现已发售，由Hewer's Workshop开发、Gamirror Games发行，核心玩法为移动即攻击，试玩版获100%好评，正式版内容更丰富。",
           "summary_source": "llm"
         },
         {
           "name": "太吾绘卷",
           "count": 1,
-          "summary": "《太吾绘卷》制作人茄子表示，用AI做游戏时不应丢掉创作者的灵魂，并探讨了在创意与制作团队缺失的情况下如何进行游戏开发。",
+          "summary": "《太吾绘卷》制作人茄子：用AI做游戏，别丢掉创作者的灵魂，针对有创意但无制作团队的情况给出创作建议。",
           "summary_source": "llm"
         },
         {
           "name": "未知伤亡",
           "count": 1,
-          "summary": "2D洞穴探索硬核生存游戏《未知伤亡》2026年11月登陆Steam，首周销量12.5万份、进入畅销榜前五，此前Demo及愿望单成绩亮眼。",
+          "summary": "对话《未知伤亡》开发者：我只是想做自己感兴趣的游戏，2D洞穴探索硬核生存游戏《未知伤亡》2026年11月登陆Steam，首周销量12.5万份、进入畅销榜前五，此前Demo及愿望单成绩亮眼。",
           "summary_source": "llm"
         }
       ]
@@ -206,16 +271,6 @@
           "summary_source": "llm"
         }
       ]
-    },
-    {
-      "date": "2026-11-21",
-      "article_count": 1,
-      "game_count": 0,
-      "untagged_count": 1,
-      "digest": "11月21日 游资网 共 1 条新闻，涉及 0 款游戏。另有 1 条未指向具体游戏的行业或平台资讯。当天的内容包括「不妙！前暴雪成员团队10年爬塔大作正撞GTA6首发热玩期」。未指向具体游戏的内容占当天的 100%。",
-      "digest_source": "rules",
-      "input_hash": "9aae91468ac07c44",
-      "game_digests": []
     }
   ]
 }

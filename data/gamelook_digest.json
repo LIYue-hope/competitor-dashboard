@@ -1,23 +1,52 @@
 {
-  "generated_at": "2026-11-30T03:33:11.142384+00:00",
+  "generated_at": "2026-12-01T11:08:53.722469+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-11-30",
-      "article_count": 7,
-      "game_count": 1,
-      "untagged_count": 6,
-      "digest": "在《GTA 6》引发全球主机与3A市场格局巨变的背景下，行业目光聚焦于下一个能扛起超大跨度、超大体量旗帜的超级作品。索尼对CDPR新作《巫师4》寄予厚望，CDPR更是豪言其将成为下一个《GTA》，索尼已正式押注该作。",
+      "date": "2026-12-01",
+      "article_count": 6,
+      "game_count": 2,
+      "untagged_count": 4,
+      "digest": "三消赛道竞争激烈，Royal Match夺冠后引发行业对《糖果传奇》的深度思考；LPL赛区时隔五年重夺S16全球总决赛冠军，随后《英雄联盟电竞经理》宣布停服，走过了4年半的运营历程。",
       "digest_source": "llm",
-      "input_hash": "23be279263cd2f99",
+      "input_hash": "800231a8360792c2",
+      "game_digests": [
+        {
+          "name": "Royal Match",
+          "count": 1,
+          "summary": "三消赛道竞争激烈，Royal Match夺冠后引发行业对《糖果传奇》的深度思考。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "英雄联盟电竞经理",
+          "count": 1,
+          "summary": "LPL赛区时隔五年重夺S16全球总决赛冠军，随后《英雄联盟电竞经理》宣布停服，走过了4年半的运营历程。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "article_count": 9,
+      "game_count": 2,
+      "untagged_count": 7,
+      "digest": "当天 GameLook 共发布 9 条新闻，涉及 2 款游戏，其中巫师4与开放世界各出现一条报道，整体围绕行业对超大体量超级作品的需求及相关游戏运营动态展开，聚焦内容兼具行业格局与具体项目挑战，对游戏发展的趋势与关键项目信息做了梳理。",
+      "digest_source": "llm",
+      "input_hash": "e4f98d9757f82a5f",
       "game_digests": [
         {
           "name": "巫师4",
           "count": 1,
-          "summary": "CDPR放出豪言称《巫师4》要成为下一个《GTA》，索尼已正式押注该作。",
-          "summary_source": "llm"
+          "summary": "CDPR放出“豪言”！《巫师4》要当下一个GTA，索尼欣然押注。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "开放世界",
+          "count": 1,
+          "summary": "制作人直播落泪，玩家集体告别!《开放世界》停服：旅途结束。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -113,7 +142,7 @@
       "article_count": 6,
       "game_count": 0,
       "untagged_count": 6,
-      "digest": "今日 GameLook 共收录 6 条行业资讯，内容主要围绕游戏出海、监管政策及行业趋势展开。其中，多家厂商加速布局海外市场，同时针对未成年人防沉迷及游戏出海合规性的讨论持续升温，行业整体在政策引导下寻求新的发展路径。",
+      "digest": "今日 GameLook 共发布 6 条行业资讯，内容涵盖游戏出海、监管政策、投融资及行业趋势分析，未涉及具体游戏产品的动态报道。当天资讯主要聚焦于中国游戏厂商在海外市场的布局进展、全球监管环境变化对行业的影响，以及资本市场对游戏赛道的关注与动态。",
       "digest_source": "llm",
       "input_hash": "a84735eacd73dfe5",
       "game_digests": []
