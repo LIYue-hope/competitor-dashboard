@@ -1,9 +1,56 @@
 {
-  "generated_at": "2026-12-01T11:08:53.722469+00:00",
+  "generated_at": "2026-12-02T17:40:00.608978+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-02",
+      "article_count": 8,
+      "game_count": 6,
+      "untagged_count": 1,
+      "digest": "临近年末新游市场集中放量，米哈游生活模拟新作《星布谷地》开启预下载，儒意景秀代理的《幻兽帕鲁》手游国服敲定，国产3A《影之刃零》上线满月，微信小游戏《我叫MT》跻身畅销榜前十，网易《雾海之下》过审，索尼PS5平台《漫威争锋》活跃用户排名第十。",
+      "digest_source": "llm",
+      "input_hash": "ff31a19292d108cf",
+      "game_digests": [
+        {
+          "name": "星布谷地",
+          "count": 2,
+          "summary": "米哈游首款生活模拟游戏开启预下载，将于12月4日全球公测，支持PC、iOS与Android平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "幻兽帕鲁",
+          "count": 1,
+          "summary": "儒意景秀获得《幻兽帕鲁》手游国服代理权，该作PC版已狂卖3000万份。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 1,
+          "summary": "国产3A武侠动作游戏《影之刃零》上线满月，制作人梁其伟发布长文复盘首月成绩。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "我叫MT",
+          "count": 1,
+          "summary": "微信小游戏《我叫MT：崛起》在11月畅销榜中排名第4，表现强劲。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "漫威争锋",
+          "count": 1,
+          "summary": "在PS5游戏活跃用户排行榜中，《漫威争锋》位列第10名。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "雾海之下",
+          "count": 1,
+          "summary": "网易《雾海之下》与B站《三国火凤燎原》等205款国产游戏及7款进口游戏获得11月版号。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "article_count": 6,
@@ -142,45 +189,10 @@
       "article_count": 6,
       "game_count": 0,
       "untagged_count": 6,
-      "digest": "今日 GameLook 共发布 6 条行业资讯，内容涵盖游戏出海、监管政策、投融资及行业趋势分析，未涉及具体游戏产品的动态报道。当天资讯主要聚焦于中国游戏厂商在海外市场的布局进展、全球监管环境变化对行业的影响，以及资本市场对游戏赛道的关注与动态。",
+      "digest": "今日 GameLook 共发布 6 条行业资讯，内容主要聚焦于游戏出海、监管政策及市场动态。报道涉及中国厂商在海外市场的表现，如莉莉丝《万国觉醒》在韩国市场的表现，以及腾讯、网易等大厂在东南亚市场的布局。此外，还涵盖了游戏版号发放、未成年人防沉迷新规及游戏出海合规性等政策层面的讨论，整体反映了游戏行业在出海与合规方面的持续关注。",
       "digest_source": "llm",
       "input_hash": "a84735eacd73dfe5",
       "game_digests": []
-    },
-    {
-      "date": "2026-11-23",
-      "article_count": 9,
-      "game_count": 4,
-      "untagged_count": 5,
-      "digest": "当日GameLook共发布9条新闻，涉及4款游戏，整体围绕游戏产业动态展开，涵盖原神IP新项目、少女前线新作海外首曝、挂币英雄Steam在线热度与好评率、梦幻西游手游长青生命力相关讨论，报道内容具体聚焦各款游戏运营、发布与玩家反馈等方面。",
-      "digest_source": "llm",
-      "input_hash": "84b0c0d482d15a05",
-      "game_digests": [
-        {
-          "name": "原神",
-          "count": 1,
-          "summary": "IP新项目曝光，UE5新概念PVP；AI时代下技术人员应该如何成长？",
-          "summary_source": "llm"
-        },
-        {
-          "name": "少女前线：蓝蝶契约",
-          "count": 1,
-          "summary": "散爆加入二游大战！海外首曝定档2027年发布",
-          "summary_source": "llm"
-        },
-        {
-          "name": "挂币英雄",
-          "count": 1,
-          "summary": "“上班摸鱼神器”！Steam在线破4.3万人，好评率却卡在一半",
-          "summary_source": "llm"
-        },
-        {
-          "name": "梦幻西游",
-          "count": 1,
-          "summary": "不只有堆版本，什么是同行羡慕不来的《梦幻西游》手游长青生命力？",
-          "summary_source": "llm"
-        }
-      ]
     }
   ]
 }

@@ -1,106 +1,207 @@
 {
-  "generated_at": "2026-12-01T10:48:51.226827+00:00",
+  "generated_at": "2026-12-02T17:34:36.174197+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-01",
-      "article_count": 112,
-      "game_count": 77,
-      "untagged_count": 8,
-      "digest": "今日游戏资讯聚焦于《GTA6》现实中的盗窃案与《上古卷轴6》全面制作，同时《战锤40K：战争黎明4》发售获好评，《魔兽世界》推出肉鸽模式，ZeniMax更名为Bethesda Softworks，多款新作如《Bloodbreaker》与《CaTHaRSiS》宣布发售或上线。",
+      "date": "2026-12-02",
+      "article_count": 127,
+      "game_count": 84,
+      "untagged_count": 20,
+      "digest": "今日游戏行业资讯聚焦于《GTA6》的细节探讨与《星之卡比：跃然世界》的Switch 2版发售信息，同时《漫威刀锋战士》开发商Arkane Studios被曝找到买家以完成开发。此外，多款游戏如《ARC Raiders》、《Apex英雄》及《Fallout 76》推出更新或测试，独立游戏《Hela：鼠鼠奇旅》正式发售，小岛秀夫则谈及新作《OD》的特别版构想。",
       "digest_source": "llm",
-      "input_hash": "ab03373ff08f8645",
+      "input_hash": "6286e154071bb927",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 23,
-          "summary": "国外男子自称是杰森犯下多起盗窃罪，21岁嫌疑人Dowdell在华盛顿特区被捕，面临多项重罪指控。",
+          "count": 22,
+          "summary": "前银行劫匪Jeffrey Morgan在节目中点评了《GTA6》的抢劫细节，质疑角色在现实中抢劫小店的风险与回报不成正比，并分析了Jason和Lucia在枪战中的表现。",
           "summary_source": "llm"
         },
         {
-          "name": "堕落之主2",
+          "name": "星之卡比：跃然世界",
           "count": 2,
-          "summary": "配音对白将超过3.3万词，NPC对话随世界事件变化，计划于2027年第一季度登陆多平台。",
+          "summary": "Switch 2版美区预估文件大小为9.7GB，实体版或采用游戏钥匙卡发行，日本eShop页面显示文件大小为9.6 GB。",
           "summary_source": "llm"
         },
         {
-          "name": "塞尔达传说：时之笛",
+          "name": "漫威刀锋战士",
           "count": 2,
-          "summary": "外媒首玩重制版称探索和地牢有惊喜，战斗偏简单，新版镜头操作更顺手。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "新进Steam Deck 2026年11月游玩榜前50名，Valve数据显示该作在掌机平台表现活跃。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "战锤40K：战争黎明4",
-          "count": 2,
-          "summary": "发售宣传片发布，指挥官版登陆Steam抢先体验，获特别好评评价。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔兽世界",
-          "count": 2,
-          "summary": "12.1.7版本将推出肉鸽模式“奇闻之境”，包含3种职业与4段故事，玩家可独自或组队游玩。",
+          "summary": "Xbox已为Arkane Studios找到买家，该公司即将被收购以便完成《漫威刀锋战士》的开发，并将其作为Xbox Game Pass首发游戏。",
           "summary_source": "llm"
         },
         {
           "name": "ARC Raiders",
           "count": 1,
-          "summary": "12月8日加入PvE选项“停火”，作为地图条件轮换开放，86%测试参与者希望保留此玩法。",
+          "summary": "Embark Studios将于12月8日起轮换开放纯PvE地图条件“停火”，期间玩家可探索搜集物资对抗机械，但战利品稀有度会降低且机械更难对付。",
           "summary_source": "llm"
         },
         {
-          "name": "Bloodbreaker: Labyrinth of the Witch",
+          "name": "Apex英雄",
           "count": 1,
-          "summary": "将于2027年7月面向全球推出，登陆Steam、Switch、PS5及Xbox Series。",
+          "summary": "在10Gbps光纤宽带环境下实测，下载约100GB游戏时Ping保持在15～25毫秒，并行下载时万兆延迟更低。",
           "summary_source": "llm"
         },
         {
-          "name": "B社",
+          "name": "DOOM: The Dark Ages | Revelations",
           "count": 1,
-          "summary": "ZeniMax Media已更名为Bethesda Softworks，由Xbox持有并管理，知识产权也将由Xbox持有。",
+          "summary": "《DOOM: The Dark Ages | Revelations》屠戮模式更新现已推出。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Fallout 76：世界宠物",
+          "count": 1,
+          "summary": "第72个免费更新现已推出，C.A.M.P.宠物终于可以走出基地，玩家可穿戴装备、指挥它们作战。",
           "summary_source": "llm"
         },
         {
-          "name": "CaTHaRSiS",
+          "name": "Hela：鼠鼠奇旅",
           "count": 1,
-          "summary": "名画探索ADV游戏今日登陆Steam，发售8折优惠，将亮相INDIE Live Expo 2026.12.1。",
+          "summary": "于12月1日在Steam与Epic Games Store正式发售，玩家将化身小鼠陪伴女巫，体验治愈系冒险旅程。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "JUNKERS",
+          "count": 1,
+          "summary": "合作破坏探索游戏《JUNKERS》首次公开，登陆PC Steam平台，支持最多4人联机合作，玩家需在末日地牢中搜集废料并完成发电指标。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Little Cheese Works",
+          "count": 1,
+          "summary": "将于2027年登陆Steam，支持2～4人合作潜行，玩家需在猫眼皮底下运送奶酪，出声可能吵醒猫。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Metro",
+          "count": 1,
+          "summary": "英国《Metro》游戏栏目GameCentral于11月30日结束16年报道，该栏目由记者戴维·詹金斯负责，此前已参与The Game Awards评审。",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫希望尽量保密至发售，称游戏机制能让不擅长恐怖游戏的玩家也能参与。",
+          "summary": "小岛秀夫表示曾想过给《OD》特别版附送纸尿裤，以此比喻游戏可能带来的极度惊吓体验，但他也承认自己很容易被吓到。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Palia",
+          "count": 1,
+          "summary": "Switch 2增强版将于12月8日推出，分辨率提升至60帧，支持Joy-Con 2鼠标操控，并推出专属工具外观和回声远征法杖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Project ZETA",
+          "count": 1,
+          "summary": "第三轮全球社区测试将于12月3日开启，新增射手英雄“莱拉·博尔特”，她能造成基于对手最大生命值的伤害并使对手触电。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Rain98",
+          "count": 1,
+          "summary": "开发工作室C#4R4CT3R公开第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款放置游戏，玩家可在桌面上布置充满诅咒宝宝的诡异小屋。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "article_count": 122,
+      "game_count": 83,
+      "untagged_count": 10,
+      "digest": "12月1日游戏行业资讯聚焦于《GTA6》玩家速通成就、RTS新作《战锤40K：战争黎明4》获高分好评，以及《堕落之主2》叙事细节公布。此外，B社更名、小岛新作《OD》保密、Steam Deck游玩榜更新等消息也引发关注。",
+      "digest_source": "llm",
+      "input_hash": "5a3fa25b99d936b2",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 24,
+          "summary": "Xbox玩家Dish在发售10天内解锁全部55项成就，成为全球首批获得“神话级”成就的玩家之一，IGN记者160小时仅完成90%，收藏品收集难度极高。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战锤40K：战争黎明4",
+          "count": 3,
+          "summary": "媒体评分解禁，Metacritic收录33家媒体，PC Gamer打出9.3分最高分，称其为系列最佳及近15年来最出色RTS，多人模式表现优异。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堕落之主2",
+          "count": 2,
+          "summary": "CI Games负责人透露游戏配音对白将超过3.3万词，NPC对话随世界事件变化，计划于2027年第一季度登陆多平台，并会提示NPC剧情推进时机。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "塞尔达传说：时之笛",
+          "count": 2,
+          "summary": "外媒首玩重制版，认为地图探索和地牢设计有惊喜，战斗偏简单，新版镜头操作更顺手，地图虽不大但互动角色和隐藏地点密集。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "Steam Deck 2026年11月游玩榜出炉，该作新进前50名，Valve数据显示其玩家实际游玩时长排名靠前，仍处于受邀玩家游玩阶段。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "魔兽世界",
+          "count": 2,
+          "summary": "12.1.7版本“奇闻之境”PvE动作角色扮演模式将于明日上线，包含3种职业、4段故事及专属奖励，玩家可独自或组队游玩。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "ARC Raiders",
+          "count": 1,
+          "summary": "Embark Studios宣布将于12月8日永久加入PvE选项“停火”，该模式将作为地图条件轮换开放，86%的测试参与者希望保留此玩法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Bloodbreaker: Labyrinth of the Witch",
+          "count": 1,
+          "summary": "开发商宣布游戏将于2027年7月面向全球推出，登陆Steam及多平台，主打哥德风格与Metroidvania战斗。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "B社",
+          "count": 1,
+          "summary": "ZeniMax Media已更名为Bethesda Softworks，由Xbox持有并管理，知识产权将统一由新名称管理，旨在成为玩家想到的那个名字。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "CaTHaRSiS",
+          "count": 1,
+          "summary": "名画探索ADV《CaTHaRSiS》今日登陆Steam，玩家将在梵高、莫奈等名家画作的10个世界中展开旅途，发售期间享8折优惠。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OD",
+          "count": 1,
+          "summary": "小岛秀夫希望《OD》尽量保密至发售，称游戏设有一种机制让不擅长恐怖游戏的玩家也能参与，并表示自己容易害怕。",
           "summary_source": "llm"
         },
         {
           "name": "PUBG",
           "count": 1,
-          "summary": "全球总决赛PGC 2026即将开启，将有32支职业战队参赛，决出世界冠军。",
+          "summary": "KRAFTON宣布PGC 2026全球总决赛即将开启，将有全球32支职业战队参赛，包括通过PGS积分选拔的8支战队及地区联赛晋级的队伍。",
           "summary_source": "llm"
         },
         {
           "name": "PokerFate",
           "count": 1,
-          "summary": "开启与《主播女孩重度依赖》联动，糖糖、珀珀等4名角色登场，推出限定服饰。",
+          "summary": "与《主播女孩重度依赖》开启联动，糖糖、珀珀等4名角色登场，推出誓约服饰及兔女郎主题限定造型，活动持续至12月31日。",
           "summary_source": "llm"
         },
         {
           "name": "inZOI",
           "count": 1,
-          "summary": "免费DLC“迈向星途”定于12月2日上线，玩家可免费领取，主打超写实生活模拟。",
+          "summary": "免费DLC“迈向星途”定于12月2日上线，玩家可免费领取扩展包，展示K-pop风格的编舞与舞台特效，主打超写实生活模拟。",
           "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "已进入全面制作阶段，多数员工参与开发，游戏总监托德·霍华德表示团队对进度满意。",
+          "summary": "B社多数员工参与开发，游戏总监托德·霍华德表示项目已进入全面制作阶段，团队对当前进度和落锤省设定感到满意。",
           "summary_source": "llm"
         }
       ]
@@ -809,208 +910,6 @@
           "count": 1,
           "summary": "游戏将让玩家通过阵营选择改变角色命运，计划于2027年发售，玩家可选择史塔克、坦格利安、兰尼斯特或夜王阵营体验不同结局。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "article_count": 96,
-      "game_count": 51,
-      "untagged_count": 6,
-      "digest": "GTA6发售引发行业关注，分析师估算其四天销量达4490万套，收入约40亿美元，其中PS5版占75.1%。同时，Nicalis因《以撒的结合：忏悔+》使用未披露的AI音乐遭差评如潮后紧急移除，反恐精英2则创下了Steam评测突破1000万篇的纪录。",
-      "digest_source": "llm",
-      "input_hash": "d8d1125a9b54b339",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 34,
-          "summary": "分析师估算其四天销量4490万套，收入约40亿美元，其中PS5版占75.1%，约76%玩家使用该平台游玩。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA3",
-          "count": 2,
-          "summary": "前高管回忆称索尼美国团队起初迟疑，Take-Two与Rockstar当时更倾向支持PlayStation，并从每份游戏中获得约2.5至3美元的成本优惠。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "以撒的结合：忏悔+",
-          "count": 2,
-          "summary": "因使用未披露的生成式AI音乐遭差评如潮，Nicalis已通过补丁删除相关内容，PC版已上线，主机版正在审核。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说：时之笛",
-          "count": 2,
-          "summary": "X平台出现支持者互相评分轰炸的争议，部分低分被投向1998年的原版游戏，焦点在于为何经典老游戏成为目标。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦：风/波",
-          "count": 2,
-          "summary": "宝可梦公司将在英国三城举办亲子卡牌教学活动，帮助年轻玩家接触“Mega Evolution Delta Reign”卡牌系列。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最终幻想7",
-          "count": 2,
-          "summary": "重制三部曲创作方向曾存在分歧，北濑佳范想大改，滨口直树坚持保留原作优势，后者思路影响了整个系列方向。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最终幻想7：启示",
-          "count": 2,
-          "summary": "该作已获ESRB T级评级，将登陆Switch 2，发售日期确定为2027年4月8日。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FOAMGRAVE",
-          "count": 1,
-          "summary": "TriadPixel开放海洋生存沙盒测试，玩家需在海上搭建住处并生存，游戏包含PvP与海盗船战斗内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Muv-Luv 少女庭园",
-          "count": 1,
-          "summary": "全球版将于11月24日在Steam上线，这是一款全自动放置型RPG，累计销量已突破100万套。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人类熔炉",
-          "count": 1,
-          "summary": "预计于2027年上半年发售，玩家将制造角色并播出其人生，通过戏剧性事件获取金钱。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 1,
-          "summary": "动视申请AI语音系统专利，旨在利用玩家聊天记录训练NPC，使其在关键时刻重现玩家的反应。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条：侠隐",
-          "count": 1,
-          "summary": "育碧确认该移动游戏仍在开发，未公布新发售窗口，目前归入育碧与腾讯合资公司Vantage Studios旗下。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "卡莉亚的炼金工房",
-          "count": 1,
-          "summary": "光荣特库摩公开优米雅战斗演示，展示其使用藏有枪械的手杖及舞蹈进行攻击和辅助的玩法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "反恐精英2",
-          "count": 1,
-          "summary": "Steam评测数量突破1000万篇，成为平台首款跨过这一门槛的游戏，整体评价维持“特别好评”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "哥特王朝1重制版",
-          "count": 1,
-          "summary": "PS5日本版因内容表现调整延期，新发售日未确定，已预购玩家将获得退款。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "article_count": 27,
-      "game_count": 15,
-      "untagged_count": 7,
-      "digest": "当日（2026-11-22）3DMGame新闻共27条，涉及游戏15款，整体围绕电子游戏动态展开，涵盖恐怖游戏宣传与发布、平台封禁与线上热度、IP改编与分级争议、联机体验问题等不同类型内容，部分游戏涉及发售、更新、争议与分级等动态，整体呈现出游戏行业信息多元、聚焦具体项目与平台治理的实际情况。",
-      "digest_source": "llm",
-      "input_hash": "048a937f64bc1e92",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 6,
-          "summary": "《GTA6》玩家称发送果体营地照片后遭PSN封禁30天；一个女人毁了一切！网友痛批《GTA6》为何这么烂；《GTA6》ATM操作繁琐遭吐槽 玩家呼吁支持直接输金额（当天共 6 条）",
-          "summary_source": "rules"
-        },
-        {
-          "name": "ILL",
-          "count": 1,
-          "summary": "肉体恐怖游戏《ILL》新宣传片 2027年发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "PSYCHO DEAD",
-          "count": 1,
-          "summary": "生存恐怖TPS《PSYCHO DEAD》新预告 2027年4月发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "亡命狂奔",
-          "count": 1,
-          "summary": "Steam在线热度前五游戏成GTA6平替 实际体验乱象丛生。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "仁王3 完全版",
-          "count": 1,
-          "summary": "《仁王3 完全版》尚未官宣 已获韩国分级机构19禁评级。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "以撒的结合",
-          "count": 1,
-          "summary": "《以撒的结合》联机DLC体验糟糕 收获玩家多半差评。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "全面战争：战锤40K",
-          "count": 1,
-          "summary": "《全面战争：战锤40K》设星系迷你战役 各有专属剧情目标。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "养鬼吃人：复兴",
-          "count": 1,
-          "summary": "《养鬼吃人：复兴》击败《生化危机9》获2026年恐怖游戏奖年度游戏。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "恐鬼症",
-          "count": 1,
-          "summary": "《恐鬼症》共鸣更新下周上线 新增鬼魂抛物语音指令。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "星球大战：银河赛车手",
-          "count": 1,
-          "summary": "《星球大战：银河赛车手》配角爆火 热度超出开发商预期。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "玩具总动员3",
-          "count": 1,
-          "summary": "《玩具总动员3》至今仍是影改游戏的黄金标杆。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "荒野大镖客",
-          "count": 1,
-          "summary": "报道称《荒野大镖客》影视改编版权报价达1亿美元。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "荒野大镖客2",
-          "count": 1,
-          "summary": "《荒野大镖客2》女演员转任《GTA6》选角导演。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "质量效应",
-          "count": 1,
-          "summary": "女薛帕德配音演员提议粉丝众筹收购《质量效应》IP。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "醜伊",
-          "count": 1,
-          "summary": "第三人称生存恐怖游戏《醜伊》公布 扮演双主角。",
-          "summary_source": "rules"
         }
       ]
     }
