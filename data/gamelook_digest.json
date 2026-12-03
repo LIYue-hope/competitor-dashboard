@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-02T17:40:00.608978+00:00",
+  "generated_at": "2026-12-03T21:43:14.091463+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-03",
+      "article_count": 7,
+      "game_count": 2,
+      "untagged_count": 5,
+      "digest": "2026年12月3日，GameLook共发布7条资讯，聚焦于TGA玩家之声投票及二次元游戏市场动态。当日报道涉及《影之刃零》入围TGA提名及《蓝色星原》公测破亿等具体事件，未指向具体游戏的资讯占多数。",
+      "digest_source": "llm",
+      "input_hash": "c6f23604b3cb9a2e",
+      "game_digests": [
+        {
+          "name": "影之刃零",
+          "count": 1,
+          "summary": "TGA玩家之声首轮提名公布，该作成功入围30款候选名单，与《原神》《鸣潮》等作品一同进入全球玩家投票环节。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "蓝色星原",
+          "count": 1,
+          "summary": "蛮啾《蓝色星原：旅谣》公测首周收入破亿，其中PC端收入占比超过65%，标志着二游市场正式进入以PC为主导的新周期。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "article_count": 8,
@@ -183,16 +206,6 @@
           "summary_source": "llm"
         }
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "article_count": 6,
-      "game_count": 0,
-      "untagged_count": 6,
-      "digest": "今日 GameLook 共发布 6 条行业资讯，内容主要聚焦于游戏出海、监管政策及市场动态。报道涉及中国厂商在海外市场的表现，如莉莉丝《万国觉醒》在韩国市场的表现，以及腾讯、网易等大厂在东南亚市场的布局。此外，还涵盖了游戏版号发放、未成年人防沉迷新规及游戏出海合规性等政策层面的讨论，整体反映了游戏行业在出海与合规方面的持续关注。",
-      "digest_source": "llm",
-      "input_hash": "a84735eacd73dfe5",
-      "game_digests": []
     }
   ]
 }

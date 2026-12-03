@@ -1,106 +1,207 @@
 {
-  "generated_at": "2026-12-02T17:36:12.252522+00:00",
+  "generated_at": "2026-12-03T21:42:41.468086+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-02",
-      "article_count": 91,
+      "date": "2026-12-03",
+      "article_count": 97,
       "game_count": 50,
-      "untagged_count": 17,
-      "digest": "今日游戏资讯聚焦于《GTA6》的发售热度与后续补丁计划，以及《星之卡比：跃然世界》与《地铁2039》等新作的发售档期公布。此外，小岛秀夫新作《OD》的恐怖程度引发讨论，《漫威刀锋战士》面临工作室变动传闻，而《赛博朋克2077》凭借折扣重返Steam周销榜榜首。",
+      "untagged_count": 24,
+      "digest": "12月3日游戏行业资讯聚焦于《GTA6》盗版压缩包流出、PS5通关人数及细节更新，以及《腐烂国度3》定档2027年3月2日开启抢先体验等重磅动态，同时涉及《地铁2039》实机演示、《影之刃零》联名礼盒发售与IGN提名、《毁灭战士》团队裁员、以及《黎明杀机》2B模型优化补丁上线等具体内容。",
       "digest_source": "llm",
-      "input_hash": "3371c0ee119a92d9",
+      "input_hash": "3888eb8a2df68dee",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 17,
-          "summary": "海外博主收到Rockstar与PlayStation联合赠送的《GTA6》限定版PS5 Pro，R星维持每周一更节奏，传闻12月7日将推出修复致命报错与卡关的新补丁。",
+          "count": 18,
+          "summary": "盗版重打包团队FitGirl推出非官方PC压缩包，将200G泄露文件压缩至147.4GB，搭载Americas Launcher启动器，同时PS5通关玩家近150万，平均耗时超50小时。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "腐烂国度3",
+          "count": 3,
+          "summary": "Undead Labs开发的《腐烂国度3》定档2027年3月2日登陆Steam与Xbox PC Game Preview开启抢先体验，发行商为Secret Mode，并确认将登陆Game Pass。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "地铁2039",
+          "count": 2,
+          "summary": "《地铁2039》18分钟实机演示公布，IGN称单关体量达4小时，游戏已确认开发完成并进入压盘阶段。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "致态联名新品致态×《影之刃零》联名礼盒于12月3日正式开启预售，同时该作仅获IGN年度大奖动作游戏提名。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "毁灭战士",
+          "count": 2,
+          "summary": "id Software在2026年7月Xbox重组中被裁撤136人，多名前员工称裁员规模完全超出预期，部分离职开发者组建Hidden Horses工作室准备开启众筹。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黎明杀机",
+          "count": 2,
+          "summary": "《黎明杀机》10.3.1版本更新上线，饱受玩家诟病的2B传奇皮肤终于迎来调整。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "D1AL+ogue : Hardwire",
+          "count": 1,
+          "summary": "赛博朋克维修解谜冒险游戏《D1AL+ogue : Hardwire》定档2027年登陆Steam，盟艺游戏公布首支PV。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA",
+          "count": 1,
+          "summary": "R星联合创始人、《GTA》前首席编剧丹·豪瑟已同Smilegate签下发行协议，将推出一款暂无标题的3A级讽刺题材开放世界动作冒险游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Hela：鼠鼠奇旅",
+          "count": 1,
+          "summary": "独立冒险解谜游戏《Hela：鼠鼠奇旅》Steam版被破解组RUNE攻破，泄露版本体积为约10.7GB。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "KK对战平台疯狂4周年",
+          "count": 1,
+          "summary": "KK对战平台迎来4周年庆典，开启主播回城狂欢夜，提供百万补贴与免费抽ROG 4K电竞屏活动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "PUBG",
+          "count": 1,
+          "summary": "《PUBG》44.2版本更新上线，新增5v5战术团队对战玩法“爆破模式”。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Rain98",
+          "count": 1,
+          "summary": "开发工作室C#4R4CT3R公开第二款游戏“咒物酱：桌面诅咒宝宝”，将于2027年登陆Steam。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "UFC 6",
+          "count": 1,
+          "summary": "EA《EA Sports UFC 6》公布“PRIDE FC”扩展包，将于12月11日登陆PS5，包含20位格斗家与“大奖赛”模式。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Warframe",
+          "count": 1,
+          "summary": "《星际战甲》入围TGA 2026“最佳社区支持”奖项，Steam平台总好评率87%，近30天好评率89%。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "七日杀",
+          "count": 1,
+          "summary": "《七日杀》市场负责人April Glass接受专访，透露团队决定给玩家一群会思考的敌人。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "article_count": 114,
+      "game_count": 52,
+      "untagged_count": 30,
+      "digest": "今日游戏资讯聚焦于《GTA6》的持续热度与补丁传闻，任天堂公布《星之卡比：跃然世界》及Switch 2手柄，小岛秀夫新作《OD》宣发策略引热议，多款新作如《地铁2039》宣布进厂压盘，同时《上古卷轴OL》宣布关停论坛，《漫威刀锋战士》面临工作室变动。",
+      "digest_source": "llm",
+      "input_hash": "72a8a69285846566",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 24,
+          "summary": "海外博主获赠限定版PS5 Pro，R星维持每周一更节奏，传闻12月7日将推出修复致命报错与卡关的新补丁。",
           "summary_source": "llm"
         },
         {
           "name": "星之卡比：跃然世界",
           "count": 4,
-          "summary": "任天堂公布《星之卡比》系列新作，同步推出主题Joy-Con 2手柄，确认将于2027年3月4日登陆Nintendo Switch 2，预购开启售价499港币。",
+          "summary": "任天堂公布Switch 2新作及主题Joy-Con 2手柄，定档2027年3月4日，预购开启售价499港币。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OD",
+          "count": 3,
+          "summary": "小岛秀夫在播客中调侃新作恐怖至极，表示将坚持“零剧透”以保留原生恐惧感，游戏还设有辅助机制。",
           "summary_source": "llm"
         },
         {
           "name": "地铁2039",
           "count": 3,
-          "summary": "《地铁2039》正式宣布进厂压盘，将于2027年2月4日发售，作为系列首款原生支持光线追踪的作品，豪华版附赠斯巴达头盔。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 2,
-          "summary": "小岛秀夫在节目《KOJI10》中分享新作宣发理念，坚持“零剧透”以保留原生恐惧感，并称游戏惊悚程度足以让人“吓出屎”。",
+          "summary": "系列第四部主线作品宣布进厂压盘，将于2027年2月4日发售，成为首款原生支持光线追踪的《地铁》游戏。",
           "summary_source": "llm"
         },
         {
           "name": "使命召唤：现代战争4",
           "count": 2,
-          "summary": "《使命召唤：现代战争4》与《战争地带》第1赛季季中更新将于12月3日上线，新增无人区PvE部署选项。",
+          "summary": "将于12月3日凌晨上线第1赛季季中更新，新增无人区PvE部署选项，并推出限时免费试玩活动。",
           "summary_source": "llm"
         },
         {
           "name": "漫威刀锋战士",
           "count": 2,
-          "summary": "Xbox推进出售Arkane Lyon工作室的新方案，若达成将确保《漫威刀锋战士》首发登陆Game Pass，发售或推迟至2028年。",
+          "summary": "曝Xbox出售Arkane协议后，该作或推迟至2028年发售，但将确保首发登陆Game Pass。",
           "summary_source": "llm"
         },
         {
           "name": "2077",
           "count": 1,
-          "summary": "《赛博朋克2077》凭借大幅折扣较上期暴涨39位，重返Steam周销榜全球第一。",
+          "summary": "凭借大幅折扣，游戏较上期暴涨39位，重返Steam周销榜全球第一。",
           "summary_source": "llm"
         },
         {
           "name": "FF9",
           "count": 1,
-          "summary": "SE品牌经理北濑佳范表示未来将优先投入新作品开发，未排除重制可能，但需原班创作者有明确创作理由。",
+          "summary": "SE品牌经理表示未来将优先投入新作开发，未排除重制可能，但取决于原班创作者是否有明确创作理由。",
           "summary_source": "llm"
         },
         {
           "name": "Little Cheese Works",
           "count": 1,
-          "summary": "由多美旗下ENJOYN GAMES发行的《Little Cheese Works》宣布将于2027年登陆Steam，支持简体中文，玩法为出声会吵醒猫的合作潜行。",
+          "summary": "多美旗下独立游戏品牌宣布将于2027年登陆Steam，支持简体中文，玩法为合作潜行。",
           "summary_source": "llm"
         },
         {
           "name": "Subnautica2：异星水域",
           "count": 1,
-          "summary": "抢先体验阶段首个大型更新“焦油迷航”上线，新增焦油三角洲探索区域、可跳跃攀爬的“海蛙底盘”载具及全新外星生物。",
+          "summary": "抢先体验阶段首个大型更新“焦油迷航”上线，新增焦油三角洲探索区域及“海蛙底盘”载具。",
           "summary_source": "llm"
         },
         {
           "name": "Titanium Court",
           "count": 1,
-          "summary": "《Titanium Court》在INDIE Live Expo上获奖，并作为6款全球首曝新作之一亮相。",
+          "summary": "获INDIE Live Expo大奖，展会期间全球首曝6款新作。",
           "summary_source": "llm"
         },
         {
           "name": "上古卷轴OL",
           "count": 1,
-          "summary": "ZeniMax宣布将于明年1月彻底关闭《上古卷轴OL》官方论坛，将资源集中在Discord、Reddit等平台。",
+          "summary": "官方宣布将于明年1月彻底关停论坛，将资源集中至Discord、Reddit等平台。",
           "summary_source": "llm"
         },
         {
           "name": "不朽之树",
           "count": 1,
-          "summary": "开发商Geo Seed Games在INDIE Live Expo上展示了试玩版，宣布游戏计划于2027年内发行，试玩版现已在Steam开放一周。",
+          "summary": "试玩版在Steam再次开放一周，开发商在INDIE Live Expo上展示了这款开放世界生物收集游戏。",
           "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "英伟达推送621.47驱动程序，修复了《仁王3》画面偏色、笔记本睡眠唤醒失败等Bug。",
+          "summary": "英伟达推送621.47驱动，修复了游戏画面偏色、笔记本睡眠唤醒失败等Bug。",
           "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 1,
-          "summary": "据传闻《光环》系列工作室可能在“光环嘉年华”后关闭，目前该工作室仅有30名员工。",
+          "summary": "曝系列工作室可能在“光环嘉年华”后关闭，目前仅有30名员工。",
           "summary_source": "llm"
         }
       ]
@@ -809,107 +910,6 @@
           "count": 1,
           "summary": "《GTA6》里一处致敬恐怖经典《小丑回魂》的彩蛋被玩家发掘，惊悚角色潘尼怀斯在罪恶海滩的海马克特酒店等着玩家造访。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "article_count": 90,
-      "game_count": 36,
-      "untagged_count": 29,
-      "digest": "今日游戏资讯聚焦于《GTA6》PC移植项目因疑似R星介入而突然下架及演员保密协议曝光，同时《仁王3》完全版与最终DLC公布发售日期，多款经典游戏如《上古卷轴5》PS Vita移植及《刺客信条2》配音演员表态引发讨论，此外《女神异闻录4：复兴版》公布新角色情报。",
-      "digest_source": "llm",
-      "input_hash": "69d11117d0edf7a0",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 25,
-          "summary": "据PushSquare报道，《GTA6》现已开启PS Plus Premium云串流支持，可在PS5与PS4上运行。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3 完全版",
-          "count": 2,
-          "summary": "《仁王3：完全版》Xbox港服开启预购，定价478港币，将于2027年1月28日发售，包含「庆安地狱变」与「天草大乱」两部付费资料片。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "CS2",
-          "count": 1,
-          "summary": "《反恐精英2》饰品市场综合指数跌破600点，创下有记录以来最低值，相关话题当天登上贴吧热议榜首，讨论量突破150万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "EVA",
-          "count": 1,
-          "summary": "壹号本宣布将推出《新世纪福音战士》（EVA）联名限量版OneXPlayer X2三合一PC掌机。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "三国：战策长河",
-          "count": 1,
-          "summary": "《三国：战策长河》亮相WeGame之夜，旨在将策略体验做得更完整。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴5",
-          "count": 1,
-          "summary": "民间开发者利用开源引擎OpenSky，将《上古卷轴5：天际》移植至PS Vita，仅主线可玩，目前处于早期阶段。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不要输！魔剑道1&2",
-          "count": 1,
-          "summary": "Edia官宣《不要输！魔剑道1&2》合集定档2027年3月18日上线多平台，续作首次迎来本地化。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "光荣特库摩与Team NINJA宣布，《仁王3》第二弹DLC“天草大乱”将于2026年12月17日发售，作为季票最终章。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 1,
-          "summary": "《使命召唤：现代战争4》标准版在Steam迎来首次15%折扣，媒体评分85分，但Steam近期玩家评价褒贬不一。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条2",
-          "count": 1,
-          "summary": "艾吉奥·奥迪托雷的原配音演员罗杰·克雷格·史密斯表示，若育碧决定重制《刺客信条2》并发出邀请，他乐意再次为该角色配音。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说",
-          "count": 1,
-          "summary": "宫崎英高接受外媒Rolling Stone采访，罕见谈及《塞尔达传说》对他的影响，坦言学生时代《塞尔达传说》是“里程碑”般的存在，自谦“深感不配”与之相提并论。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录4：复兴版",
-          "count": 1,
-          "summary": "Atlus于11月24日公布《女神异闻录4：复兴版》第六批情报，介绍八十神高中六名学生及社团、“社群能力”系统。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录４ Revival",
-          "count": 1,
-          "summary": "世嘉公开了ATLUS新作RPG《女神异闻录4 Revival》的最新角色信息，介绍了主角在八十神高中结识的众人，以及可与故事中结识的角色建立情谊的“社群”与“社群能力”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 1,
-          "summary": "CD Projekt RED 联合负责人米哈乌·诺瓦科夫斯基确认，《巫师4》将推出盒装实体版，但其中是否包含游戏光盘尚不确定。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "愚者不灭（Stupid Never Dies）",
-          "count": 1,
-          "summary": "疾速成长系动作RPG《愚者不灭（Stupid Never Dies）》“最终宣传片”发布！ 即日起Steam版限时7.5折优惠。",
-          "summary_source": "rules"
         }
       ]
     }
