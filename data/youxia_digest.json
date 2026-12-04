@@ -1,106 +1,207 @@
 {
-  "generated_at": "2026-12-03T21:42:41.468086+00:00",
+  "generated_at": "2026-12-04T11:13:12.624121+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-03",
-      "article_count": 97,
-      "game_count": 50,
-      "untagged_count": 24,
-      "digest": "12月3日游戏行业资讯聚焦于《GTA6》盗版压缩包流出、PS5通关人数及细节更新，以及《腐烂国度3》定档2027年3月2日开启抢先体验等重磅动态，同时涉及《地铁2039》实机演示、《影之刃零》联名礼盒发售与IGN提名、《毁灭战士》团队裁员、以及《黎明杀机》2B模型优化补丁上线等具体内容。",
+      "date": "2026-12-04",
+      "article_count": 114,
+      "game_count": 70,
+      "untagged_count": 25,
+      "digest": "今日游戏行业资讯丰富，R星针对《GTA6》密集NPC分布、赌场无法进入等玩家关切进行回应，并发布COS曼迪写真；EA确认《漫威钢铁侠》无微交易且将推实体版；卡普空公布《怪物猎人：荒野》Switch2版帧率测试数据及NS2同捆套装发售信息；索尼公布PS伙伴奖，Pearl Abyss的《红色沙漠》与《生化危机：安魂曲》同获大奖；Embark Studios宣布撤离射击游戏《ARC Raiders》上线XGP；拉瑞安新作《神界》被曝规模将超越《博德之门3》；Aniplex宣布《Fate/EXTRA Record》体验版将于12月18日上线。",
       "digest_source": "llm",
-      "input_hash": "3888eb8a2df68dee",
+      "input_hash": "e2bc405c0543afc8",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 18,
-          "summary": "盗版重打包团队FitGirl推出非官方PC压缩包，将200G泄露文件压缩至147.4GB，搭载Americas Launcher启动器，同时PS5通关玩家近150万，平均耗时超50小时。",
+          "count": 12,
+          "summary": "R星回应玩家关切，解释游戏中超3.3万个独特NPC的分布逻辑，并针对两座无法进入的赌场表示是为长线运营铺路，同时发布性感邻居曼迪的COS写真。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "漫威钢铁侠",
+          "count": 4,
+          "summary": "EA确认游戏不含任何微交易，将推出实体光盘版本，官方同时发布了画面出色且打击感十足的正式预告片。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "守望先锋",
+          "count": 2,
+          "summary": "暴雪披露新英雄哈德森将于12月8日随第6赛季上线，OWCS 2026总决赛中三支韩国阵容全胜晋级，中国战队Weibo Gaming锁定四强席位。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪物猎人：荒野",
+          "count": 2,
+          "summary": "Switch2版性能测试显示帧率约为50帧，任天堂官方宣布Switch2与游戏数字版同捆套装已于12月4日发售，售价2564元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪猎：荒野",
+          "count": 2,
+          "summary": "卡普空调整本体老地图视觉，去饱和滤镜被调低，游戏画面明显比发售时更鲜艳；为纪念NS2版发售，卡普空重新开启周边抽奖活动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神界",
+          "count": 2,
+          "summary": "拉瑞安新作《神界》被曝核心设计为玩家一举一动都能改变世界，负责人表示游戏规模将比《博德之门3》更具野心，甚至让BG3看起来像线性游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "红色沙漠",
+          "count": 2,
+          "summary": "《红色沙漠》与《生化危机：安魂曲》同获PS伙伴奖2026大奖，两款游戏此前在TGA上表现不佳，但获得了索尼的认可。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "ARC Raiders",
+          "count": 1,
+          "summary": "撤离射击游戏《ARC Raiders》已上线Xbox Game Pass和PC Game Pass，订阅会员可免费游玩。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "DOTA2",
+          "count": 1,
+          "summary": "新版本更新中挖出半条命3相关代码，暗示游戏可能加入时停机制与冰雪场景。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Fate",
+          "count": 1,
+          "summary": "《Fate/EXTRA Record》  12月18日(周五)体验版发布决定！  ～下载版预购也已同步开启！～。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "HUNGER",
+          "count": 1,
+          "summary": "撤离射击游戏《HUNGER》在Steam抢先体验中获特别好评，但中文区评价较差，玩家吐槽定价高、无中文及内容变化小。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "STRANGER THAN HEAVEN",
+          "count": 1,
+          "summary": "世嘉公布《异于天堂》第三部「大阪·南区」剧情预告，游戏将于2027年1月15日登陆PS5、Xbox与PC，并加入Game Pass。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "三国群英传：武魂",
+          "count": 1,
+          "summary": "宇峻奥汀旗下3D对战格斗游戏《三国群英传：武魂》今日正式开启第三次Steam DEMO免费试玩。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "丝之歌",
+          "count": 1,
+          "summary": "BLG辅助选手ON在直播挑战《空洞骑士：丝之歌》时，在第三幕对阵失心蕾丝连死19次后遗憾下播。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "严阵以待",
+          "count": 1,
+          "summary": "战术射击游戏《严阵以待》Fifth Gate资料片现已正式上线，新增三则任务和VIP护送目标。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "article_count": 124,
+      "game_count": 58,
+      "untagged_count": 36,
+      "digest": "12月3日游戏行业资讯密集，GTA6相关动态占据主导，盗版压缩包流出引发关注，同时《腐烂国度3》公布发售日与Game Pass计划，《地铁2039》实机演示公布，多款新作如《D1AL+ogue : Hardwire》与《Hela：鼠鼠奇旅》定档或被破解，此外《毁灭战士》团队裁员、PUBG上线新玩法等消息也备受瞩目。",
+      "digest_source": "llm",
+      "input_hash": "23f617e67710cb7a",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 24,
+          "summary": "游戏内理发店实装动漫纹身定制服务，拟真定制系统再次让玩家大开眼界。",
           "summary_source": "llm"
         },
         {
           "name": "腐烂国度3",
           "count": 3,
-          "summary": "Undead Labs开发的《腐烂国度3》定档2027年3月2日登陆Steam与Xbox PC Game Preview开启抢先体验，发行商为Secret Mode，并确认将登陆Game Pass。",
+          "summary": "由Undead Labs开发、Secret Mode发行的丧尸生存新作公布了抢先体验版游戏的发售日预告片。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Warframe",
+          "count": 2,
+          "summary": "在Steam平台长期保持「特别好评」，总体好评率达87%，近30天好评率为89%。",
           "summary_source": "llm"
         },
         {
           "name": "地铁2039",
           "count": 2,
-          "summary": "《地铁2039》18分钟实机演示公布，IGN称单关体量达4小时，游戏已确认开发完成并进入压盘阶段。",
+          "summary": "在确认开发完成、进入压盘阶段后，IGN顺势打出了\"IGN First\"月度独家报道的第一张牌。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "致态联名新品致态×《影之刃零》联名礼盒于12月3日正式开启预售，同时该作仅获IGN年度大奖动作游戏提名。",
+          "summary": "IGN公布2026 IGN大奖提名名单，《影之刃零》仅获动作游戏提名。",
           "summary_source": "llm"
         },
         {
           "name": "毁灭战士",
           "count": 2,
-          "summary": "id Software在2026年7月Xbox重组中被裁撤136人，多名前员工称裁员规模完全超出预期，部分离职开发者组建Hidden Horses工作室准备开启众筹。",
+          "summary": "当时工作室还在开发DLC与新一代引擎，如今部分离职开发者组建Hidden Horses工作室，正在制作单人FPS游戏。",
           "summary_source": "llm"
         },
         {
           "name": "黎明杀机",
           "count": 2,
-          "summary": "《黎明杀机》10.3.1版本更新上线，饱受玩家诟病的2B传奇皮肤终于迎来调整。",
+          "summary": "主创在专访中聊清楚了持续更新与续作的边界、2V8模式的定位、IP联动的取舍标准。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2077",
+          "count": 1,
+          "summary": "新加坡南洋理工大学研究团队推出通用游戏智能体Lumine 2，可自主操控游戏，耗时约23小时40分完成主线并达成恶魔结局。",
           "summary_source": "llm"
         },
         {
           "name": "D1AL+ogue : Hardwire",
           "count": 1,
-          "summary": "赛博朋克维修解谜冒险游戏《D1AL+ogue : Hardwire》定档2027年登陆Steam，盟艺游戏公布首支PV。",
+          "summary": "定档2027年于PC（Steam）平台发售，Steam页及首支PV现已公开。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "DQ",
+          "count": 1,
+          "summary": "黑客组织ARTIFACT借助Hypervisor虚拟机监控程序技术，成功绕过《勇者斗恶龙怪物仙境4 枯木国的碧安卡与芙萝拉》PC端的Denuvo加密。",
           "summary_source": "llm"
         },
         {
           "name": "GTA",
           "count": 1,
-          "summary": "R星联合创始人、《GTA》前首席编剧丹·豪瑟已同Smilegate签下发行协议，将推出一款暂无标题的3A级讽刺题材开放世界动作冒险游戏。",
+          "summary": "R星联合创始人、《GTA》与《荒野大镖客》系列前首席编剧丹·豪瑟已同Smilegate签下发行协议，将推出一款暂无标题的3A级讽刺题材开放世界动作冒险游戏。",
           "summary_source": "llm"
         },
         {
           "name": "Hela：鼠鼠奇旅",
           "count": 1,
-          "summary": "独立冒险解谜游戏《Hela：鼠鼠奇旅》Steam版被破解组RUNE攻破，泄露版本体积为约10.7GB。",
+          "summary": "Steam版被知名破解组RUNE攻破，泄露信息显示本次破解的Steam版本体积为10711MB（约10.7GB）。",
           "summary_source": "llm"
         },
         {
           "name": "KK对战平台疯狂4周年",
           "count": 1,
-          "summary": "KK对战平台迎来4周年庆典，开启主播回城狂欢夜，提供百万补贴与免费抽ROG 4K电竞屏活动。",
+          "summary": "迎来盛大的4周年庆典，开发组准备了史无前例的“狂欢风暴”，百万补贴倾囊相授。",
           "summary_source": "llm"
         },
         {
           "name": "PUBG",
           "count": 1,
-          "summary": "《PUBG》44.2版本更新上线，新增5v5战术团队对战玩法“爆破模式”。",
+          "summary": "通过44.2版本更新，上线了5v5战术团队对战玩法“爆破模式”。",
           "summary_source": "llm"
         },
         {
           "name": "Rain98",
           "count": 1,
           "summary": "开发工作室C#4R4CT3R公开第二款游戏“咒物酱：桌面诅咒宝宝”，将于2027年登陆Steam。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "UFC 6",
-          "count": 1,
-          "summary": "EA《EA Sports UFC 6》公布“PRIDE FC”扩展包，将于12月11日登陆PS5，包含20位格斗家与“大奖赛”模式。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Warframe",
-          "count": 1,
-          "summary": "《星际战甲》入围TGA 2026“最佳社区支持”奖项，Steam平台总好评率87%，近30天好评率89%。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "七日杀",
-          "count": 1,
-          "summary": "《七日杀》市场负责人April Glass接受专访，透露团队决定给玩家一群会思考的敌人。",
           "summary_source": "llm"
         }
       ]

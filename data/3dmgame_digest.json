@@ -1,34 +1,106 @@
 {
-  "generated_at": "2026-12-03T21:41:07.348085+00:00",
+  "generated_at": "2026-12-04T11:12:19.900127+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-04",
-      "article_count": 3,
-      "game_count": 3,
-      "untagged_count": 0,
-      "digest": "今日游戏行业资讯聚焦于《侠盗猎车6》《巫师4》与《生化危机9》三部热门大作。R星联合创始人重申GTA系列必须保留成人分级，CDPR借TGA预热希里新作，卡普空则透露《生化危机9》DLC开发顺利。",
+      "article_count": 133,
+      "game_count": 93,
+      "untagged_count": 13,
+      "digest": "今日游戏行业资讯聚焦于《GTA6》斩获吉尼斯世界纪录，以及《战锤40K：战争黎明4》正式发售。此外，多款新作如《噬时荒野》《漫威钢铁侠》《龙与地下城：长休酒馆》公布发售日期与试玩，而《守望先锋》新英雄与《Apex英雄》活动也同步上线。",
       "digest_source": "llm",
-      "input_hash": "b9aef5f9b7fedf3c",
+      "input_hash": "56c31fba1896b1ff",
       "game_digests": [
         {
-          "name": "侠盗猎车6",
-          "count": 1,
-          "summary": "R星联合创始人丹·豪瑟重申GTA系列必须保留成人分级，即使游戏风格从俯视变为超写实，该系列仍将面向主机市场的高端产品。",
+          "name": "GTA6",
+          "count": 15,
+          "summary": "Rockstar Games制作的《GTA6》被吉尼斯世界纪录认定为“史上最受评论家好评的电子游戏”，其PS5版和Xbox Series X|S版均拿到99分媒体综合评分，超越了1998年的《塞尔达传说：时之笛》。",
           "summary_source": "llm"
         },
         {
-          "name": "巫师4",
-          "count": 1,
-          "summary": "TGA主持人杰夫·基斯利发文预热下周颁奖礼，CDPR在帖文下回复希里睁眼动图，暗示《巫师4》可能亮相，该作计划于2028年推出。",
+          "name": "战锤40K：战争黎明4",
+          "count": 3,
+          "summary": "传奇即时战略游戏系列时隔近十年回归，由KING Art Games开发、Deep Silver发行的《战锤40K：战争黎明4》于12月3日17:00在Steam正式发售，带来四大阵营与现代化操作体验。",
           "summary_source": "llm"
         },
         {
-          "name": "生化危机9",
+          "name": "三国群英传：武魂",
+          "count": 2,
+          "summary": "宇峻奥汀开发的跨平台3D对战格斗游戏《三国群英传：武魂》在G-Eight游戏展亮相，并在Steam面向全球开放限时免费试玩，提供8名武将与10关剧情。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环",
+          "count": 2,
+          "summary": "Xbox和动视确认在收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前因2026年9月裁员引发玩家对其去向的担忧。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "噬时荒野",
+          "count": 2,
+          "summary": "肉鸽体素版大表哥《噬时荒野 Erosion》于PC Gaming Show首播发售日预告片，宣布将于2027年4月2日登陆Steam、PS5和Xbox Series X|S，并同步开放免费试玩。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "回声谷",
+          "count": 2,
+          "summary": "WILDERTEK开发的末世科幻农场经营建造游戏《回声谷》在PC Gaming Show首次亮相，同步公开了Steam商店页面，玩家将重返地表废土重建家园。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "守望先锋",
+          "count": 2,
+          "summary": "暴雪公布了新输出英雄哈德森的情报，这名智械侦探将于12月8日随第6赛季登场，手持手枪并具备快速穿梭小巷与撑伞脱身的技能。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪物猎人：荒野",
+          "count": 2,
+          "summary": "视频作者对比了《怪物猎人：荒野》Switch 2版与PS5版，Switch 2在性能模式下可达约50帧，画质模式约为35至45帧，Nintendo Life给予8分评价。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "漫威钢铁侠",
+          "count": 2,
+          "summary": "EA与Marvel Games联合宣布，由Motive Studio打造的《漫威钢铁侠》将于2027年登陆PS5、Xbox Series及PC，玩家将在原创故事中驾驭钢铁侠翱翔天际。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "红色沙漠",
+          "count": 2,
+          "summary": "Pearl Abyss的《红色沙漠》开发总监赵容贤在采访中表示，后续更新很可能放缓，但已拟定部分内容，该作此前在PlayStation Partner Awards中获得GRAND AWARD。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "罪恶装备：STRIVE",
+          "count": 2,
+          "summary": "Arc System Works确认《罪恶装备：STRIVE》第五季票第三位斗士为客串角色，将于12月10日在The Game Awards颁奖典礼上揭晓，计划于2026年至2027年冬季推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "超英派遣中心",
+          "count": 2,
+          "summary": "AdHoc Studio宣布《超英派遣中心》第二季正式公布，游戏目前处于早期开发阶段，剧情承接前作，且玩家在第一季做出的选择将影响续作发展。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "龙与地下城：长休酒馆",
+          "count": 2,
+          "summary": "获得DnD官方授权的温馨经营模拟游戏《龙与地下城：长休酒馆》公布发售日预告片，宣布将于2027年1月21日登陆PC，并同步上线首个试玩Demo。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Apex英雄",
           "count": 1,
-          "summary": "《生化危机：安魂曲》在索尼颁奖礼获大奖，制作人熊泽雅登透露DLC开发进展顺利，总监中西晃史则谈及系列后续将兼顾惊喜与恐惧。",
+          "summary": "EA与Respawn宣布《Apex英雄》“冬季快车”活动将于12月9日回归，玩家将在“世界边缘”的三支小队近距离交火中争夺列车控制权。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Breathless",
+          "count": 1,
+          "summary": "SHHHH Studio公布了第一人称叙事恐怖惊悚游戏《Breathless》，玩家将扮演被困在海底倾覆残骸中的父亲亨利，为了信守承诺必须在氧气耗尽前逃离。",
           "summary_source": "llm"
         }
       ]
@@ -38,81 +110,81 @@
       "article_count": 128,
       "game_count": 79,
       "untagged_count": 14,
-      "digest": "12月3日 3DMGame 共 128 条新闻，涉及 79 款游戏。报道最集中的是《GTA6》（26 条）、《宝可梦：Pokopia》（3 条）、《DOTA2》（2 条）。另有 14 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
+      "digest": "3DMGame今日共收录128条新闻，涉及79款游戏。GTA6相关新闻占据头条，非官方PC移植项目因创始人被捕而终止，引发玩家对PC版发售的担忧；Switch 2平台迎来《上行战场》终极版发售及《星之卡比：跃然世界》盒装版采用钥匙卡引发的定价争议；此外，Epic开启《堡垒之夜》Linux测试，NAND行业营收创季度新高，多款新游如《铁甲飞龙2：重制版》及Dan Houser新作相继公布发售日期。",
+      "digest_source": "llm",
       "input_hash": "9a580646a44a732c",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 26,
-          "summary": "《GTA6》PC移植项目遭遇变故！创始人被曝遭逮捕；《GTA6》无盘盒装版首周登顶2026年美国实体销量榜！；小岛秀夫晒Rockstar送来的《GTA6》定制PS5 Pro和实体版游戏！（当天共 26 条）",
-          "summary_source": "rules"
+          "summary": "非官方PC移植项目Leonida Legacy因创始人Orkan被捕而突然停止开发，项目终止引发玩家对官方PC版发售进程的担忧。",
+          "summary_source": "llm"
         },
         {
           "name": "宝可梦：Pokopia",
           "count": 3,
-          "summary": "《宝可梦：Pokopia》信使鸟圣诞活动12月11日开启 收集礼盒可兑换节日家具；《宝可梦：Pokopia》公布扩充票第2弹预告，定于12月9日推出；《宝可梦：Pokopia》时尚扩展12月9日推出 免费更新可存200张照片。",
-          "summary_source": "rules"
+          "summary": "官方公布圣诞活动“帮信使鸟收集礼物”，将于12月11日开启，玩家可收集礼盒兑换节日家具，DLC《乐陶陶百变装饰》将于12月9日推出。",
+          "summary_source": "llm"
         },
         {
           "name": "DOTA2",
           "count": 2,
-          "summary": "数据挖掘者称《DOTA2》更新现HLX字符串 或指向《半条命3》时间暂停玩法！；《DOTA2》暗黑狂欢最终幕上线 新增四人合作PvE与幽暗沼泽地形。",
-          "summary_source": "rules"
+          "summary": "数据挖掘者在最新更新中发现HLX字符串，疑似指向《半条命3》的时间停止玩法机制，引发玩家猜测。",
+          "summary_source": "llm"
         },
         {
           "name": "上行战场",
           "count": 2,
-          "summary": "《上行战场》终极版12月3日登陆Switch 2，收录三款主要DLC；《上行战场》推出Nintendo Switch 2终极版。",
-          "summary_source": "rules"
+          "summary": "KRAFTON宣布《上行战场终极版》已于12月3日登陆Switch 2，收录三款主要DLC，仅提供下载版。",
+          "summary_source": "llm"
         },
         {
           "name": "堡垒之夜",
           "count": 2,
-          "summary": "Epic开启《堡垒之夜》Linux测试，两款Steam设备暂不兼容；《堡垒之夜》将联动圣诞精灵玩偶 推出可自定义的游戏伙伴。",
-          "summary_source": "rules"
+          "summary": "Epic开启《堡垒之夜》Linux版测试，新版反作弊系统Easy Anti-Cheat v2已上线，Steam Deck和Steam Machine暂不兼容。",
+          "summary_source": "llm"
         },
         {
           "name": "宝可梦",
           "count": 2,
-          "summary": "日本NAMCO与《宝可梦》12月18日开启联动！推毛绒公仔及四店限定企划；《宝可梦》四款等身毛绒玩偶12月4日仅在中国宝可梦中心实体店开售。",
-          "summary_source": "rules"
+          "summary": "万代南梦宫宣布将于12月18日至2027年2月28日在日本Namco游乐设施举办“Pokémon Colorful Pop”联动活动，推出皮卡丘船长等毛绒玩偶。",
+          "summary_source": "llm"
         },
         {
           "name": "星之卡比：跃然世界",
           "count": 2,
-          "summary": "任天堂回应《星之卡比:跃然世界》采用钥匙卡！盒装版贵10美元；任天堂回应《星之卡比:跃然世界》钥匙卡争议 称发行形式按内容决定。",
-          "summary_source": "rules"
+          "summary": "任天堂回应玩家对盒装版采用钥匙卡的不满，表示会根据每款游戏内容逐一判断发行形式，盒装版仍比数字版贵10美元。",
+          "summary_source": "llm"
         },
         {
           "name": "硬件",
           "count": 2,
-          "summary": "2026年第三季度NAND行业营收增长23% 创季度新高！；美光开始向PC厂商送样单条64GB DDR5-8000内存 计划推出9200 MT/s版。",
-          "summary_source": "rules"
+          "summary": "Counterpoint数据显示2026年第三季度NAND行业营收增长23%创季度新高，三星和SK hynix份额领先，铠侠营收增长40%。",
+          "summary_source": "llm"
         },
         {
           "name": "碧蓝幻想 Relink 无尽黄昏",
           "count": 2,
-          "summary": "《碧蓝幻想 Relink 无尽黄昏》ver.2.1.1 版本更新发布！ 娜露梅和希耶提的专属角色皮肤；《碧蓝幻想：RELINK 无尽黄昏》2.1.1上线两款付费皮肤 随机匹配可自动补位。",
-          "summary_source": "rules"
+          "summary": "游戏发布ver.2.1.1版本更新，同步上线娜露梅和希耶提的专属角色皮肤，数字版开启首次优惠活动。",
+          "summary_source": "llm"
         },
         {
           "name": "铁甲飞龙2：重制版",
           "count": 2,
-          "summary": "《铁甲飞龙2：重制版》定于2027年1月21日发售，改登Switch 2；《铁甲飞龙2：重制版》2027年1月21日登陆PS5 原定PS4版取消。",
-          "summary_source": "rules"
+          "summary": "发行商Forever Entertainment确认游戏将于2027年1月21日发售，改登Switch 2平台，提供经典与现代两种操作方案。",
+          "summary_source": "llm"
         },
         {
           "name": "D1AL+ogue : Hardwire",
           "count": 1,
-          "summary": "赛博维修新游《D1AL+ogue : Hardwire》定档2027，Steam页及首支PV现已公开。",
-          "summary_source": "rules"
+          "summary": "赛博朋克维修解谜游戏定于2027年发售，Steam页面及首支PV已公开，前作评价良好。",
+          "summary_source": "llm"
         },
         {
           "name": "DC格斗",
           "count": 1,
-          "summary": "《DC格斗》定于2027年2月25日全球上线，闪电侠确认首发。",
-          "summary_source": "rules"
+          "summary": "2对2组队格斗手游定于2027年2月25日上线，闪电侠确认首发，包含瞭望塔竞技场等异步对战模式。",
+          "summary_source": "llm"
         },
         {
           "name": "Funghi Days",
@@ -123,14 +195,14 @@
         {
           "name": "GTA",
           "count": 1,
-          "summary": "前《GTA》编剧Dan Houser新作曝光：主打讽刺与荒诞风格。",
-          "summary_source": "rules"
+          "summary": "前GTA编剧Dan Houser创立Absurd Ventures工作室，与Smilegate合作开发3A开放世界讽刺动作冒险游戏，注重角色记忆机制。",
+          "summary_source": "llm"
         },
         {
           "name": "HUNGER",
           "count": 1,
-          "summary": "搜打撤新游《HUNGER》登陆Steam抢先体验 总体特别好评。",
-          "summary_source": "rules"
+          "summary": "搜打撤RPG PvPvE射击游戏《HUNGER》登陆Steam抢先体验，总体评价特别好评，但中文区评价较差，存在定价高和缺中文问题。",
+          "summary_source": "llm"
         }
       ]
     },
