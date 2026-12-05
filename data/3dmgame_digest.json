@@ -1,106 +1,195 @@
 {
-  "generated_at": "2026-12-04T11:12:19.900127+00:00",
+  "generated_at": "2026-12-05T03:44:58.478487+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-04",
-      "article_count": 133,
-      "game_count": 93,
-      "untagged_count": 13,
-      "digest": "今日游戏行业资讯聚焦于《GTA6》斩获吉尼斯世界纪录，以及《战锤40K：战争黎明4》正式发售。此外，多款新作如《噬时荒野》《漫威钢铁侠》《龙与地下城：长休酒馆》公布发售日期与试玩，而《守望先锋》新英雄与《Apex英雄》活动也同步上线。",
+      "date": "2026-12-05",
+      "article_count": 18,
+      "game_count": 13,
+      "untagged_count": 4,
+      "digest": "今日游戏资讯聚焦于多款大作的深度解析与更新，《GTA6》获评论界对其角色塑造的深度解读；《堡垒之夜》与《漫威金刚狼》同步更新内容，前者开启新篇章联动，后者新增高难度模式；《十字军之王3》总监承认DLC文案使用AI导致质量翻车。此外，《漫威钢铁侠》预告片泄露后提前公开，拉瑞安新作《神界》强调选择影响深远，多款游戏公布发售计划或开启试玩。",
       "digest_source": "llm",
-      "input_hash": "56c31fba1896b1ff",
+      "input_hash": "41ac2e8128ed0ad2",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 15,
-          "summary": "Rockstar Games制作的《GTA6》被吉尼斯世界纪录认定为“史上最受评论家好评的电子游戏”，其PS5版和Xbox Series X|S版均拿到99分媒体综合评分，超越了1998年的《塞尔达传说：时之笛》。",
+          "count": 2,
+          "summary": "ComicBook刊发评论，将杰森与崔佛对比，认为杰森的克制衬托了露西亚的野心，两人性格差异将直接影响故事走向。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "EA SPORTS FC 27",
+          "count": 1,
+          "summary": "曼城选手Jafonso接受采访，称本作防守更依赖手动操作，窄阵打法比上一代更常见，搓射依然有效。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "十字军之王3",
+          "count": 1,
+          "summary": "总监亚历山大·奥尔特纳承认《丝绸与白银》DLC部分文案使用了AI工具，因质量未达标，发行商帕拉多克斯互动将着手优化。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堡垒之夜",
+          "count": 1,
+          "summary": "官方确认将于12月5日无限篇章推出《复仇者联盟：毁灭之日》联动，并开启第七章收官活动及第一赛季。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想14：水晶世界",
+          "count": 1,
+          "summary": "专栏作者提出灾后前传构想，设想在手机和电脑上推出一款动作战斗MMO，让玩家参与重建。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "欧皇幸存者",
+          "count": 1,
+          "summary": "韩国工作室TwoMenGames开发的3D肉鸽游戏《欧皇幸存者》于12月4日在Steam、Epic等平台发售，售价31元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "漫威金刚狼",
+          "count": 1,
+          "summary": "Insomniac Games为PS5版推出12月更新，加入《X战警 ’97》风格战衣、四项试炼及永久死亡模式“金刚狼之死”。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "漫威钢铁侠",
+          "count": 1,
+          "summary": "杰森·施赖尔透露，在游戏片段泄露后，原定在游戏大奖首曝的预告已提前数周公开，游戏计划于2027年发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "王国之心4",
+          "count": 1,
+          "summary": "配音演员卡明斯透露再次为皮特录音，但《疯狂动物城》新世界仍未获官方确认。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神界",
+          "count": 1,
+          "summary": "拉瑞安希望《神界》的选择影响比《博德之门3》更深远，玩家行动可能永久关闭部分选项，并恢复水能导电等元素互动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "统一计划",
+          "count": 1,
+          "summary": "像素心理生存恐怖游戏《统一计划》公布将于2027年夏季发售，登陆PC、主机及Switch，首发加入Xbox Game Pass。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "辐射76",
+          "count": 1,
+          "summary": "游戏开启第27赛季，Steam和Xbox基础版于12月2日至9日免费试玩，但未加入跨平台联机功能。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "魔兽世界",
+          "count": 1,
+          "summary": "团本指南详解组队装等门槛，建议玩家通过换装、每周奖励等方式补齐缺口，并注意避免大量特效导致的帧率下滑。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "article_count": 144,
+      "game_count": 99,
+      "untagged_count": 13,
+      "digest": "2026年12月4日游戏行业资讯聚焦于《GTA6》剧情新动向、《战锤40K：战争黎明4》发售及画质表现、以及《生化危机9》获大奖并开启促销。此外，多款新作如《噬时荒野》《漫威钢铁侠》公布发售日，而《守望先锋》新英雄、Xbox对光环工作室的收购传闻等也引发关注。",
+      "digest_source": "llm",
+      "input_hash": "8661fb0854cc285e",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 16,
+          "summary": "Rockstar Games联合负责人罗布·尼尔森透露《GTA6》将淡化讽刺，以双主角杰森和露西亚的真挚感情为主线，旨在展现相爱的人在分裂社会中的力量。",
           "summary_source": "llm"
         },
         {
           "name": "战锤40K：战争黎明4",
-          "count": 3,
-          "summary": "传奇即时战略游戏系列时隔近十年回归，由KING Art Games开发、Deep Silver发行的《战锤40K：战争黎明4》于12月3日17:00在Steam正式发售，带来四大阵营与现代化操作体验。",
+          "count": 4,
+          "summary": "《战锤40K：战争黎明4》于今日解锁发售，官方发布了最低与最高画质对比视频，显示最高画质下显卡占用率可达85%，显存普遍超过11GB。",
           "summary_source": "llm"
         },
         {
           "name": "三国群英传：武魂",
           "count": 2,
-          "summary": "宇峻奥汀开发的跨平台3D对战格斗游戏《三国群英传：武魂》在G-Eight游戏展亮相，并在Steam面向全球开放限时免费试玩，提供8名武将与10关剧情。",
+          "summary": "宇峻奥汀开发的3D对战格斗游戏《三国群英传：武魂》在G-Eight游戏展亮相，Steam全球免费试玩开放至12月10日，提供8名武将与10关剧情。",
           "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 2,
-          "summary": "Xbox和动视确认在收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前因2026年9月裁员引发玩家对其去向的担忧。",
+          "summary": "Variety确认Xbox和动视在收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前因2026年9月裁员引发玩家担忧。",
           "summary_source": "llm"
         },
         {
           "name": "噬时荒野",
           "count": 2,
-          "summary": "肉鸽体素版大表哥《噬时荒野 Erosion》于PC Gaming Show首播发售日预告片，宣布将于2027年4月2日登陆Steam、PS5和Xbox Series X|S，并同步开放免费试玩。",
+          "summary": "肉鸽体素版大表哥《噬时荒野 Erosion》今日开启首次公开试玩，游戏定于2027年4月2日发售，仅内测阶段已斩获20万愿望单。",
           "summary_source": "llm"
         },
         {
           "name": "回声谷",
           "count": 2,
-          "summary": "WILDERTEK开发的末世科幻农场经营建造游戏《回声谷》在PC Gaming Show首次亮相，同步公开了Steam商店页面，玩家将重返地表废土重建家园。",
+          "summary": "末世科幻农场经营建造游戏《回声谷》在PC Gaming Show亮相并公开Steam商店页，玩家需重返地表废土重建家园，对抗机械势力“白塔”。",
           "summary_source": "llm"
         },
         {
           "name": "守望先锋",
           "count": 2,
-          "summary": "暴雪公布了新输出英雄哈德森的情报，这名智械侦探将于12月8日随第6赛季登场，手持手枪并具备快速穿梭小巷与撑伞脱身的技能。",
+          "summary": "暴雪公布新输出英雄哈德森将于12月8日随第6赛季登场，此前该角色曾以支援定位公布，开发团队在测试后将其改为输出定位。",
           "summary_source": "llm"
         },
         {
           "name": "怪物猎人：荒野",
           "count": 2,
-          "summary": "视频作者对比了《怪物猎人：荒野》Switch 2版与PS5版，Switch 2在性能模式下可达约50帧，画质模式约为35至45帧，Nintendo Life给予8分评价。",
+          "summary": "Switch 2版《怪物猎人：荒野》性能模式可达约50帧，画质模式约35至45帧，Nintendo Life给予8分评价，认为移植版画质下降但适合掌机游玩。",
           "summary_source": "llm"
         },
         {
           "name": "漫威钢铁侠",
           "count": 2,
-          "summary": "EA与Marvel Games联合宣布，由Motive Studio打造的《漫威钢铁侠》将于2027年登陆PS5、Xbox Series及PC，玩家将在原创故事中驾驭钢铁侠翱翔天际。",
+          "summary": "EA与Marvel Games宣布《漫威钢铁侠》将于2027年登陆PS5、Xbox Series及PC，由Motive Studio打造，玩家将在原创故事中扮演钢铁侠。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "烽火十四",
+          "count": 2,
+          "summary": "抗日战争FPS《烽火十四》发布12分钟实机预告，玩家将扮演7位角色参与16场真实战役，开发商因资金和人力短缺正在招聘大量人才。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化危机9",
+          "count": 2,
+          "summary": "《生化危机9》在Steam开启新史低促销，标准版降价43%至198.36元，此前在PlayStation Partner Awards 2026 Japan Asia颁奖典礼上获得GRAND AWARD大奖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神界",
+          "count": 2,
+          "summary": "拉瑞安公布《神界》多项新情报，对话量超过《博德之门3》，玩家选择对剧情影响更大，该作在PC Gaming Show获得「最受期待游戏」奖。",
           "summary_source": "llm"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "Pearl Abyss的《红色沙漠》开发总监赵容贤在采访中表示，后续更新很可能放缓，但已拟定部分内容，该作此前在PlayStation Partner Awards中获得GRAND AWARD。",
+          "summary": "《红色沙漠》开发总监赵容贤表示后续更新可能放缓，该作在PlayStation Partner Awards 2026 Japan Asia获得GRAND AWARD，获评内容密度高的开放世界。",
           "summary_source": "llm"
         },
         {
           "name": "罪恶装备：STRIVE",
           "count": 2,
-          "summary": "Arc System Works确认《罪恶装备：STRIVE》第五季票第三位斗士为客串角色，将于12月10日在The Game Awards颁奖典礼上揭晓，计划于2026年至2027年冬季推出。",
+          "summary": "Arc System Works确认第五季票第三位斗士将在2026年TGA揭晓，身份为客串角色，计划于冬季推出。",
           "summary_source": "llm"
         },
         {
           "name": "超英派遣中心",
           "count": 2,
-          "summary": "AdHoc Studio宣布《超英派遣中心》第二季正式公布，游戏目前处于早期开发阶段，剧情承接前作，且玩家在第一季做出的选择将影响续作发展。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "龙与地下城：长休酒馆",
-          "count": 2,
-          "summary": "获得DnD官方授权的温馨经营模拟游戏《龙与地下城：长休酒馆》公布发售日预告片，宣布将于2027年1月21日登陆PC，并同步上线首个试玩Demo。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Apex英雄",
-          "count": 1,
-          "summary": "EA与Respawn宣布《Apex英雄》“冬季快车”活动将于12月9日回归，玩家将在“世界边缘”的三支小队近距离交火中争夺列车控制权。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Breathless",
-          "count": 1,
-          "summary": "SHHHH Studio公布了第一人称叙事恐怖惊悚游戏《Breathless》，玩家将扮演被困在海底倾覆残骸中的父亲亨利，为了信守承诺必须在氧气耗尽前逃离。",
+          "summary": "《超英派遣中心》第二季正式公布，承接前作剧情，玩家在第一季做出的选择将影响续作发展，目前开发进度尚处于早期阶段。",
           "summary_source": "llm"
         }
       ]
@@ -909,107 +998,6 @@
           "name": "十字军之王3",
           "count": 1,
           "summary": "玩家晒出拥有巨人、双性恋、私通者特质的护卫组合，吐槽护卫能防刺杀却不能催债，引发热议。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "article_count": 79,
-      "game_count": 41,
-      "untagged_count": 9,
-      "digest": "11月25日游戏行业资讯聚焦于《GTA6》的深度探索设计与玩家互动争议，以及《使命召唤：现代战争4》连续19年登顶美国月度销量榜的佳绩。此外，CDPR确认《巫师4》将实现技术飞跃，卡普空宣布《原始袭变》将于2027年停服，华纳兄弟探索处理《哈利波特》女版马尔福二创视频，以及《堡垒之夜》将联动《心跳文学部》等动态。",
-      "digest_source": "llm",
-      "input_hash": "f429ec4c1e6a9d56",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 27,
-          "summary": "探索高级设计总监科恩透露游戏内埋藏了多层次隐藏内容，玩家数月甚至数年后仍可能发现新秘密，部分秘密需留意环境细节或在特定时刻抵达指定地点才能触发。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 2,
-          "summary": "该作成功登顶2026年10月美国游戏销量榜，使《使命召唤》系列连续第19年在新作首发月份夺冠，创下始于2008年的纪录。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 2,
-          "summary": "CDPR CEO Michał Nowakowski表示，《巫师4》在技术与品质上将实现从《巫师3》到《巫师4》的飞跃，能够媲美《GTA5》到《GTA6》的进步。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "燕云十六声",
-          "count": 2,
-          "summary": "开发商Everstone Studio宣布游戏现已原生支持DLSS 5，利用神经渲染改善了场景光照、阴影与材质细节，这是第六款原生接入DLSS 5的游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Astario",
-          "count": 1,
-          "summary": "太空工厂模拟游戏《Astario》已在Steam开启抢先体验，玩家可利用方块建造飞船、空间站，并通过管道和设备自动加工矿石。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Demon Tides",
-          "count": 1,
-          "summary": "发行商PM Studios宣布开放世界3D平台动作游戏《Demon Tides》将于2027年1月21日登陆PS5、Switch 2和Switch，首发包含新游戏+和随机模式。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "PUBG",
-          "count": 1,
-          "summary": "《PUBG》公布限定音乐计划“THE SQUAD”，组合“IVE”将作为首位参与艺人登场，该计划旨在结合游戏与音乐，强化IP增长结构。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仓库猎人模拟器",
-          "count": 1,
-          "summary": "寻宝竞拍游戏《仓库猎人模拟器》现已登陆PlayStation 5和Xbox Series X|S，玩家可体验竞拍寻宝寻找珍品的乐趣。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原始袭变",
-          "count": 1,
-          "summary": "卡普空宣布恐龙题材射击游戏《原始袭变》将于2027年9月30日12时结束服务，付费内容销售将先行终止。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心",
-          "count": 1,
-          "summary": "世界观多人射击新作《The CUBE》发布新预告，确认将登陆家用主机，游戏设定在一个由旋转立方体组成的神秘世界中。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "合金弹头",
-          "count": 1,
-          "summary": "SNK的街机游戏《合金弹头》正在改编为真人电影，马可、塔马、英里与菲奥四名经典角色将担任主角。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "哈利波特",
-          "count": 1,
-          "summary": "华纳兄弟探索确认对一批以女版德拉科·马尔福为题材的二创视频发起版权投诉，动画作者Holland经营的YouTube频道Next Realm Studios因收到13次警告被封禁。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堕落之主2",
-          "count": 1,
-          "summary": "《堕落之主2》将于2027年4月发售，具体发售日将在2026年12月公布，游戏将登陆PS5、Xbox Series X|S、Switch 2及PC平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堡垒之夜",
-          "count": 1,
-          "summary": "爆料称《堡垒之夜》将联动《心跳文学部》，四名文学部成员（纱世里、夏树、优里、莫妮卡）或最晚在12月1日登场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "定海",
-          "count": 1,
-          "summary": "杰仕登宣布自研动作RPG Roguelike游戏《定海》将于12月3日在Steam平台发售，玩家将进入以山海经与“大禹治水”为背景的东方奇幻世界。",
           "summary_source": "llm"
         }
       ]

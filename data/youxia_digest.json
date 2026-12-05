@@ -1,70 +1,99 @@
 {
-  "generated_at": "2026-12-04T11:13:12.624121+00:00",
+  "generated_at": "2026-12-05T03:48:23.045735+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-04",
-      "article_count": 114,
-      "game_count": 70,
-      "untagged_count": 25,
-      "digest": "今日游戏行业资讯丰富，R星针对《GTA6》密集NPC分布、赌场无法进入等玩家关切进行回应，并发布COS曼迪写真；EA确认《漫威钢铁侠》无微交易且将推实体版；卡普空公布《怪物猎人：荒野》Switch2版帧率测试数据及NS2同捆套装发售信息；索尼公布PS伙伴奖，Pearl Abyss的《红色沙漠》与《生化危机：安魂曲》同获大奖；Embark Studios宣布撤离射击游戏《ARC Raiders》上线XGP；拉瑞安新作《神界》被曝规模将超越《博德之门3》；Aniplex宣布《Fate/EXTRA Record》体验版将于12月18日上线。",
+      "date": "2026-12-05",
+      "article_count": 7,
+      "game_count": 3,
+      "untagged_count": 4,
+      "digest": "2026年12月5日整体围绕游戏行业动态展开，当天游侠网共发布7条新闻，涉及3款游戏，其中未指向具体游戏4条。重点围绕《GTA6》的隐藏情侣彩蛋互动、《燕云》的跨界新内容与二周年版本更新、《神偷：灰烬统治》的定档上线及策略玩法变化等展开，多元游戏动态呈现行业相关信息，为玩家关注相关内容。",
       "digest_source": "llm",
-      "input_hash": "e2bc405c0543afc8",
+      "input_hash": "e892641858594cf1",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 12,
-          "summary": "R星回应玩家关切，解释游戏中超3.3万个独特NPC的分布逻辑，并针对两座无法进入的赌场表示是为长线运营铺路，同时发布性感邻居曼迪的COS写真。",
+          "count": 1,
+          "summary": "这款游戏的当天动态细节拉满，揭示了隐藏情侣彩蛋玩法，玩家可发现彩蛋，用双主角携小刀到老歌利亚巨树刻爱心，该玩法能提升好感以解锁好结局，相关彩蛋互动值得玩家留意获取。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "燕云",
+          "count": 1,
+          "summary": "这款游戏的当天动态跨界带来惊喜内容，联动底特律与天国拯救2，并且其十六声前瞻会公布二周年版本，新增盘龙棍、姑苏区域，同时还有多款游戏与文博联动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神偷：灰烬统治",
+          "count": 1,
+          "summary": "这款游戏的当天动态系列新作定档，定在2027夏季上线PC，改为回合制潜行加卡组构筑，且原版核心人员参与开发。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "article_count": 125,
+      "game_count": 74,
+      "untagged_count": 31,
+      "digest": "2026年12月4日游戏资讯聚焦多款大作动态，R星详细阐述《GTA6》超3.3万个独特NPC的细节，并回应赌场无法进入的问题；卡普空公布《怪物猎人：荒野》Switch 2版帧率测试及NS2同捆套装发售信息；拉瑞安新作《神界》被曝规模将超越《博德之门3》；此外《漫威钢铁侠》确认无微交易并推出实体版，《守望先锋》新英雄哈德森定档12月8日，EA确认《ARC Raiders》登陆XGP。",
+      "digest_source": "llm",
+      "input_hash": "4d3051eb9a969eea",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 13,
+          "summary": "R星解释游戏内NPC数量达3.3万个，并回应玩家无法进入地图上赌场的疑问，称其为长线运营铺路。",
           "summary_source": "llm"
         },
         {
           "name": "漫威钢铁侠",
           "count": 4,
-          "summary": "EA确认游戏不含任何微交易，将推出实体光盘版本，官方同时发布了画面出色且打击感十足的正式预告片。",
+          "summary": "Motive Studios确认游戏不含任何微交易，将推出实体光盘版本，并发布了正式预告片。",
           "summary_source": "llm"
         },
         {
           "name": "守望先锋",
           "count": 2,
-          "summary": "暴雪披露新英雄哈德森将于12月8日随第6赛季上线，OWCS 2026总决赛中三支韩国阵容全胜晋级，中国战队Weibo Gaming锁定四强席位。",
+          "summary": "暴雪披露新英雄哈德森将于12月8日随第6赛季上线，OWCS 2026总决赛中三支韩国队伍全胜晋级。",
           "summary_source": "llm"
         },
         {
           "name": "怪物猎人：荒野",
           "count": 2,
-          "summary": "Switch2版性能测试显示帧率约为50帧，任天堂官方宣布Switch2与游戏数字版同捆套装已于12月4日发售，售价2564元。",
+          "summary": "Switch 2版在性能模式下帧率约为50帧，卡普空宣布NS2同捆套装已于12月4日发售。",
           "summary_source": "llm"
         },
         {
           "name": "怪猎：荒野",
           "count": 2,
-          "summary": "卡普空调整本体老地图视觉，去饱和滤镜被调低，游戏画面明显比发售时更鲜艳；为纪念NS2版发售，卡普空重新开启周边抽奖活动。",
+          "summary": "卡普空调整本体老地图画面，去饱和滤镜被调低，并开启周边抽奖庆祝NS2版发售。",
           "summary_source": "llm"
         },
         {
           "name": "神界",
           "count": 2,
-          "summary": "拉瑞安新作《神界》被曝核心设计为玩家一举一动都能改变世界，负责人表示游戏规模将比《博德之门3》更具野心，甚至让BG3看起来像线性游戏。",
+          "summary": "拉瑞安新作《神界》被曝比《博德之门3》更具野心，规模将大如非线性宇宙。",
           "summary_source": "llm"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "《红色沙漠》与《生化危机：安魂曲》同获PS伙伴奖2026大奖，两款游戏此前在TGA上表现不佳，但获得了索尼的认可。",
+          "summary": "《红色沙漠》与《生化危机：安魂曲》同获PlayStation Partner Awards 2026大奖。",
           "summary_source": "llm"
         },
         {
           "name": "ARC Raiders",
           "count": 1,
-          "summary": "撤离射击游戏《ARC Raiders》已上线Xbox Game Pass和PC Game Pass，订阅会员可免费游玩。",
+          "summary": "Embark Studios宣布多人撤离射击游戏《ARC Raiders》已上线Xbox Game Pass和PC Game Pass。",
           "summary_source": "llm"
         },
         {
           "name": "DOTA2",
           "count": 1,
-          "summary": "新版本更新中挖出半条命3相关代码，暗示游戏可能加入时停机制与冰雪场景。",
+          "summary": "《DOTA2》新版本更新中暗藏半条命3相关代码，暗示时停机制与冰雪场景。",
           "summary_source": "llm"
         },
         {
@@ -76,31 +105,31 @@
         {
           "name": "HUNGER",
           "count": 1,
-          "summary": "撤离射击游戏《HUNGER》在Steam抢先体验中获特别好评，但中文区评价较差，玩家吐槽定价高、无中文及内容变化小。",
+          "summary": "撤离射击《HUNGER》Steam抢先体验获特别好评，但中文区评价较差。",
           "summary_source": "llm"
         },
         {
           "name": "STRANGER THAN HEAVEN",
           "count": 1,
-          "summary": "世嘉公布《异于天堂》第三部「大阪·南区」剧情预告，游戏将于2027年1月15日登陆PS5、Xbox与PC，并加入Game Pass。",
+          "summary": "世嘉公布《异于天堂》第三部「大阪·南区」剧情预告，游戏将于2027年1月15日登陆多平台。",
           "summary_source": "llm"
         },
         {
           "name": "三国群英传：武魂",
           "count": 1,
-          "summary": "宇峻奥汀旗下3D对战格斗游戏《三国群英传：武魂》今日正式开启第三次Steam DEMO免费试玩。",
+          "summary": "宇峻奥汀旗下《三国群英传：武魂》第三次Steam DEMO测试今日正式开启。",
           "summary_source": "llm"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "BLG辅助选手ON在直播挑战《空洞骑士：丝之歌》时，在第三幕对阵失心蕾丝连死19次后遗憾下播。",
+          "summary": "BLG辅助选手ON在直播挑战《空洞骑士：丝之歌》时，对阵BOSS连续阵亡19次后下播。",
           "summary_source": "llm"
         },
         {
           "name": "严阵以待",
           "count": 1,
-          "summary": "战术射击游戏《严阵以待》Fifth Gate资料片现已正式上线，新增三则任务和VIP护送目标。",
+          "summary": "战术射击《严阵以待》Fifth Gate资料片现已正式上线，登陆PlayStation 5、Xbox Series与PC。",
           "summary_source": "llm"
         }
       ]
@@ -612,17 +641,17 @@
     },
     {
       "date": "2026-11-28",
-      "article_count": 51,
-      "game_count": 24,
+      "article_count": 52,
+      "game_count": 25,
       "untagged_count": 19,
-      "digest": "今日游戏资讯聚焦于《GTA6》的民间移植、破解传播及剧情剧透争议，以及《空洞骑士：丝之歌》免费DLC定档等重磅消息。此外，EA《FC27》使用已故解说员AI配音引发讨论，《影之刃零》推送更新，多款新作如《世界虚幻管理联盟》开启测试，GOG免费赠送《尸变纪元2》。",
+      "digest": "今日游戏资讯聚焦于《GTA6》的民间移植、剧情剧透及陪产争议，以及《空洞骑士：丝之歌》免费DLC定档。此外，《影之刃零》推送更新，EA《FC27》利用AI重现已故解说员配音引发讨论，多款新作如《世界虚幻管理联盟》及《战锤40K：战争黎明4》公布发售或测试计划。",
       "digest_source": "llm",
-      "input_hash": "d5da5ef0da99ef91",
+      "input_hash": "168ededb339ccdb3",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 7,
-          "summary": "民间开发者将游戏移植至Mac引发关注，男子陪产玩《GTA6》遭网友批评，游戏被破解后大范围传播，制作人透露曾祈祷剧情不泄露。",
+          "summary": "民间开发者将游戏移植至Mac引发关注，制作人在采访中透露曾祈祷儿子剧情不泄露，同时男子陪产玩该游戏遭网友批评，游戏还被破解传播。",
           "summary_source": "llm"
         },
         {
@@ -634,79 +663,79 @@
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "游戏推送版本1.0304629更新，新增战斗辅助与视角控制选项，补丁大小约7GB。",
+          "summary": "游戏在全平台推送版本更新，新增战斗辅助与视角控制选项，补丁大小约7GB。",
           "summary_source": "llm"
         },
         {
           "name": "FC27",
           "count": 1,
-          "summary": "EA《FC27》上线已故解说员John Motson的AI重建配音，家属同意并获得付费授权，但引发部分人士质疑。",
+          "summary": "EA确认《EA SPORTS FC 27》已上线已故解说员John Motson的AI重建配音，家属同意并获得付费授权，此举引发争议。",
           "summary_source": "llm"
         },
         {
           "name": "Fate",
           "count": 1,
-          "summary": "Aniplex与TYPE-MOON公布《Fate/EXTRA Record》第二弹卧藤阵营角色预告，介绍卧藤门司及其从者，游戏计划2027年1月28日发售。",
+          "summary": "Aniplex与TYPE-MOON公布《Fate/EXTRA Record》第二弹角色预告，介绍卧藤阵营角色，游戏计划于2027年1月28日发售。",
           "summary_source": "llm"
         },
         {
           "name": "世界虚幻管理联盟：WPCA",
           "count": 1,
-          "summary": "KRAFTON与5minlab公布新世界预告，宣布《世界虚幻管理联盟：WPCA》将于12月16日至22日在PS5和PC开启封闭测试。",
+          "summary": "KRAFTON与5minlab公布新世界预告，宣布首次封闭测试将于12月16日至22日在PS5和PC举行。",
           "summary_source": "llm"
         },
         {
           "name": "只管拔草",
           "count": 1,
-          "summary": "日本团队C-Chicken解压新作《只管拔草》上线Steam，支持6人联机，玩家可拔除10万株草并升级趣味工具。",
+          "summary": "日本团队解压新作《只管拔草》上线Steam，支持6人联机，目标拔光10万株草。",
           "summary_source": "llm"
         },
         {
           "name": "寂静岭",
           "count": 1,
-          "summary": "独立开发者keklick1337发布Silent Hill PC项目，可在Windows、Linux、macOS和安卓平台原生运行初代《寂静岭》。",
+          "summary": "独立开发者发布Silent Hill PC项目，可在Windows、Linux、macOS和安卓平台原生运行初代《寂静岭》。",
           "summary_source": "llm"
         },
         {
           "name": "尤卡莱莉与无妄巢穴",
           "count": 1,
-          "summary": "Playtonic宣布《尤卡莱莉与无妄巢穴》决定版12月15日登陆PS5、Switch 2与PC，但不会登陆Xbox，工作室为此致歉。",
+          "summary": "Playtonic宣布决定版12月15日登陆PS5、Switch 2与PC，但不会登陆Xbox，工作室为此致歉。",
           "summary_source": "llm"
         },
         {
           "name": "尸变纪元2",
           "count": 1,
-          "summary": "GOG平台限时免费赠送回合制丧尸生存游戏《尸变纪元2》，玩家可在11月30日前将游戏免费加入游戏库。",
+          "summary": "GOG平台限时免费赠送回合制丧尸生存游戏《尸变纪元2》，玩家可在11月30日前领取。",
           "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 1,
-          "summary": "如龙工作室制作人坂本宽之表示《异于天堂》将提供休闲模式和自动回血选项，方便不擅长动作的玩家体验。",
+          "summary": "如龙工作室制作人表示游戏将提供休闲模式和自动回血选项，方便不擅长动作的玩家体验。",
           "summary_source": "llm"
         },
         {
           "name": "怪物仙境4",
           "count": 1,
-          "summary": "《勇者斗恶龙怪物仙境4》制作人白石拓磨表示新怪物名称与造型由总监督堀井雄二最终拍板，并介绍了带宠探索等新玩法。",
+          "summary": "制作人白石拓磨接受采访，介绍新怪物由堀井雄二最终拍板，并介绍了带宠探索等新玩法。",
           "summary_source": "llm"
         },
         {
           "name": "战锤40K：战争黎明4",
           "count": 1,
-          "summary": "Deep Silver宣布《战锤40K：战争黎明4》免费涂装演示已在Steam上线，游戏计划12月3日发售。",
+          "summary": "Deep Silver宣布免费涂装演示已在Steam上线，游戏计划12月3日发售。",
           "summary_source": "llm"
         },
         {
           "name": "数码宝贝：阿利西翁",
           "count": 1,
-          "summary": "《数码宝贝：阿利西翁》登陆移动端，在183个国家免费上线，预约超45万。",
+          "summary": "《数码宝贝：阿利西翁》在183个国家移动端免费上线，预约超45万。",
           "summary_source": "llm"
         },
         {
           "name": "斯普拉遁3",
           "count": 1,
-          "summary": "《斯普拉遁3》推送12.0.1补丁，修复蛮颓比赛挑战匹配故障，并公布联机与回放版本兼容规则。",
+          "summary": "游戏推送12.0.1补丁，修复了蛮颓比赛挑战匹配故障，并公布联机与回放版本兼容规则。",
           "summary_source": "llm"
         }
       ]
@@ -909,107 +938,6 @@
           "name": "宝可梦：风/波",
           "count": 1,
           "summary": "有玩家建议为向日花怪、尖牙笼等五只冷门宝可梦新增进化形态，以补齐对战定位。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "article_count": 99,
-      "game_count": 32,
-      "untagged_count": 37,
-      "digest": "R星针对《GTA6》PC移植项目展开全面封杀，甚至向仅发布技术观察视频的博主发出DMCA警告，同时玩家利用哈姆雷特镇漏洞在10分钟内刷出10万美元。卡普空宣布多人射击游戏《原始袭变》将于2027年9月29日关服。CDPR与索尼达成合作，PlayStation将成为《巫师4》独家宣传阵地，并定调该作将实现代际跃迁。铃空游戏宣布国产动作冒险游戏《昭和米国物语》将于2027年10月28日发售。",
-      "digest_source": "llm",
-      "input_hash": "877246d491ecfa78",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 23,
-          "summary": "R星对PC移植项目展开全面封杀，甚至向仅发布技术观察视频的博主发出DMCA警告，玩家利用哈姆雷特镇漏洞在10分钟内刷出10万美元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原始袭变",
-          "count": 3,
-          "summary": "卡普空宣布多人射击游戏《原始袭变》将于2027年9月29日关服，官方公布了分三阶段的停运时间表。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 3,
-          "summary": "CDPR与索尼达成合作，PlayStation将成为《巫师4》独家宣传阵地，联席CEO定调该作将实现代际跃迁。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "昭和米国物语",
-          "count": 3,
-          "summary": "铃空游戏宣布国产动作冒险游戏《昭和米国物语》将于2027年10月28日登陆PS5与PC（Steam）。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "暗黑破坏神4",
-          "count": 2,
-          "summary": "暴雪公布第十六赛季“泰瑞尔的豪赌”，并宣布《暗黑破坏神4》本体限时免费。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "黎明杀机",
-          "count": 2,
-          "summary": "《黎明杀机》×《断魂小丑》联动DLC正式发售，同步带来原创地图“哈茨霍恩购物中心”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FC27",
-          "count": 1,
-          "summary": "EA体育在《EA FC 27》中加入AI生成的传奇解说约翰・莫特森台词，以数字化形式向其致敬。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "MELTY BLOOD: TWI-LUMINA",
-          "count": 1,
-          "summary": "2D对战格斗游戏《MELTY BLOOD: TWI-LUMINA》公开由武内崇全新绘制的主视觉图及最新PV，全新可操作角色“弓塚五月”登场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "PUBG",
-          "count": 1,
-          "summary": "PUBG公布限定音乐计划“THE SQUAD”，组合“IVE”将作为首位参与艺人登场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "半条命3",
-          "count": 1,
-          "summary": "外媒爆料《半条命3》将引入“回溯”机制，玩家重返已探索区域时，留下的物品和造成的破坏痕迹将不再被重置。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心",
-          "count": 1,
-          "summary": "《原子之心》新作《原子之心：The CUBE》公开新预告，定位多人RPG射击，计划2027年发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堕落之主2",
-          "count": 1,
-          "summary": "CI Games确认《堕落之主2》延期至2027年4月发售，具体日期预计12月公布。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堡垒之夜",
-          "count": 1,
-          "summary": "知名爆料博主HYPEX称《堡垒之夜》一周内或将联动《心动文学俱乐部》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达",
-          "count": 1,
-          "summary": "英国默西塞德郡警方发布趣味抓捕视频，借用《塞尔达传说：时之笛》的创意将行动取名“犯罪之笛”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "小丑回魂",
-          "count": 1,
-          "summary": "《GTA6》里一处致敬恐怖经典《小丑回魂》的彩蛋被玩家发掘，惊悚角色潘尼怀斯在罪恶海滩的海马克特酒店等着玩家造访。",
           "summary_source": "llm"
         }
       ]
