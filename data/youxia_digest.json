@@ -1,100 +1,207 @@
 {
-  "generated_at": "2026-12-05T03:48:23.045735+00:00",
+  "generated_at": "2026-12-06T03:27:44.142341+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-05",
-      "article_count": 7,
+      "date": "2026-12-06",
+      "article_count": 11,
       "game_count": 3,
-      "untagged_count": 4,
-      "digest": "2026年12月5日整体围绕游戏行业动态展开，当天游侠网共发布7条新闻，涉及3款游戏，其中未指向具体游戏4条。重点围绕《GTA6》的隐藏情侣彩蛋互动、《燕云》的跨界新内容与二周年版本更新、《神偷：灰烬统治》的定档上线及策略玩法变化等展开，多元游戏动态呈现行业相关信息，为玩家关注相关内容。",
+      "untagged_count": 6,
+      "digest": "2026年12月6日，当日游侠网共发布11条新闻，涉及3款游戏，围绕游戏内容发布、配置要求、源代码泄露及创作动态等方面展开，部分未明确指向具体游戏，整体呈现多类型游戏资讯交织的局面。",
       "digest_source": "llm",
-      "input_hash": "e892641858594cf1",
+      "input_hash": "c494af221f0f7ed6",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 1,
-          "summary": "这款游戏的当天动态细节拉满，揭示了隐藏情侣彩蛋玩法，玩家可发现彩蛋，用双主角携小刀到老歌利亚巨树刻爱心，该玩法能提升好感以解锁好结局，相关彩蛋互动值得玩家留意获取。",
+          "count": 2,
+          "summary": "工作室官宣！《GTA6》内置两部动画 制作团队激动发文 —— Titmouse工作室发文，确认给GTA6制作两部内置动画，包含家庭故事和猫咪侦探短片。",
           "summary_source": "llm"
         },
         {
-          "name": "燕云",
-          "count": 1,
-          "summary": "这款游戏的当天动态跨界带来惊喜内容，联动底特律与天国拯救2，并且其十六声前瞻会公布二周年版本，新增盘龙棍、姑苏区域，同时还有多款游戏与文博联动。",
+          "name": "仙剑四RE",
+          "count": 2,
+          "summary": "《仙剑四RE》PC配置：推荐3070 Ti  硬盘预留130GB —— 近日，《仙剑奇侠传四：重制版》PC配置需求现已公开，推荐3070 Ti处理器、130GB硬盘预留。",
           "summary_source": "llm"
         },
         {
-          "name": "神偷：灰烬统治",
+          "name": "求生之路2",
           "count": 1,
-          "summary": "这款游戏的当天动态系列新作定档，定在2027夏季上线PC，改为回合制潜行加卡组构筑，且原版核心人员参与开发。",
+          "summary": "《求生之路2》源代码泄露！内含早期Terror Strike原型 —— 《传送门2》源代码泄露还不到一周，Valve另一款游戏《求生之路2》也出现类似情况。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "article_count": 49,
+      "game_count": 33,
+      "untagged_count": 11,
+      "digest": "今日游戏资讯聚焦于《GTA6》的PC版发售时间预测、销量数据及玩家热度，同时《仙剑四重制版》与《三国杀》系列迎来周年庆更新，此外《GT赛车7》销量突破、乐高PS套装实现真机运行以及《卧龙2》设计稿更正等动态也引发关注。",
+      "digest_source": "llm",
+      "input_hash": "6354754f145b0d6c",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 6,
+          "summary": "IGN预测PC版发售时间，媒体调侃“GTA寡妇”现象，玩家吐槽终极版内容，数据显示90%玩家未通关。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GT赛车7",
+          "count": 1,
+          "summary": "制作人山内一典宣布销量近1500万份，超越系列前作成为最畅销作品。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Game Informer",
+          "count": 1,
+          "summary": "前员工集体谴责GameStop拍卖编辑部资料库，认为此举无耻。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "PlayStation",
+          "count": 1,
+          "summary": "瑞士团队Substance Labs众筹达标，改装乐高PlayStation套装可运行真游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "三国杀OL",
+          "count": 1,
+          "summary": "周年庆版本上线，推出多重福利与魔张角武将。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "三国杀一将成名",
+          "count": 1,
+          "summary": "周年庆“神奇黄豆年”开启，新武将冥赵云登场。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仙剑三重制版",
+          "count": 1,
+          "summary": "官方正式宣布立项，老玩家期待重制。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仙剑四RE",
+          "count": 1,
+          "summary": "新预告公布神秘女子形象，引发玩家对角色设计的讨论。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仙剑奇侠传四：重制版",
+          "count": 1,
+          "summary": "在仙剑嘉年华现场发布全新宣传片，展示惊艳画面。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "侠盗猎车手",
+          "count": 1,
+          "summary": "PS1初代因GTA6热度被炒，一张原封未拆的拍出2.5万美元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "卧龙2",
+          "count": 1,
+          "summary": "官方发布更正说明，确认刘备设计稿中“刘”字误标为“孙”。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "原子之心",
+          "count": 1,
+          "summary": "杰夫确认参展TGA，公布共享世界射击RPG新作《The CUBE》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "命运方舟",
+          "count": 1,
+          "summary": "Smilegate宣布Part2大改版，推出16槽位新装备并移除拍卖行。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宝可梦",
+          "count": 1,
+          "summary": "任天堂跌出日本专利榜前十，万代南梦宫与索尼互娱登顶。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师",
+          "count": 1,
+          "summary": "华沙议会通过将CDPR总部附近街道命名为“利维亚的杰洛特”。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-04",
-      "article_count": 125,
-      "game_count": 74,
-      "untagged_count": 31,
-      "digest": "2026年12月4日游戏资讯聚焦多款大作动态，R星详细阐述《GTA6》超3.3万个独特NPC的细节，并回应赌场无法进入的问题；卡普空公布《怪物猎人：荒野》Switch 2版帧率测试及NS2同捆套装发售信息；拉瑞安新作《神界》被曝规模将超越《博德之门3》；此外《漫威钢铁侠》确认无微交易并推出实体版，《守望先锋》新英雄哈德森定档12月8日，EA确认《ARC Raiders》登陆XGP。",
-      "digest_source": "llm",
-      "input_hash": "4d3051eb9a969eea",
+      "article_count": 134,
+      "game_count": 77,
+      "untagged_count": 33,
+      "digest": "12月4日 游侠网 共 134 条新闻，涉及 77 款游戏。报道最集中的是《GTA6》（13 条）、《神界》（5 条）、《漫威钢铁侠》（4 条）。另有 33 条未指向具体游戏的行业或平台资讯。另外还有《守望先锋》（2 条）、《怪物猎人：荒野》（2 条）、《怪猎：荒野》（2 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "daa5de433c09ac77",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 13,
-          "summary": "R星解释游戏内NPC数量达3.3万个，并回应玩家无法进入地图上赌场的疑问，称其为长线运营铺路。",
-          "summary_source": "llm"
+          "summary": "《GTA6》罪恶城为何热闹？R星：有超3.3万个独特NPC；国外小姐姐COS《GTA6》曼迪：性感火辣 身材超极品；R星首度回应《GTA6》为何赌场紧闭！为长线运营铺路（当天共 13 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "神界",
+          "count": 5,
+          "summary": "拉瑞安《神界》新机制：一举一动都能改变整个世界！；拉瑞安《神界》比《博德3》更野心 规模大如非线性宇宙；恐怖buff叠满！拉瑞安《神界》取材多部经典民俗恐怖片（当天共 5 条）",
+          "summary_source": "rules"
         },
         {
           "name": "漫威钢铁侠",
           "count": 4,
-          "summary": "Motive Studios确认游戏不含任何微交易，将推出实体光盘版本，并发布了正式预告片。",
-          "summary_source": "llm"
+          "summary": "玩家破防！《漫威钢铁侠》游戏面部还原度争议升级！；《漫威钢铁侠》确认有实体光盘！游戏不含任何微交易；《漫威钢铁侠》正式预告发布！画面出色 打击感十足（当天共 4 条）",
+          "summary_source": "rules"
         },
         {
           "name": "守望先锋",
           "count": 2,
-          "summary": "暴雪披露新英雄哈德森将于12月8日随第6赛季上线，OWCS 2026总决赛中三支韩国队伍全胜晋级。",
-          "summary_source": "llm"
+          "summary": "《守望先锋》新英雄哈德森将于12月8日登场！情报公布；《守望先锋》OWCS 2026总决赛 三支韩国阵容不败晋级。",
+          "summary_source": "rules"
         },
         {
           "name": "怪物猎人：荒野",
           "count": 2,
-          "summary": "Switch 2版在性能模式下帧率约为50帧，卡普空宣布NS2同捆套装已于12月4日发售。",
-          "summary_source": "llm"
+          "summary": "《怪物猎人：荒野》Switch2版测试：可以跑到约50帧！；《怪物猎人：荒野》NS2同捆套装发售！售价2564元。",
+          "summary_source": "rules"
         },
         {
           "name": "怪猎：荒野",
           "count": 2,
-          "summary": "卡普空调整本体老地图画面，去饱和滤镜被调低，并开启周边抽奖庆祝NS2版发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 2,
-          "summary": "拉瑞安新作《神界》被曝比《博德之门3》更具野心，规模将大如非线性宇宙。",
-          "summary_source": "llm"
+          "summary": "卡普空给老地图上色！《怪猎荒野》本体不再灰蒙蒙；庆祝NS2版发售！《怪猎：荒野》周边抽奖在日本返场。",
+          "summary_source": "rules"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "《红色沙漠》与《生化危机：安魂曲》同获PlayStation Partner Awards 2026大奖。",
-          "summary_source": "llm"
+          "summary": "《红色沙漠》《仁王3》遭TGA冷落 但却获得了PS大奖；PS伙伴奖2026揭晓：《红色沙漠》《安魂曲》同获大奖。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "雷曼：传奇再叙",
+          "count": 2,
+          "summary": "《雷曼：传奇再叙》发售数小时遭Denuvo虚拟机破解；《雷曼传奇再叙》Steam全球多半好评 国区评价褒贬不一。",
+          "summary_source": "rules"
         },
         {
           "name": "ARC Raiders",
           "count": 1,
-          "summary": "Embark Studios宣布多人撤离射击游戏《ARC Raiders》已上线Xbox Game Pass和PC Game Pass。",
-          "summary_source": "llm"
+          "summary": "《ARC Raiders》“空降”XGP，订阅会员可免费开玩。",
+          "summary_source": "rules"
         },
         {
           "name": "DOTA2",
           "count": 1,
-          "summary": "《DOTA2》新版本更新中暗藏半条命3相关代码，暗示时停机制与冰雪场景。",
-          "summary_source": "llm"
+          "summary": "《DOTA2》新版本暗藏暗示！半条命3或加入时停机制。",
+          "summary_source": "rules"
         },
         {
           "name": "Fate",
@@ -105,32 +212,26 @@
         {
           "name": "HUNGER",
           "count": 1,
-          "summary": "撤离射击《HUNGER》Steam抢先体验获特别好评，但中文区评价较差。",
-          "summary_source": "llm"
+          "summary": "PvPvE撤离射击《HUNGER》登陆Steam 全球评价特别好评。",
+          "summary_source": "rules"
         },
         {
           "name": "STRANGER THAN HEAVEN",
           "count": 1,
-          "summary": "世嘉公布《异于天堂》第三部「大阪·南区」剧情预告，游戏将于2027年1月15日登陆多平台。",
-          "summary_source": "llm"
+          "summary": "《STRANGER THAN HEAVEN》“大阪·南区”剧情预告片现已公开 大东真在演艺界打响名号的城市。",
+          "summary_source": "rules"
         },
         {
           "name": "三国群英传：武魂",
           "count": 1,
-          "summary": "宇峻奥汀旗下《三国群英传：武魂》第三次Steam DEMO测试今日正式开启。",
-          "summary_source": "llm"
+          "summary": "《三国群英传：武魂》（原：三国群英传：格斗版）Steam 第三次 DEMO 测试今日正式开启！。",
+          "summary_source": "rules"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "BLG辅助选手ON在直播挑战《空洞骑士：丝之歌》时，对阵BOSS连续阵亡19次后下播。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "严阵以待",
-          "count": 1,
-          "summary": "战术射击《严阵以待》Fifth Gate资料片现已正式上线，登陆PlayStation 5、Xbox Series与PC。",
-          "summary_source": "llm"
+          "summary": "BLG辅助挑战《丝之歌》被BOSS打破防！连死19次下播。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -837,107 +938,6 @@
           "name": "巫师3：狂猎 — 重制版",
           "count": 1,
           "summary": "黑五促销开启，限时4折优惠。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "article_count": 103,
-      "game_count": 39,
-      "untagged_count": 39,
-      "digest": "今日资讯聚焦于《GTA6》的深度挖掘与PC移植进展，同时《影之刃零》公布大反派建模并预告7GB性能优化补丁。此外，《现代战争4》登顶美国10月销量榜，滨口直树确认《FF7启示》有换装系统，《信长之野望：飞翔》定档2027年3月，多款新作如《PICROSS S CLIMAX》、《合金弹头》真人电影及《半条命3》传闻引发关注。",
-      "digest_source": "llm",
-      "input_hash": "e997debc79197e75",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 24,
-          "summary": "Rockstar在马尔贝尔酒店藏有致敬寂静岭的彩蛋，引发玩家热议；早报透露PC移植新进展，开发团队规模较1997年扩张约428倍。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "灵游坊公开大反派“梦华”的高清3D建模，随后宣布将于11月28日推送7GB补丁，重点优化内存占用及雪地场景性能。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "现代战争4",
-          "count": 2,
-          "summary": "用户测试发现新驱动在2K分辨率下帧数竟降低19帧，同时该作登顶美国10月销量榜，实现系列连续19年首发月夺冠。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FF7启示",
-          "count": 1,
-          "summary": "制作人滨口直树确认游戏内置换装系统，但拒绝承诺电影版服装加入，仅表示会有多种服装可供搭配。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "PICROSS S CLIMAX",
-          "count": 1,
-          "summary": "Jupiter宣布该作将于12月10日登陆Switch 2与Switch，这是系列首款实体版，收录1,020道谜题。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴5",
-          "count": 1,
-          "summary": "模组社区推出离谱新Mod，让玩家在0.5%概率下释放“雷霆万钧”的放屁音效，引发玩家热议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "信长之野望·飞翔",
-          "count": 1,
-          "summary": "光荣特库摩公布宣传影片，正式将发售日期定档2027年3月12日。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "信长之野望：飞翔",
-          "count": 1,
-          "summary": "游戏Steam预购开启，普通版定价348元，豪华版定价488元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "半条命3",
-          "count": 1,
-          "summary": "传闻称该作可能采用“无缝关卡加载”技术，即区域在后台读取以消除加载画面，但Valve至今未确认项目存在。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "危机曙光",
-          "count": 1,
-          "summary": "“曙光测试”于11月26日开启，覆盖PC与安卓平台，支持千人同服，提供1200平方公里废土生存体验。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "合金弹头",
-          "count": 1,
-          "summary": "SNK经典游戏将改编为好莱坞真人电影，由James Morosini担任编剧。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "嘎嘎猎杀组",
-          "count": 1,
-          "summary": "多人合作恶搞狩猎模拟游戏试玩版今日在Steam开放，支持1-4人在线组队。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "四海兄弟",
-          "count": 1,
-          "summary": "某合作工作室透露，在开发《四海兄弟：故乡》DLC时，原计划将750余个灰盒资产推进至最终品质。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "地平线6",
-          "count": 1,
-          "summary": "官方首次回应痛车争议，公布审核机制、处罚数据及后续改进方向，表示可二次换人再申诉审核。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦：风/波",
-          "count": 1,
-          "summary": "有玩家建议为向日花怪、尖牙笼等五只冷门宝可梦新增进化形态，以补齐对战定位。",
           "summary_source": "llm"
         }
       ]

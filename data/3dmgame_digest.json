@@ -1,95 +1,160 @@
 {
-  "generated_at": "2026-12-05T03:44:58.478487+00:00",
+  "generated_at": "2026-12-06T03:22:40.094416+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-05",
-      "article_count": 18,
-      "game_count": 13,
-      "untagged_count": 4,
-      "digest": "今日游戏资讯聚焦于多款大作的深度解析与更新，《GTA6》获评论界对其角色塑造的深度解读；《堡垒之夜》与《漫威金刚狼》同步更新内容，前者开启新篇章联动，后者新增高难度模式；《十字军之王3》总监承认DLC文案使用AI导致质量翻车。此外，《漫威钢铁侠》预告片泄露后提前公开，拉瑞安新作《神界》强调选择影响深远，多款游戏公布发售计划或开启试玩。",
+      "date": "2026-12-06",
+      "article_count": 10,
+      "game_count": 7,
+      "untagged_count": 0,
+      "digest": "今日游戏资讯聚焦于《GTA6》非官方PC移植版在RTX 5090上实现4K/50帧的突破性进展，以及《生化危机：维罗妮卡》确认将于12月11日TGA亮相。此外，《Everbloom》公布将于2027年登陆Switch 2，The Good Stuff发布了节奏跳台与约会模拟新作《丝绒：借来的光》，2K疑似推出《生化奇兵》遗产合集，而《真人快打》主创Ed Boon则确认新作不会重启系列。",
       "digest_source": "llm",
-      "input_hash": "41ac2e8128ed0ad2",
+      "input_hash": "b1b70af04695163d",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 2,
-          "summary": "ComicBook刊发评论，将杰森与崔佛对比，认为杰森的克制衬托了露西亚的野心，两人性格差异将直接影响故事走向。",
+          "count": 4,
+          "summary": "玩家社区开发的非官方PC移植版CNF取得重大进展，在RTX 5090上可实现4K分辨率最高50帧，中低端显卡运行帧率甚至超过PS5版本，尽管Take-Two持续通过DMCA投诉打击，该项目仍在继续。",
           "summary_source": "llm"
+        },
+        {
+          "name": "Everbloom",
+          "count": 1,
+          "summary": "农场模拟游戏《Everbloom》计划于2027年春季登陆Switch 2，支持单人及最多4人合作，融合了《集合啦！动物森友会》与《星露谷物语》元素，开发商Torbie Games尚未确定具体发售日期。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "三角符文",
+          "count": 1,
+          "summary": "《三角符文》作者托比·福克斯被曝结婚人设崩塌，本人发帖回应称“是我老婆”，此事源于粉丝深挖其与切尔西·桑德斯的社交互动细节，引发了粉丝群体的激烈反应。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "丝绒：借来的光",
+          "count": 1,
+          "summary": "The Good Stuff公布了结合节奏跳台与约会模拟的新作《丝绒：借来的光》，计划于2027年第一季度登陆Steam，玩家需在探索高塔的同时给三姐妹组合留下好印象以进行约会。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化危机：维罗妮卡",
+          "count": 1,
+          "summary": "《生化危机：维罗妮卡》确认将于12月11日TGA亮相，这是该作自6月Summer Game Fest公开后的首次再度亮相，重制版计划于2027年登陆PS5、Switch 2、PC和Xbox Series。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化奇兵：遗产合集",
+          "count": 1,
+          "summary": "澳大利亚分级网站出现《生化奇兵：遗产合集》和《生化奇兵：无限 遗产合集》的分级信息，暗示2K Games可能正在为这两款作品准备全新复刻，但具体改动内容尚未透露。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "真人快打",
+          "count": 1,
+          "summary": "《真人快打》系列主创Ed Boon确认下一作不会重启该系列，回应了此前关于NetherRealm Studios在开发《不义联盟3》时遇到问题及系列重启的传闻。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "article_count": 44,
+      "game_count": 27,
+      "untagged_count": 7,
+      "digest": "12月5日 3DMGame 共 44 条新闻，涉及 27 款游戏。报道最集中的是《GTA6》（8 条）、《堡垒之夜》（3 条）、《战锤40K：暗潮》（2 条）。另有 7 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "74ecd7df699d864e",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 8,
+          "summary": "《GTA6》引发“寡妇现象”：男友宁愿陪露西亚 也不愿陪现实女友；《GTA6》团队曾为首章酒吧任务紧张，要让多名角色的初见可信；卡莉·蕾·杰普森买PS5游玩《GTA6》，亲自体验配有自己歌曲的任务（当天共 8 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "堡垒之夜",
+          "count": 3,
+          "summary": "《堡垒之夜》重装双人赛回归2027电竞世界杯，BIG冠军组合直通；《堡垒之夜》赛季末加开3小时寻宝 海盗代币和黄金服装掉率提高；《堡垒之夜》无限篇章将于12月5日迎来《复仇者联盟：毁灭之日》联动。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "战锤40K：暗潮",
+          "count": 2,
+          "summary": "《战锤40K：暗潮》设计总监曾担忧热熔枪 成品成其最满意武器；《战锤40K：暗潮》见习修女新职业 鞭打队友增伤源自桌游设定。",
+          "summary_source": "rules"
         },
         {
           "name": "EA SPORTS FC 27",
           "count": 1,
-          "summary": "曼城选手Jafonso接受采访，称本作防守更依赖手动操作，窄阵打法比上一代更常见，搓射依然有效。",
-          "summary_source": "llm"
+          "summary": "曼城选手Jafonso谈《EA SPORTS FC 27》：防守更靠手动，窄阵更常见。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Unity",
+          "count": 1,
+          "summary": "Unity推出AI氛围编程工具 无需启动引擎即可开发游戏。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Wild n Chill",
+          "count": 1,
+          "summary": "温馨荒野生存游戏《Wild n Chill》公布 2027年8月发售。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仙剑奇侠传四 重制版",
+          "count": 1,
+          "summary": "《仙剑奇侠传四 重制版》全新预告 发售日、定价公开。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "光环",
+          "count": 1,
+          "summary": "传TGA 2026不会公布新《光环》和Helix主机消息。",
+          "summary_source": "rules"
         },
         {
           "name": "十字军之王3",
           "count": 1,
-          "summary": "总监亚历山大·奥尔特纳承认《丝绸与白银》DLC部分文案使用了AI工具，因质量未达标，发行商帕拉多克斯互动将着手优化。",
-          "summary_source": "llm"
+          "summary": "《十字军之王3》总监用AI撰写DLC内容 成品质量翻车。",
+          "summary_source": "rules"
         },
         {
-          "name": "堡垒之夜",
+          "name": "失落星船：马拉松",
           "count": 1,
-          "summary": "官方确认将于12月5日无限篇章推出《复仇者联盟：毁灭之日》联动，并开启第七章收官活动及第一赛季。",
-          "summary_source": "llm"
+          "summary": "《失落星船：马拉松》12月8日更新加入三人合作PvE远征。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "我的世界",
+          "count": 1,
+          "summary": "《我的世界》「深度冻结」12月8日上线，新增冰洞和冻伤僵尸。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "星球大战",
+          "count": 1,
+          "summary": "TGA 2026爆料：多款《星球大战》新作有望公布新消息。",
+          "summary_source": "rules"
         },
         {
           "name": "最终幻想14：水晶世界",
           "count": 1,
-          "summary": "专栏作者提出灾后前传构想，设想在手机和电脑上推出一款动作战斗MMO，让玩家参与重建。",
-          "summary_source": "llm"
+          "summary": "《最终幻想14：水晶世界》停运后，专栏作者提出动作前传构想。",
+          "summary_source": "rules"
         },
         {
           "name": "欧皇幸存者",
           "count": 1,
-          "summary": "韩国工作室TwoMenGames开发的3D肉鸽游戏《欧皇幸存者》于12月4日在Steam、Epic等平台发售，售价31元。",
-          "summary_source": "llm"
+          "summary": "转盘一响，黄金万两？肉鸽新作《欧皇幸存者》堂堂来袭！。",
+          "summary_source": "rules"
         },
         {
           "name": "漫威金刚狼",
           "count": 1,
-          "summary": "Insomniac Games为PS5版推出12月更新，加入《X战警 ’97》风格战衣、四项试炼及永久死亡模式“金刚狼之死”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "漫威钢铁侠",
-          "count": 1,
-          "summary": "杰森·施赖尔透露，在游戏片段泄露后，原定在游戏大奖首曝的预告已提前数周公开，游戏计划于2027年发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "王国之心4",
-          "count": 1,
-          "summary": "配音演员卡明斯透露再次为皮特录音，但《疯狂动物城》新世界仍未获官方确认。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 1,
-          "summary": "拉瑞安希望《神界》的选择影响比《博德之门3》更深远，玩家行动可能永久关闭部分选项，并恢复水能导电等元素互动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "统一计划",
-          "count": 1,
-          "summary": "像素心理生存恐怖游戏《统一计划》公布将于2027年夏季发售，登陆PC、主机及Switch，首发加入Xbox Game Pass。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "辐射76",
-          "count": 1,
-          "summary": "游戏开启第27赛季，Steam和Xbox基础版于12月2日至9日免费试玩，但未加入跨平台联机功能。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔兽世界",
-          "count": 1,
-          "summary": "团本指南详解组队装等门槛，建议玩家通过换装、每周奖励等方式补齐缺口，并注意避免大量特效导致的帧率下滑。",
-          "summary_source": "llm"
+          "summary": "《漫威金刚狼》更新 加入《X战警 ’97》风格战衣、四项试炼和永久死亡模式。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -897,107 +962,6 @@
           "name": "冰汽时代1886",
           "count": 1,
           "summary": "11 bit studios公布8个项目进展《冰汽时代1886》目标2028年上半年发售，采用虚幻引擎5重制的《冰汽时代1886》计划于2027年上半年完成Alpha版，目标是在2028年上半年发售。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "article_count": 100,
-      "game_count": 54,
-      "untagged_count": 19,
-      "digest": "今日游戏资讯聚焦于《GTA6》的非官方移植尝试与索尼的独家推广传闻，以及多款新作的发售与情报公布。SQUARE ENIX公布《浪漫沙加3错综宿命》新伙伴与交易系统，MOEDOKI宣布《Muv-Luv 少女庭园》全球上线并预告联动，Embark Studios为《ARC Raiders》开启赛季活动，NEXON公开《Embers of the Uncrowned》开发者展示会，Jupiter宣布《PICROSS S CLIMAX》登陆NS2/NS，Team Jade确认《三角洲行动》联动《合金装备Δ：食蛇者》，光荣特库摩公布《信长之野望：飞翔》发售日，GOG维护《劳拉》系列，SQUARE ENIX公布《勇者斗恶龙怪物仙境4》最终预告，玩家分享《十字军之王3》趣事。",
-      "digest_source": "llm",
-      "input_hash": "8d7314a4b219294d",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 27,
-          "summary": "非官方PC移植版在RX 580上启动，画面如幻灯片，另一名开发者用改过的分支在Windows 10上成功启动游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "浪漫沙加3 错综宿命",
-          "count": 2,
-          "summary": "SQUARE ENIX公开新伙伴、改进交易系统、茨威格大奖赛及合成法术，支持中文，Steam版定于2027年2月5日上市。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "ARC Raiders",
-          "count": 1,
-          "summary": "Embark Studios发布2.7.0补丁，开启赛季活动“灯火节”，新增突袭者项目、Nessuno装备套装及商店新品。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Aeterna Lucis",
-          "count": 1,
-          "summary": "为避开《空洞骑士：丝之歌》推迟一年，现定于2026年12月4日发售，开发团队调侃可能再次撞上其免费DLC。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Embers of the Uncrowned",
-          "count": 1,
-          "summary": "NEXON公开开发者展示会视频，介绍12月4日全球测试内容，包括新职业“暗夜追迹者”、新地区及大型RvR玩法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA",
-          "count": 1,
-          "summary": "爆料人Millie A称索尼以1.67亿美元拿下《GTA6》独家联合推广权，PlayStation成为主要推广合作方。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Muv Luv 少女庭园",
-          "count": 1,
-          "summary": "MOEDOKI宣布游戏已在Steam全球上线，将于12月1日开启与《Muv Luv：另类篇》的联动，推出三名角色。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Muv-Luv 少女庭园",
-          "count": 1,
-          "summary": "《Muv-Luv 少女庭园》全球Steam版发售公告！。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "PICROSS S CLIMAX",
-          "count": 1,
-          "summary": "Jupiter宣布游戏将于2026年12月10日在香港发售，登陆Nintendo Switch 2与Switch，收录1,020道谜题。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "三角洲行动",
-          "count": 1,
-          "summary": "确认将于2026年11月27日开启与《合金装备Δ：食蛇者》的联动，推出纸箱潜行动作、SR-3M步枪及Nox裸蛇外观。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "侠盗猎车6",
-          "count": 1,
-          "summary": "数据挖掘者Tex2公布主机版画质设置清单，显示PS5 Pro可能达到更高帧率，各版本存在差异。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "信长之野望：飞翔",
-          "count": 1,
-          "summary": "光荣特库摩宣布游戏将于2027年3月12日在日本及亚洲发售，登陆PS5、Switch 2和Steam，支持简中。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "劳拉与光之守护者",
-          "count": 1,
-          "summary": "GOG宣布将两款游戏纳入保护计划，维护与现代操作系统兼容性，在线多人功能也在维护范围内。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "勇者斗恶龙怪物仙境4",
-          "count": 1,
-          "summary": "SQUARE ENIX公布最终预告，游戏预计于2026年12月3日登陆多平台，Steam版定于12月4日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "十字军之王3",
-          "count": 1,
-          "summary": "玩家晒出拥有巨人、双性恋、私通者特质的护卫组合，吐槽护卫能防刺杀却不能催债，引发热议。",
           "summary_source": "llm"
         }
       ]
