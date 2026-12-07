@@ -1,77 +1,21 @@
 {
-  "generated_at": "2026-11-30T03:35:28.648530+00:00",
-  "week_start": "2026-11-23",
-  "week_end": "2026-11-29",
-  "article_count": 2089,
-  "game_count": 190,
-  "digest": "上周游戏行业资讯总量达2089条，涉及190款游戏，其中《GTA6》以747条资讯领跑综合热度榜，相关视频走红后引发林子祥和叶蒨文确认红馆演唱《敢爱敢做》的热议，同时R星借助Claude技术禁止AI复刻非官方PC版，并透露开发耗时久、持物动画打磨数月等细节。热度榜前十中，《伍六七：暗影交锋》、《无限大》、《镇魂街王者归来》、《星眠》、《拉尼亚》、《三国志：王道天下》、《剑隐侠踪录》等游戏均无具体资讯条数，但预约量分别达到254万、402万、32万、21万、16万、24万和39万。其他重点游戏动态方面，《影之刃零》更新了内存占用优化及相机设置，并修复了高负载卡顿问题，制作人还晒出与角色脸模的合影；《昭和米国物语》则集中发布了发售日、延期至2027年10月28日、已全部开发完成等消息，引发市场关注。",
+  "generated_at": "2026-12-07T03:45:29.385998+00:00",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "article_count": 1821,
+  "game_count": 237,
+  "digest": "上周游戏行业资讯总数达1821条，涉及237款游戏，热度榜上《伍六七：暗影交锋》《无限大》《镇魂街王者归来》《芙娅之魂》《漫画群星：大集结》及《三国志：王道天下》均无具体资讯源，仅《GTA6》以340条资讯领跑，其Steam 11月营收罕见负增长，非官方PC移植项目CNF取得重大进展，RTX 5090可实现4K/50帧，且线上模式或于上线首日以40美元单独销售。次席《影之刃零》获43条资讯，发售满月确认新玩法开发中，近半玩家已通关，Steam Deck 11月游玩榜新进前50，IGN大奖提名中未见其身影。库洛游戏新作《不完全燃烧》获4条资讯，PC技术测试定于12月25日开启，为库洛首款自研多人动作游戏。生活模拟游戏《星布谷地》获6条资讯，12月4日全球同步上线，GameSpot评价其星海航行缓解了重复采集的单调感。",
   "digest_source": "llm",
   "heat_formula": "热度 = 资讯量 30% + 跨源覆盖 15% + 预约量 18% + 社区（周内新增关注/评价/讨论）15% + TapTap 榜单名次 12% + 官方动态 7% + 评测讨论 3%；各项先对数归一（资讯满格 200 条），缺测的维度计 0、不倒扣，满分 100。",
-  "input_hash": "65b38d96dcbf7796",
+  "input_hash": "fcca64c53c93e211",
   "hot_ranking": [
     {
       "rank": 1,
-      "name": "GTA6",
-      "heat_score": 48.8,
-      "media_count": 747,
-      "source_count": 5,
-      "reservation_label": null,
-      "follow_delta_label": null,
-      "best_rank": null,
-      "rank_lists": [],
-      "official_count": 0,
-      "news": [
-        {
-          "title": "《GTA6》在印度火成社会现象！发售日集体狂欢",
-          "url": "https://www.gamersky.com/news/202611/2255696.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-29"
-        },
-        {
-          "title": "《GTA6》更新后被质疑画面缩水 博主实测称根本没变",
-          "url": "https://www.gamersky.com/news/202611/2255595.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-29"
-        }
-      ]
-    },
-    {
-      "rank": 2,
       "name": "伍六七：暗影交锋",
-      "heat_score": 42.2,
+      "heat_score": 42.8,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "254万",
-      "follow_delta_label": "3万",
-      "best_rank": 6,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 3,
-      "name": "无限大",
-      "heat_score": 41.8,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "402万",
-      "follow_delta_label": "3万",
-      "best_rank": 8,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 4,
-      "name": "镇魂街王者归来",
-      "heat_score": 40.4,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "32万",
+      "reservation_label": "257万",
       "follow_delta_label": "3万",
       "best_rank": 4,
       "rank_lists": [
@@ -81,7 +25,93 @@
       "news": []
     },
     {
+      "rank": 2,
+      "name": "无限大",
+      "heat_score": 42.0,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "405万",
+      "follow_delta_label": "3万",
+      "best_rank": 7,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 3,
+      "name": "GTA6",
+      "heat_score": 41.2,
+      "media_count": 340,
+      "source_count": 3,
+      "reservation_label": null,
+      "follow_delta_label": null,
+      "best_rank": null,
+      "rank_lists": [],
+      "official_count": 0,
+      "news": [
+        {
+          "title": "《GTA6》发售后 Steam 11月营收首度罕见负增长",
+          "url": "https://www.3dmgame.com/news/202612/3962406.html",
+          "source": "3DMGame",
+          "published_at": "2026-12-06"
+        },
+        {
+          "title": "消息称《GTA6》线上模式或于上线首日以40美元单独销售",
+          "url": "https://www.3dmgame.com/news/202612/3962404.html",
+          "source": "3DMGame",
+          "published_at": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "镇魂街王者归来",
+      "heat_score": 41.0,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "36万",
+      "follow_delta_label": "5万",
+      "best_rank": 5,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
       "rank": 5,
+      "name": "芙娅之魂",
+      "heat_score": 38.6,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "44万",
+      "follow_delta_label": "2万",
+      "best_rank": 11,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 6,
+      "name": "漫画群星：大集结",
+      "heat_score": 36.6,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "48万",
+      "follow_delta_label": "1万",
+      "best_rank": 16,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
+    },
+    {
+      "rank": 7,
       "name": "影之刃零",
       "heat_score": 36.4,
       "media_count": 43,
@@ -93,73 +123,50 @@
       "official_count": 0,
       "news": [
         {
-          "title": "《影之刃零》更新缩减内存占用 新增相机设置修复任务",
-          "url": "https://www.3dmgame.com/news/202611/3961567.html",
-          "source": "3DMGame",
-          "published_at": "2026-11-29"
+          "title": "如影破刃，致达本心！致态×《影之刃零》联名礼盒震撼上市",
+          "url": "https://www.ali213.net/news/html/2026-12/1058833.html",
+          "source": "游侠网",
+          "published_at": "2026-12-03"
         },
         {
-          "title": "《影之刃零》更新利好日本玩家！帮日本人读汉字",
-          "url": "https://www.gamersky.com/news/202611/2254390.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-29"
+          "title": "《影之刃零》发售满月确认新玩法开发中 近半玩家已通关",
+          "url": "https://www.3dmgame.com/news/202612/3961709.html",
+          "source": "3DMGame",
+          "published_at": "2026-12-01"
         }
       ]
     },
     {
-      "rank": 6,
-      "name": "星眠",
-      "heat_score": 35.5,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "21万",
-      "follow_delta_label": "2万",
-      "best_rank": 20,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 7,
-      "name": "拉尼亚",
-      "heat_score": 35.3,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "16万",
-      "follow_delta_label": "1万",
-      "best_rank": 16,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
       "rank": 8,
-      "name": "三国志：王道天下",
-      "heat_score": 34.3,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "24万",
-      "follow_delta_label": "1万",
-      "best_rank": 22,
+      "name": "不完全燃烧",
+      "heat_score": 35.6,
+      "media_count": 4,
+      "source_count": 4,
+      "reservation_label": null,
+      "follow_delta_label": null,
+      "best_rank": 3,
       "rank_lists": [
         "reserve"
       ],
       "official_count": 0,
-      "news": []
+      "news": [
+        {
+          "title": "库洛游戏首曝共斗新作《不完全燃烧》 PC技术测试12月25日开启",
+          "url": "https://www.3dmgame.com/news/202612/3962062.html",
+          "source": "3DMGame",
+          "published_at": "2026-12-03"
+        }
+      ]
     },
     {
       "rank": 9,
-      "name": "剑隐侠踪录",
-      "heat_score": 31.8,
+      "name": "三国志：王道天下",
+      "heat_score": 34.6,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "39万",
-      "follow_delta_label": "1万",
-      "best_rank": 35,
+      "reservation_label": "26万",
+      "follow_delta_label": "2万",
+      "best_rank": 25,
       "rank_lists": [
         "reserve"
       ],
@@ -168,27 +175,30 @@
     },
     {
       "rank": 10,
-      "name": "昭和米国物语",
-      "heat_score": 30.3,
-      "media_count": 14,
-      "source_count": 4,
+      "name": "星布谷地",
+      "heat_score": 34.3,
+      "media_count": 6,
+      "source_count": 3,
       "reservation_label": null,
       "follow_delta_label": null,
-      "best_rank": null,
-      "rank_lists": [],
+      "best_rank": 1,
+      "rank_lists": [
+        "hot",
+        "new"
+      ],
       "official_count": 0,
       "news": [
         {
-          "title": "《昭和米国物语》再次跳票：2027年10月28日发售、内容已全部完成",
-          "url": "http://www.gamelook.com.cn/2026/11/607274/",
+          "title": "12月预计27款新游上线：米哈游《星布谷地》乐元素《白银之城》腾讯《异人之下》登场",
+          "url": "http://www.gamelook.com.cn/2026/12/607724/",
           "source": "GameLook",
-          "published_at": "2026-11-26"
+          "published_at": "2026-12-02"
         },
         {
-          "title": "《昭和米国物语》定档2027年!首曝到发售要花6年",
-          "url": "https://www.gamersky.com/news/202611/2253115.shtml",
-          "source": "游民星空",
-          "published_at": "2026-11-25"
+          "title": "公测前夜的《星布谷地》：米哈游为什么“反着”做了一款生活模拟游戏？",
+          "url": "http://www.gamelook.com.cn/2026/12/607694/",
+          "source": "GameLook",
+          "published_at": "2026-12-02"
         }
       ]
     }

@@ -1,59 +1,208 @@
 {
-  "generated_at": "2026-12-06T03:22:40.094416+00:00",
+  "generated_at": "2026-12-07T03:32:25.836222+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-06",
-      "article_count": 10,
-      "game_count": 7,
-      "untagged_count": 0,
-      "digest": "今日游戏资讯聚焦于《GTA6》非官方PC移植版在RTX 5090上实现4K/50帧的突破性进展，以及《生化危机：维罗妮卡》确认将于12月11日TGA亮相。此外，《Everbloom》公布将于2027年登陆Switch 2，The Good Stuff发布了节奏跳台与约会模拟新作《丝绒：借来的光》，2K疑似推出《生化奇兵》遗产合集，而《真人快打》主创Ed Boon则确认新作不会重启系列。",
-      "digest_source": "llm",
-      "input_hash": "b1b70af04695163d",
+      "date": "2026-12-07",
+      "article_count": 44,
+      "game_count": 27,
+      "untagged_count": 8,
+      "digest": "12月7日 3DMGame 共 44 条新闻，涉及 27 款游戏。报道最集中的是《GTA6》（10 条）、《AWD工业：ELE-6》（1 条）、《上古卷轴6》（1 条）。另有 8 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "1bf1c4f39babc305",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 4,
-          "summary": "玩家社区开发的非官方PC移植版CNF取得重大进展，在RTX 5090上可实现4K分辨率最高50帧，中低端显卡运行帧率甚至超过PS5版本，尽管Take-Two持续通过DMCA投诉打击，该项目仍在继续。",
-          "summary_source": "llm"
+          "count": 10,
+          "summary": "Rockstar谈《GTA6》叙事设计 玩家要在消费和为主角圆梦存钱之间取舍；玩家回看《GTA6》早期宣传素材 称现有地图多处疑有变化；《GTA6》出现自由城明信片 玩家猜测《GTA7》将设于此（当天共 10 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "AWD工业：ELE-6",
+          "count": 1,
+          "summary": "多人射击生存游戏《AWD工业：ELE-6》开放Steam愿望单。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "B社邀25岁患癌玩家到总部试玩《上古卷轴6》早期版。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "任天堂明星大乱斗特别版",
+          "count": 1,
+          "summary": "法米通回顾《任天堂明星大乱斗特别版》 历代斗士齐聚。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "使命召唤",
+          "count": 1,
+          "summary": "《使命召唤》主播因价值观冲突退掉《GTA6》引发热议！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "女神异闻录",
+          "count": 1,
+          "summary": "《女神异闻录》初代重制传闻后！Atlus仍在讨论重制系列早期作品。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "守护阿瓦隆",
+          "count": 1,
+          "summary": "《守护阿瓦隆》2027年2月9日发售 最多4人同玩重建王国。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "宝可梦",
+          "count": 1,
+          "summary": "《宝可梦》公开30款夜曲主题周边！日本12月10日开售。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "宝可梦：朱/紫",
+          "count": 1,
+          "summary": "《宝可梦：朱/紫》波荡水与铁斑叶五星团体战返场至1月7日。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "影之诗：超凡世界",
+          "count": 1,
+          "summary": "玩家用自研AI登顶《影之诗：超凡世界》四个职业天梯 公开道歉并停止挑战。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "恐龙战队：能量之战",
+          "count": 1,
+          "summary": "《恐龙战队：能量之战》本体及全部DLC已下架 12月31日停服。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "星球大战：旧共和国武士 重制版",
+          "count": 1,
+          "summary": "《星球大战：旧共和国武士 重制版》TGA或发预告。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "最终幻想17",
+          "count": 1,
+          "summary": "曝《最终幻想17》将于12月10日亮相TGA 启用女性主角。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "求生之路2",
+          "count": 1,
+          "summary": "曝《求生之路2》源代码外流 2.33 GB档案含早期原型文件。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "浮岛物语：王国",
+          "count": 1,
+          "summary": "《浮岛物语：王国》计划于2027年发售 采用3D城建与公会分工。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "article_count": 26,
+      "game_count": 18,
+      "untagged_count": 1,
+      "digest": "12月6日 3DMGame 共 26 条新闻，涉及 18 款游戏。报道最集中的是《GTA6》（7 条）、《生化危机：维罗妮卡》（2 条）、《Everbloom》（1 条）。另有 1 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "b2485005fd509760",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 7,
+          "summary": "《GTA6》发售后 Steam 11月营收首度罕见负增长；《GTA6》非官方PC移植实测，Larp关闭帧生成比Darner快约61%；消息称《GTA6》线上模式或于上线首日以40美元单独销售（当天共 7 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "生化危机：维罗妮卡",
+          "count": 2,
+          "summary": "《生化危机：维罗妮卡》据称内部档期移至2027年8月至11月；《生化危机：维罗妮卡》将亮相12月11日TGA。",
+          "summary_source": "rules"
         },
         {
           "name": "Everbloom",
           "count": 1,
-          "summary": "农场模拟游戏《Everbloom》计划于2027年春季登陆Switch 2，支持单人及最多4人合作，融合了《集合啦！动物森友会》与《星露谷物语》元素，开发商Torbie Games尚未确定具体发售日期。",
-          "summary_source": "llm"
+          "summary": "农场模拟游戏《Everbloom》计划2027年春季登陆Switch 2，最多4人共建农场。",
+          "summary_source": "rules"
         },
         {
           "name": "三角符文",
           "count": 1,
-          "summary": "《三角符文》作者托比·福克斯被曝结婚人设崩塌，本人发帖回应称“是我老婆”，此事源于粉丝深挖其与切尔西·桑德斯的社交互动细节，引发了粉丝群体的激烈反应。",
-          "summary_source": "llm"
+          "summary": "《三角符文》作者被曝结婚人设崩塌？本人发帖回应。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "B社为患癌粉丝圆梦：邀请其提前试玩《上古卷轴6》。",
+          "summary_source": "rules"
         },
         {
           "name": "丝绒：借来的光",
           "count": 1,
-          "summary": "The Good Stuff公布了结合节奏跳台与约会模拟的新作《丝绒：借来的光》，计划于2027年第一季度登陆Steam，玩家需在探索高塔的同时给三姐妹组合留下好印象以进行约会。",
-          "summary_source": "llm"
+          "summary": "节奏跳台与约会模拟新作《丝绒：借来的光》公布。",
+          "summary_source": "rules"
         },
         {
-          "name": "生化危机：维罗妮卡",
+          "name": "侠盗猎车6",
           "count": 1,
-          "summary": "《生化危机：维罗妮卡》确认将于12月11日TGA亮相，这是该作自6月Summer Game Fest公开后的首次再度亮相，重制版计划于2027年登陆PS5、Switch 2、PC和Xbox Series。",
-          "summary_source": "llm"
+          "summary": "GTA6第一章日常任务 开发者忐忑总监最爱非暴力桥段。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "史克威尔·艾尼克斯",
+          "count": 1,
+          "summary": "SE回应玩家经典JRPG诉求 称已看到大家诸多期待。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "巫师4",
+          "count": 1,
+          "summary": "华沙将以利维亚的杰洛特命名街道 致敬巫师系列。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "新威龙杀阵2",
+          "count": 1,
+          "summary": "《新威龙杀阵2》首张海报亮相 2027年3月31日上线Prime Video。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "星球大战：旧共和国",
+          "count": 1,
+          "summary": "BioWare关停旧共和国仍存续 十五年大更推出全新星球。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "杀出重围：隐形战争",
+          "count": 1,
+          "summary": "《杀出重围：隐形战争》受主机限制 缩减初代式宏大关卡。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "漫威钢铁侠",
+          "count": 1,
+          "summary": "全面倒退？《漫威钢铁侠》游戏版和电影版画面对比。",
+          "summary_source": "rules"
         },
         {
           "name": "生化奇兵：遗产合集",
           "count": 1,
-          "summary": "澳大利亚分级网站出现《生化奇兵：遗产合集》和《生化奇兵：无限 遗产合集》的分级信息，暗示2K Games可能正在为这两款作品准备全新复刻，但具体改动内容尚未透露。",
-          "summary_source": "llm"
+          "summary": "《生化奇兵：遗产合集》《生化奇兵：无限 遗产合集》曝光。",
+          "summary_source": "rules"
         },
         {
           "name": "真人快打",
           "count": 1,
-          "summary": "《真人快打》系列主创Ed Boon确认下一作不会重启该系列，回应了此前关于NetherRealm Studios在开发《不义联盟3》时遇到问题及系列重启的传闻。",
-          "summary_source": "llm"
+          "summary": "系列主创埃德·布恩确认《真人快打》下一作不会再次重启系列。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -861,107 +1010,6 @@
           "name": "星球大战：旧共和国武士 重制版",
           "count": 1,
           "summary": "前员工约翰·温斯基回忆《旧共和国武士》开发期间曾连续加班五个月，一周七天每天12小时。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "article_count": 100,
-      "game_count": 58,
-      "untagged_count": 17,
-      "digest": "今日游戏行业资讯聚焦于《GTA6》的周边生态与发售预热，玩家通过PlayMyPS5网站远程体验游戏，Kotaku试玩报告揭示了食物互动细节。此外，Gamirror Games发售了像素战棋《天外来袭》，Daedalic宣布《潜渊症》DLC《家园与港湾》将于12月2日推出，11 bit studios公布了《冰汽时代1886》的开发进度。",
-      "digest_source": "llm",
-      "input_hash": "c0213274aa737fc2",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 21,
-          "summary": "玩家共享PS5运行《GTA6》！网友可在浏览器免费轮玩，一名玩家上线了PlayMyPS5网站，访客可以免费在浏览器里排队，远程操控网站创建者的PS5，每人每轮最多玩5分钟。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "侠盗猎车6",
-          "count": 3,
-          "summary": "《侠盗猎车6》里的食物会逐口变小，试玩作者难觅一顿正餐，Kotaku一名玩家留意到食物随角色一口口吃下去而变小的细节，并发现游戏里的餐饮互动主要围绕手持食物展开。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天外来袭",
-          "count": 2,
-          "summary": "像素战棋《天外来袭》登陆Steam，勇士沿途换位并在终点自动攻击，发行商Gamirror Games今日宣布本作在Steam正式发售，操控三名勇士步步为营迎战天外大军。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "恶魔之魂",
-          "count": 2,
-          "summary": "《恶魔之魂》PS5版凹槽铠甲可动手办将于2027年7月首次再版，Good Smile Company宣布可动人偶「figma フリューテッドアーマー（PS5）」将于2027年7月再版，含税售价为15800日元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "潜渊症",
-          "count": 2,
-          "summary": "《潜渊症》扩展包《家园与港湾》12月2日推出，新增可建前哨站，发行商Daedalic Entertainment宣布DLC将于12月2日推出，并介绍了“遗族”派系及“奇点反应堆”等新内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "EA SPORTS FC 27",
-          "count": 1,
-          "summary": "《EA SPORTS FC 27》全平台推出补丁加强门将近门柱防守，主机端显示的版本号为1.11｜1.000.012，此次更新调整了不同身高球员的身体对抗、门将对近门柱射门的处理。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GT赛车",
-          "count": 1,
-          "summary": "《GT赛车》世界赛决赛选手称参与《GTA6》车辆操控调校三年半，前GT职业选手Lewis Bentley表示过去三年半一直与Rockstar的物理团队共事，负责改善游戏中车辆开起来的手感。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Near The Sun",
-          "count": 1,
-          "summary": "2D动作冒险《Near The Sun》发售，造访地点与获取情报的顺序会改变剧情，Phoenixx于11月27日在PC平台Steam发售了由Nonlinear开发的单人2D动作冒险游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Normal Fishing钓了个诡",
-          "count": 1,
-          "summary": "《Normal Fishing钓了个诡》入围2026GameMaker Awards最受期待游戏大奖，由英国独立游戏团队The Bworg开发的复古风格恐怖冒险游戏成功入围「最受期待游戏」奖项。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "VAMPIR：血之继承者",
-          "count": 1,
-          "summary": "《VAMPIR：血之继承者》首个钻石狂潮服「ONE」开放预约，预计12月9日开服，网石集团宣布首个钻石狂潮服务器「ONE」即日起开放事前预约，并将于12月9日正式开放。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "万智牌",
-          "count": 1,
-          "summary": "《万智牌》联动《星际迷航》：皮卡德签名卡限量250张，最高挂牌3万美元，限量250张的皮卡德舰长签名卡由帕特里克·斯图尔特亲笔签名，挂牌价最高达到3万美元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "东北往事",
-          "count": 1,
-          "summary": "原作者执导，原版演员回归！游戏版《东北往事》登陆主机平台，由孔二狗亲自执导，原班明星阵容回归，真人互动影视作品《东北往事》现已正式登陆Xbox、PlayStation 5和任天堂Switch。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "信的折叠旅途",
-          "count": 1,
-          "summary": "一封蜕变的折纸信！《信的折叠旅途》现已登陆主机平台，开发商Space Sauce Studio与发行商Assemble Entertainment宣布游戏登陆PlayStation 5和Nintendo Switch。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "内在之丑",
-          "count": 1,
-          "summary": "日式生存恐怖新作《内在之丑》公布！双主角分别侧重潜行解谜与正面迎敌，游戏以日本为背景，修以潜行解谜为主，驱魔者玲子可以正面迎敌，正在为PC、PS5、Switch 2和Xbox Series X|S开发。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "冰汽时代1886",
-          "count": 1,
-          "summary": "11 bit studios公布8个项目进展《冰汽时代1886》目标2028年上半年发售，采用虚幻引擎5重制的《冰汽时代1886》计划于2027年上半年完成Alpha版，目标是在2028年上半年发售。",
           "summary_source": "llm"
         }
       ]
