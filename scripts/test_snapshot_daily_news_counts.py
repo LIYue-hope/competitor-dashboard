@@ -16,123 +16,136 @@ import snapshot_daily_news_counts as snapshot  # noqa: E402
 class _FixedDateTime(datetime):
     @classmethod
     def now(cls, tz=None):
-        return cls(2026, 9, 10, 8, 0, tzinfo=tz)
+        return cls(2026, 9, 10, 0, 0, tzinfo=snapshot.timezone.utc).astimezone(tz)
 
 
 class TestDailyNewsSnapshot(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
         self.data = Path(self.temp.name)
         self.output = self.data / "daily_news_history.json"
-        self.patches = [
+        self.environment = {}
+        for patch in (
             mock.patch.object(snapshot, "DATA", self.data),
             mock.patch.object(snapshot, "OUTPUT", self.output),
             mock.patch.object(snapshot, "datetime", _FixedDateTime),
-        ]
-        for patch in self.patches:
+            mock.patch.object(snapshot, "os", mock.Mock(environ=self.environment)),
+        ):
             patch.start()
+            self.addCleanup(patch.stop)
 
-    def tearDown(self):
-        for patch in reversed(self.patches):
-            patch.stop()
-        self.temp.cleanup()
-
-    def _write_source(self, filename, items):
-        (self.data / filename).write_text(
-            json.dumps({"items": items}), encoding="utf-8"
-        )
-
-    def _write_all_sources(self, items_by_key=None):
-        items_by_key = items_by_key or {}
-        for key, _label, filename in snapshot.SOURCES:
-            # A non-news item marks a crawler response as available while
-            # contributing no count from the tracked date range.
-            self._write_source(filename, items_by_key.get(key, [{"published_at": ""}]))
-
-    def _history(self):
-        return json.loads(self.output.read_text(encoding="utf-8"))
+    def _write_source(self, key, dates=(), crawled_at="2026-09-09T23:30:00Z", window_days=2):
+        filename = next(filename for item_key, _label, filename in snapshot.SOURCES if item_key == key)
+        (self.data / filename).write_text(json.dumps({
+            "crawled_at": crawled_at,
+            "window_days": window_days,
+            "items": [{"published_at": f"{day} 12:00:00"} for day in dates],
+        }), encoding="utf-8")
 
     def _save_history(self, days):
-        self.output.write_text(json.dumps({"days": days}), encoding="utf-8")
+        self.output.write_text(json.dumps({"days": [
+            {"date": day, "counts": counts} for day, counts in days.items()
+        ]}), encoding="utf-8")
 
-    def test_first_snapshot_creates_counts_and_zero_news_today(self):
-        self._write_all_sources({"dm": [{"published_at": "2026-09-09 12:00:00"}]})
+    def _run_snapshot(self):
         snapshot.main()
-        days = {row["date"]: row["counts"] for row in self._history()["days"]}
-        self.assertEqual(days["2026-09-09"]["dm"], 1)
-        self.assertEqual(days["2026-09-10"], {key: 0 for key, _label, _file in snapshot.SOURCES})
+        output = json.loads(self.output.read_text(encoding="utf-8"))
+        return {row["date"]: row["counts"] for row in output["days"]}
+
+    def test_counts_and_verified_zero_use_each_source_window(self):
+        self._write_source("dm", ["2026-09-09", "2026-09-09", "2026-09-08", "2026-09-11"])
+        self._write_source("yx", window_days=1)
+        self._write_source("gl", window_days=3)
+        self.assertEqual(self._run_snapshot(), {
+            "2026-09-08": {"gl": 0},
+            "2026-09-09": {"dm": 2, "gl": 0},
+            "2026-09-10": {"dm": 0, "yx": 0, "gl": 0},
+        })
 
     def test_repeat_run_is_idempotent(self):
-        self._write_all_sources({"dm": [{"published_at": "2026-09-09 12:00:00"}]})
-        snapshot.main()
-        first = self._history()
-        snapshot.main()
-        second = self._history()
-        self.assertEqual(first["days"], second["days"])
+        self._write_source("dm", ["2026-09-09"])
+        self.assertEqual(self._run_snapshot(), self._run_snapshot())
 
-    def test_missing_bad_or_empty_source_keeps_existing_count(self):
-        self._save_history([{"date": "2026-09-09", "counts": {"dm": 7, "yx": 8, "gs": 9}}])
-        # dm is missing; yx is malformed; gs is an empty crawler output.
+    def test_unavailable_sources_keep_history_and_do_not_create_zeros(self):
+        self._save_history({"2026-09-09": {"dm": 7, "yx": 8, "gs": 9}})
         (self.data / "youxia_news.json").write_text("{", encoding="utf-8")
         (self.data / "gamersky_news.json").write_text("", encoding="utf-8")
-        self._write_all_sources()
-        # Restore the three unavailable variants after creating the remaining sources.
-        (self.data / "3dmgame_news.json").unlink()
-        (self.data / "youxia_news.json").write_text("{", encoding="utf-8")
-        (self.data / "gamersky_news.json").write_text("", encoding="utf-8")
-        snapshot.main()
-        counts = self._history()["days"][0]["counts"]
-        self.assertEqual((counts["dm"], counts["yx"], counts["gs"]), (7, 8, 9))
+        self._write_source("gl", crawled_at="2026-09-09T15:59:59Z")
+        self._write_source("gr", window_days=True)
+        self.assertEqual(self._run_snapshot(), {"2026-09-09": {"dm": 7, "yx": 8, "gs": 9}})
 
-    def test_all_unavailable_does_not_create_zero_day(self):
-        snapshot.main()
-        self.assertEqual(self._history()["days"], [])
+    def test_no_available_sources_does_not_create_zero_day(self):
+        self.assertEqual(self._run_snapshot(), {})
 
-    def test_all_unavailable_keeps_historical_days(self):
-        self._save_history([{"date": "2026-09-01", "counts": {"dm": 12}}])
-        snapshot.main()
-        days = self._history()["days"]
-        self.assertEqual(len(days), 1)
-        self.assertEqual(days[0]["date"], "2026-09-01")
-        self.assertEqual(days[0]["counts"]["dm"], 12)
+    def test_future_crawl_times_and_invalid_dates_only_leave_missing_counts(self):
+        self._write_source("dm", crawled_at="2026-09-10T00:00:01Z")
+        self._write_source("yx", dates=["invalid"])
+        self._write_source("gs", crawled_at="2026-09-10T00:00:00")
+        self.assertEqual(self._run_snapshot(), {})
 
-    def test_new_date_from_another_source_does_not_zero_unavailable_source(self):
-        self._write_all_sources({"yx": [{"published_at": "2026-09-09 10:00:00"}]})
-        (self.data / "3dmgame_news.json").unlink()
-        snapshot.main()
-        days = {row["date"]: row["counts"] for row in self._history()["days"]}
-        self.assertEqual(days["2026-09-09"]["yx"], 1)
-        self.assertNotIn("dm", days["2026-09-09"])
+    def test_window_outside_counts_and_prior_positive_survive_a_new_zero(self):
+        self._save_history({
+            "2026-09-08": {"dm": 12},
+            "2026-09-09": {"dm": 7, "yx": 8, "gs": 9},
+        })
+        self._write_source("dm")
+        self._write_source("yx", ["2026-09-09", "2026-09-09"])
+        self._write_source("gs", window_days=1)
+        self.assertEqual(self._run_snapshot(), {
+            "2026-09-08": {"dm": 12},
+            "2026-09-09": {"dm": 7, "yx": 2, "gs": 9},
+            "2026-09-10": {"dm": 0, "yx": 0, "gs": 0},
+        })
 
-    def test_today_keeps_unavailable_source_missing(self):
-        self._write_all_sources()
-        (self.data / "3dmgame_news.json").unlink()
-        snapshot.main()
-        days = {row["date"]: row["counts"] for row in self._history()["days"]}
-        self.assertNotIn("dm", days["2026-09-10"])
-        self.assertEqual(days["2026-09-10"]["yx"], 0)
+    def test_future_history_is_removed(self):
+        self._save_history({"2026-10-10": {"dm": 1}})
+        self._write_source("dm", ["2026-10-10"], window_days=1)
+        self.assertEqual(self._run_snapshot(), {"2026-09-10": {"dm": 0}})
 
-    def test_visible_window_can_correct_prior_count(self):
-        self._save_history([{"date": "2026-09-09", "counts": {"dm": 5}}])
-        self._write_all_sources(
-            {"dm": [
-                {"published_at": "2026-09-09 09:00:00"},
-                {"published_at": "2026-09-09 10:00:00"},
-            ]}
-        )
-        snapshot.main()
-        days = {row["date"]: row["counts"] for row in self._history()["days"]}
-        self.assertEqual(days["2026-09-09"]["dm"], 2)
+    def test_ci_rejects_stale_and_failed_inputs_and_accepts_fresh_partial_success(self):
+        self.environment.update({
+            "NEWS_CRAWL_STARTED_AT": "2026-09-09T22:30:00Z",
+            "NEWS_OUTCOME_DM": "failure",
+            "NEWS_OUTCOME_YX": "success",
+            "NEWS_OUTCOME_GS": "skipped",
+            "NEWS_OUTCOME_GL": "failure",
+            "NEWS_OUTCOME_GR": "success",
+        })
+        self._save_history({"2026-09-09": {"yx": 4}})
+        self._write_source("dm", ["2026-09-09"])
+        self._write_source("yx", ["2026-09-09"], crawled_at="2026-09-09T22:25:00Z")
+        self._write_source("gs", ["2026-09-09"])
+        self._write_source("gl", ["2026-09-09"])
+        self._write_source("gr", ["2026-09-10"])
+        self.assertEqual(self._run_snapshot(), {
+            "2026-09-09": {"dm": 1, "yx": 4, "gr": 0},
+            "2026-09-10": {"dm": 0, "gr": 1},
+        })
 
-    def test_future_publication_dates_are_ignored_and_removed_from_history(self):
-        self._save_history([{"date": "2026-10-10", "counts": {"dm": 1}}])
-        self._write_all_sources(
-            {"dm": [{"published_at": "2026-10-10 06:28:32"}]}
-        )
-        snapshot.main()
-        dates = {row["date"] for row in self._history()["days"]}
-        self.assertNotIn("2026-10-10", dates)
-        self.assertIn("2026-09-10", dates)
+    def test_ci_run_crossing_beijing_midnight_uses_each_sources_crawl_date(self):
+        self.environment.update({
+            "NEWS_CRAWL_STARTED_AT": "2026-09-09T15:25:00Z",
+            "NEWS_OUTCOME_DM": "success",
+            "NEWS_OUTCOME_YX": "success",
+            "NEWS_OUTCOME_GS": "failure",
+        })
+        self._write_source("dm", ["2026-09-09"], crawled_at="2026-09-09T15:55:00Z")
+        self._write_source("yx")
+        self._write_source("gs", ["2026-09-09"], crawled_at="2026-09-09T15:20:00Z")
+        self._write_source("gr")
+        self.assertEqual(self._run_snapshot(), {
+            "2026-09-08": {"dm": 0},
+            "2026-09-09": {"dm": 1, "yx": 0},
+            "2026-09-10": {"yx": 0},
+        })
+
+    def test_invalid_ci_timestamp_leaves_confirmed_history(self):
+        self.environment.update({"NEWS_CRAWL_STARTED_AT": "", "NEWS_OUTCOME_DM": "success"})
+        self._write_source("dm", ["2026-09-09", "2026-09-09"])
+        historical = {"2026-09-09": {"dm": 1}}
+        self._save_history(historical)
+        self.assertEqual(self._run_snapshot(), historical)
 
 
 if __name__ == "__main__":

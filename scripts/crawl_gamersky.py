@@ -1,6 +1,6 @@
 """游民星空（gamersky.com）新闻 & 评测滚动窗口采集脚本。
 
-数据源（均为实测确认的接口，勿改）：
+数据源：
   列表翻页接口（新闻与评测共用，游民星空所有列表 tab 都走它）：
     GET https://db2.gamersky.com/LabelJsonpAjax.aspx?jsondata=<urlencode 的 JSON>&callback=cb
     jsondata = {"type":"updatenodelabel","isCache":true,"cacheTime":60,
@@ -10,17 +10,17 @@
   评测：全部评测 20915（14 条/页）
 
 站点特点（实测结论）：
-  1. 响应是 JSONP（`cb({...});`），需先剥壳再 json.loads；字段 status/totalPages/body，
+  1. API 响应是 JSONP（`cb({...});`），需先剥壳再 json.loads；字段 status/totalPages/body，
      其中 body 是一段 <li> HTML 片段。响应头 charset 不可靠，一律按 utf-8 解码。
-  2. 必须从 page=1 开始翻 API，不要混用频道页面内嵌的首屏 HTML：内嵌 pager 声称
-     pagesize=50，但 API 恒定每页返回固定条数，混用会产生重复条目。
+  2. db2 断连或返回不可解析页面时，用官方 db5 镜像继续相同节点和页码。
+     两者都失败时，主站首屏仅在能证明已覆盖窗口时可用。
   3. 列表里的文章链接域名不止 www：还有 shouyou.gamersky.com（手游）、ol.gamersky.com
      （网游）、www.gamersky.com/hardware/... 等，也可能是根相对路径
      /news/202608/2188836.shtml。必须 urljoin 补全，并用宽松正则判断有效性，
      不能因为域名不是 www 就丢弃。
   4. 单机电玩（129）出稿极快（约 20 条 / 1.3 小时），10 天窗口要翻很多页，
      所以每个频道加 MAX_PAGES_PER_CHANNEL 上限兜底，防止异常时无限翻页。
-  5. 手游频道（20260）已长期停更（实测最新一条 2026-07-31），10 天窗口内为 0 条
+  5. 手游频道（20260）可能长时间停更，10 天窗口内为 0 条
      属站点本身没更新，不是解析失效。
 
 采集窗口与滚动更新逻辑（与 scripts/crawl_youxia.py 一致，输出不是全量覆盖）：
@@ -33,7 +33,7 @@
 
 写文件保护（同 crawl_youxia.py）：按"解析是否崩了"判断——列表接口解析出的原始
 条目数为 0 才抛异常拒绝写（节点 id 失效/改版）；原始条目正常、只是窗口内筛出
-0 条属正常情况（如手游频道停更），照常写入。
+0 条属正常情况（如手游频道停更），照常写入。任一必需频道翻页不完整时，保留该类别旧文件。
 
 输出：
   data/gamersky_news.json
@@ -52,7 +52,7 @@ import os
 import re
 import sys
 import time
-from datetime import date, datetime, timedelta, timezone
+from datetime import datetime, timedelta, timezone
 from urllib.parse import urlencode, urljoin
 
 import requests
@@ -70,6 +70,7 @@ logging.basicConfig(
 logger = logging.getLogger("crawl_gamersky")
 
 LIST_API_URL = "https://db2.gamersky.com/LabelJsonpAjax.aspx"
+MIRROR_API_URL = "https://db5.gamersky.com/LabelJsonpAjax.aspx"
 JSONP_CALLBACK = "cb"
 # 站内链接可能是根相对路径，统一以主站域名为基准 urljoin 补全
 SITE_BASE_URL = "https://www.gamersky.com/"
@@ -104,7 +105,7 @@ REQUEST_INTERVAL = 1  # 每次请求前的间隔（秒），避免给站点造�
 JSONP_RE = re.compile(r"^\s*%s\((.*)\)\s*;?\s*$" % JSONP_CALLBACK, re.S)
 # 文章链接有效性判断：域名不限于 www（还有 shouyou./ol.），路径段不限于 news
 ARTICLE_URL_RE = re.compile(
-    r"^https?://[a-z0-9.]*gamersky\.com/[^\s\"]*?/(\d{6})/(\d+)\.shtml"
+    r"^https?://(?:[a-z0-9-]+\.)*gamersky\.com/[^\s\"]*?/(\d{6})/(\d+)\.shtml"
 )
 AUTHOR_PREFIX_RE = re.compile(r"^作者[:：]\s*")
 
@@ -134,7 +135,7 @@ def fetch_page(url, referer, retries=2, backoff=1.5):
     return None
 
 
-def list_api_url(node_id, page):
+def list_api_url(node_id, page, api_url=LIST_API_URL):
     """拼出列表翻页接口 URL（jsondata 需整体 urlencode）。"""
     jsondata = {
         "type": "updatenodelabel",
@@ -150,12 +151,12 @@ def list_api_url(node_id, page):
             "callback": JSONP_CALLBACK,
         }
     )
-    return "%s?%s" % (LIST_API_URL, query)
+    return "%s?%s" % (api_url, query)
 
 
-def fetch_list_body(node_id, page, referer):
+def fetch_list_body(node_id, page, referer, api_url):
     """取某节点某页的 <li> HTML 片段，返回 (body, total_pages)，失败返回 (None, None)。"""
-    text = fetch_page(list_api_url(node_id, page), referer)
+    text = fetch_page(list_api_url(node_id, page, api_url), referer, retries=0)
     if not text:
         return None, None
     match = JSONP_RE.match(text)
@@ -167,12 +168,18 @@ def fetch_list_body(node_id, page, referer):
     except json.JSONDecodeError as exc:
         logger.warning("节点 %s 第 %d 页 JSON 解析失败：%s", node_id, page, exc)
         return None, None
-    if data.get("status") != "ok":
+    if not isinstance(data, dict) or data.get("status") != "ok":
         logger.warning(
-            "节点 %s 第 %d 页接口返回 status=%s", node_id, page, data.get("status")
+            "节点 %s 第 %d 页接口状态异常", node_id, page
         )
         return None, None
-    return data.get("body") or "", data.get("totalPages")
+    try:
+        total_pages = int(data["totalPages"])
+    except (KeyError, ValueError, TypeError):
+        return None, None
+    if total_pages < page or not isinstance(data.get("body"), str):
+        return None, None
+    return data["body"], total_pages
 
 
 def load_existing_items(path):
@@ -264,59 +271,55 @@ def parse_list_items(body_html):
     return items
 
 
-def crawl_node(node_id, referer, window_start, label, max_pages=MAX_PAGES_PER_CHANNEL):
-    """从 page=1 起逐页翻某个节点，返回 (窗口内条目, 原始解析条目数, 实际翻页数)。
+def complete_front_page(node_id, referer, window_start):
+    """API 不可用时，仅接受能独立覆盖整个窗口的官方节点首屏。"""
+    html = fetch_page(referer, referer, retries=1)
+    if not html:
+        return []
+    soup = BeautifulSoup(html, "html.parser")
+    listing = soup.select_one(f'ul.contentpaging[data-nodeid="{node_id}"]')
+    if listing is None:
+        return []
+    items = parse_list_items(str(listing))
+    if not items:
+        return []
+    # 日期边界当天还有可能跨页，同一天不能作为已覆盖的凭据。
+    if items[-1]["pub_dt"].date() < window_start:
+        return items
+    pager = listing.parent.select_one(".contentpage [data-count]")
+    count = pager.get("data-count", "") if pager else ""
+    return items if count.isdecimal() and int(count) == len(items) else []
 
-    停止翻页的条件（任一满足）：
-      - 本页所有条目都早于窗口起始日期（后续页只会更旧）
-      - 已翻到接口声明的 totalPages
-      - 触到 max_pages 上限（异常兜底，会告警）
-    原始解析条目数用于区分"解析失效"和"窗口内没有内容"。
-    """
+
+def crawl_node(node_id, referer, window_start, label, max_pages=MAX_PAGES_PER_CHANNEL):
+    """按页从首选/备用接口读取，返回完整窗口；中途缺页则上报类别失败。"""
     items = []
     raw_count = 0
-    page = 1
-    stopped_by_window = False
-    while page <= max_pages:
-        body, total_pages = fetch_list_body(node_id, page, referer)
-        if body is None:
-            logger.warning("%s 第 %d 页请求失败，停止翻页", label, page)
-            break
+    endpoints = [LIST_API_URL, MIRROR_API_URL]
+    for page in range(1, max_pages + 1):
+        for endpoint in endpoints:
+            body, total_pages = fetch_list_body(node_id, page, referer, endpoint)
+            page_items = parse_list_items(body) if body else []
+            if page_items:
+                # 后续页优先使用刚刚成功的端点，避免逐页等待失效接口。
+                if endpoint != endpoints[0]:
+                    endpoints.reverse()
+                    logger.info("%s 第 %d 页切换分页接口：%s", label, page, endpoint)
+                break
+        else:
+            # 不拼接 API 和 HTML 的分页。仅接受独立完整的官方首屏。
+            front_page = complete_front_page(node_id, referer, window_start)
+            if not front_page:
+                raise RuntimeError(f"{label} 第 {page} 页无法取得，官方首屏未覆盖窗口")
+            logger.info("%s 使用主站已覆盖窗口的完整首屏", label)
+            return [i for i in front_page if i["pub_dt"].date() >= window_start], len(front_page), 1
 
-        page_items = parse_list_items(body)
-        if not page_items:
-            logger.info("%s 第 %d 页解析到 0 条，停止翻页", label, page)
-            break
         raw_count += len(page_items)
+        items.extend(i for i in page_items if i["pub_dt"].date() >= window_start)
+        if page_items[-1]["pub_dt"].date() < window_start or page == total_pages:
+            return items, raw_count, page
 
-        oldest_on_page = min(item["pub_dt"] for item in page_items)
-        items.extend(
-            item for item in page_items if item["pub_dt"].date() >= window_start
-        )
-        logger.info(
-            "%s 第 %d 页抓到 %d 条，本页最早时间 %s，窗口内累计 %d 条",
-            label, page, len(page_items),
-            oldest_on_page.strftime("%Y-%m-%d %H:%M"), len(items),
-        )
-
-        if oldest_on_page.date() < window_start:
-            stopped_by_window = True
-            break
-        if total_pages and page >= int(total_pages):
-            logger.info("%s 已翻到接口声明的末页（共 %s 页），停止翻页", label, total_pages)
-            stopped_by_window = True
-            break
-
-        page += 1
-
-    if not stopped_by_window and page > max_pages:
-        # 触到翻页上限而非"翻出窗口"退出：本次没能覆盖完整窗口，最早若干天会缺数据。
-        # 稳态下与旧文件合并可能掩盖问题，必须显式告警避免长期沉默。
-        logger.warning(
-            "%s 翻页到上限 %d 页仍未覆盖到窗口起始日期 %s，本次可能缺少较早日期的数据",
-            label, max_pages, window_start.isoformat(),
-        )
-    return items, raw_count, page
+    raise RuntimeError(f"{label} 翻页到上限 {max_pages} 仍未覆盖窗口")
 
 
 def crawl_news(window_start):
@@ -355,14 +358,14 @@ def crawl_reviews(window_start):
 def merge_and_filter(old_items, new_items, window_start, latest_date=None):
     """按 url 去重合并新旧条目，只保留窗口内的，按发布时间降序。"""
     merged = {}
-    for item in old_items:
+    for item in old_items + new_items:
         url = item.get("url")
         if url:
+            # db5 可能给出 http 的同一文章，统一为主站的 HTTPS 链接再去重。
+            if url.startswith("http://") and ARTICLE_URL_RE.match(url):
+                url = "https://" + url[len("http://"):]
+                item = dict(item, url=url)
             merged[url] = item
-    for item in new_items:
-        url = item.get("url")
-        if url:
-            merged[url] = item  # 同一 url 用最新抓到的那条覆盖旧的
 
     filtered = [
         item

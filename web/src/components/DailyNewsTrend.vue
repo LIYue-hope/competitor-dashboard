@@ -54,7 +54,7 @@ const averageByDate = computed(() => {
   })
   return result
 })
-const movingAverage = computed(() => days.value.map((day) => averageByDate.value.get(day.date) || 0))
+const movingAverage = computed(() => days.value.map((day) => averageByDate.value.get(day.date) ?? null))
 const maxCount = computed(() => {
   const values = days.value.flatMap((day) => sources.value.map((source) => countFor(day, source)).filter((value) => value !== null))
   values.push(...days.value.map(totalFor).filter((value) => value !== null))
@@ -212,7 +212,7 @@ function downloadPng() {
           <strong>{{ tooltip.date }}</strong>
           <span v-for="source in sources" :key="source.key">{{ source.label }} {{ countFor(tooltip, source) === null ? '暂无数据' : `${countFor(tooltip, source)} 条` }}</span>
           <span class="tip-total">合计 {{ totalFor(tooltip) === null ? '数据不完整' : `${totalFor(tooltip)} 条` }}</span>
-          <template v-if="showShare"><span v-for="source in sources" :key="`${source.key}-share`">{{ source.label }} 占比 {{ totalFor(tooltip) === null ? '数据不完整' : `${(countFor(tooltip, source) / totalFor(tooltip) * 100).toFixed(1)}%` }}</span></template>
+          <template v-if="showShare"><span v-for="source in sources" :key="`${source.key}-share`">{{ source.label }} 占比 {{ totalFor(tooltip) === null ? '数据不完整' : `${(totalFor(tooltip) ? countFor(tooltip, source) / totalFor(tooltip) * 100 : 0).toFixed(1)}%` }}</span></template>
           <span v-if="showAverage">7 日均线 {{ movingAverage[hovered] === null || movingAverage[hovered] === undefined ? '数据不完整' : `${movingAverage[hovered].toFixed(1)} 条` }}</span>
         </div>
         <section v-if="showShare" class="source-share" aria-label="各来源每日资讯占比">

@@ -1,19 +1,16 @@
-"""持久化各资讯站每日新增条数，供前端趋势图使用。
+"""持久化各资讯站每日新增条数，供前端趋势图使用。"""
 
-资讯原始文件只保留滚动窗口，不能由前端长期回算。本脚本在各新闻爬虫之后运行：
-以文章发布日期聚合五个来源，将当天可见窗口回填/修正到 2026-09-01 起的独立历史文件，
-此前日期不再因原始窗口滚动而丢失。重复运行是幂等的。
-"""
 import json
+import os
 from collections import Counter
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 OUTPUT = DATA / "daily_news_history.json"
 START_DATE = "2026-09-01"
+BEIJING = timezone(timedelta(hours=8))
 SOURCES = (
     ("dm", "3DMGame", "3dmgame_news.json"),
     ("yx", "游侠网", "youxia_news.json"),
@@ -21,95 +18,121 @@ SOURCES = (
     ("gl", "GameLook", "gamelook_news.json"),
     ("gr", "游资网", "gameres_news.json"),
 )
+SOURCES_WITH_REVIEWS = {"dm", "yx", "gs"}
 
 
 def read_json(path):
     try:
         with path.open(encoding="utf-8") as handle:
             return json.load(handle)
-    except (OSError, json.JSONDecodeError):
+    except (OSError, ValueError):
         return None
 
 
-def now_beijing():
-    """Return Beijing time even in minimal Python installs without tzdata."""
-    try:
-        zone = ZoneInfo("Asia/Shanghai")
-    except Exception:
-        zone = timezone(timedelta(hours=8))
-    return datetime.now(zone)
+def parse_timestamp(value):
+    if isinstance(value, str):
+        try:
+            instant = datetime.fromisoformat(value)
+        except ValueError:
+            return None
+        if instant.tzinfo is not None:
+            return instant
+    return None
 
 
-def source_counts(filename, latest_date):
-    """Return a source's visible counts, or ``None`` when its input is unusable.
-
-    An absent or malformed crawler output does not mean the source had zero
-    articles.  An empty ``items`` list, however, is a valid successful read
-    and is intentionally returned as an empty Counter so today's zero can be
-    recorded. Keeping that distinction prevents a transient crawler failure
-    from erasing already persisted trend data.
-    """
-    counts = Counter()
+def source_counts(filename, earliest_crawl, now):
+    """读取本次成功更新的新闻文件，返回实际滚动覆盖日期与对应数量。"""
     payload = read_json(DATA / filename)
-    items = payload.get("items") if isinstance(payload, dict) else None
-    # 空列表是一次成功读取且确实没有资讯；只有缺失/损坏的结构才算来源不可用。
-    if not isinstance(items, list):
+    if not isinstance(payload, dict):
         return None
+    crawled_at = parse_timestamp(payload.get("crawled_at"))
+    window_days = payload.get("window_days")
+    items = payload.get("items")
+    if (
+        crawled_at is None
+        or not earliest_crawl <= crawled_at <= now
+        or type(window_days) is not int
+        or window_days < 1
+        or not isinstance(items, list)
+    ):
+        return None
+
+    window_end = crawled_at.astimezone(BEIJING).date()
+    first_day = date.fromisoformat(START_DATE)
+    window_length = min(window_days, (window_end - first_day).days + 1)
+    if window_length < 1:
+        return None
+    window_start = window_end - timedelta(days=window_length - 1)
+    counts = Counter()
     for item in items:
-        if not isinstance(item, dict):
+        published_at = item.get("published_at") if isinstance(item, dict) else None
+        if not isinstance(published_at, str):
+            return None
+        try:
+            published = date.fromisoformat(published_at[:10])
+        except ValueError:
+            return None
+        if window_start <= published <= window_end:
+            counts[published] += 1
+    return window_start, window_end, counts
+
+
+def read_previous_counts(today):
+    payload = read_json(OUTPUT)
+    entries = payload.get("days") if isinstance(payload, dict) else None
+    days = {}
+    if not isinstance(entries, list):
+        return days
+
+    for entry in entries:
+        if not isinstance(entry, dict):
             continue
-        date = str(item.get("published_at") or "")[:10]
-        if START_DATE <= date <= latest_date:
-            counts[date] += 1
-    return counts
+        day = entry.get("date")
+        counts = entry.get("counts")
+        if not isinstance(day, str) or not START_DATE <= day <= today or not isinstance(counts, dict):
+            continue
+        days[day] = {
+            key: counts[key]
+            for key, _label, _filename in SOURCES
+            if type(counts.get(key)) is int and counts[key] >= 0
+        }
+    return days
 
 
 def main():
-    previous = read_json(OUTPUT)
-    if not isinstance(previous, dict):
-        previous = {}
-    today = now_beijing().date().isoformat()
-    # 旧快照也要重新套用上限：这样历史文件中已被污染的未来日期会在下一次
-    # 运行时自愈，而不是只拦截本次刚读到的原始新闻。
-    days = {
-        str(entry.get("date") or ""): dict(entry.get("counts") or {})
-        for entry in previous.get("days", [])
-        if START_DATE <= str(entry.get("date") or "") <= today
-    }
-    all_counts = {key: source_counts(filename, today) for key, _label, filename in SOURCES}
-    available_counts = [counts for counts in all_counts.values() if counts is not None]
-    visible_dates = set().union(*(counts.keys() for counts in available_counts))
+    now = datetime.now(BEIJING)
+    days = read_previous_counts(now.date().isoformat())
+    started_at = os.environ.get("NEWS_CRAWL_STARTED_AT")
+    earliest_crawl = (
+        parse_timestamp(started_at)
+        if started_at is not None
+        else now.replace(hour=0, minute=0, second=0, microsecond=0)
+    )
 
-    # 仅回写仍在各源滚动窗口内可见的日期；更早日期保留先前的每日快照。
-    for date in visible_dates:
-        row = days.setdefault(date, {})
-        for key, _label, _filename in SOURCES:
-            counts = all_counts[key]
-            if counts is not None:
-                row[key] = counts[date]
-
-    if today >= START_DATE and available_counts:
-        # 即使所有可用站点当天均无新文章，也要留下这一天，曲线才是连续的每日记录。
-        # 不可用来源不写入 0：缺失键表示“本次没有可信读数”，与真实的 0 条区分。
-        row = days.setdefault(today, {})
-        for key, _label, _filename in SOURCES:
-            counts = all_counts[key]
-            if counts is not None:
-                row[key] = counts[today]
+    if earliest_crawl is not None:
+        for key, _label, filename in SOURCES:
+            outcome = os.environ.get(f"NEWS_OUTCOME_{key.upper()}")
+            if started_at is not None and outcome != "success":
+                # 新闻与评测共用步骤的站点可能已写入新闻，随后才因评测失败退出。
+                # 仍需由当前批次的 crawled_at 证明新闻文件确实成功更新。
+                if outcome != "failure" or key not in SOURCES_WITH_REVIEWS:
+                    continue
+            snapshot = source_counts(filename, earliest_crawl, now)
+            if snapshot is None:
+                continue
+            window_start, window_end, counts = snapshot
+            for offset in range((window_end - window_start).days + 1):
+                day = window_start + timedelta(days=offset)
+                row = days.setdefault(day.isoformat(), {})
+                # 保留已采到的历史资讯，当前结果为空也可能是分页未覆盖。
+                if counts[day] or key not in row:
+                    row[key] = counts[day]
 
     output = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "start_date": START_DATE,
         "sources": [{"key": key, "label": label} for key, label, _filename in SOURCES],
-        "days": [
-            # 不补齐缺失来源。前端会将缺失值显示为暂无数据而非伪造的 0 条。
-            {"date": date, "counts": {
-                key: int(days[date][key])
-                for key, _label, _filename in SOURCES
-                if key in days[date]
-            }}
-            for date in sorted(days)
-        ],
+        "days": [{"date": day, "counts": days[day]} for day in sorted(days)],
     }
     with OUTPUT.open("w", encoding="utf-8") as handle:
         json.dump(output, handle, ensure_ascii=False, indent=2)

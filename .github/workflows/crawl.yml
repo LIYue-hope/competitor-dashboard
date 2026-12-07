@@ -79,6 +79,10 @@ jobs:
         run: python scripts/retry_crawl.py scripts/crawl_16p.py
 
 
+      - name: 记录本次资讯采集开始时间
+        id: news_crawl_start
+        run: echo "started_at=$(date -u +%Y-%m-%dT%H:%M:%SZ)" >> "$GITHUB_OUTPUT"
+
       - name: 运行 3DMGame 新闻/测评采集脚本
         # 输出 data/3dmgame_news.json + data/3dmgame_reviews.json，10 天滚动
         # 窗口，脚本内部自行读取旧文件合并去重，因此本步骤无需额外处理。
@@ -121,6 +125,13 @@ jobs:
         # 固化为每日计数，供前端趋势图长期展示。放在五个资讯爬虫之后以取得当天最新值。
         id: daily_news_history
         continue-on-error: true
+        env:
+          NEWS_CRAWL_STARTED_AT: ${{ steps.news_crawl_start.outputs.started_at }}
+          NEWS_OUTCOME_DM: ${{ steps.dmgame.outcome }}
+          NEWS_OUTCOME_YX: ${{ steps.youxia.outcome }}
+          NEWS_OUTCOME_GS: ${{ steps.gamersky.outcome }}
+          NEWS_OUTCOME_GL: ${{ steps.gamelook.outcome }}
+          NEWS_OUTCOME_GR: ${{ steps.gameres.outcome }}
         run: python scripts/snapshot_daily_news_counts.py
 
       - name: 生成五个资讯源的每日新闻总结
@@ -271,27 +282,26 @@ jobs:
 
   deploy:
     needs: crawl
-    # crawl job 末尾会因"标记采集失败"变成 failure，默认 needs 语义下 deploy
-    # 会被直接跳过，导致部分成功的数据虽然推上去了但页面不更新。这里用
-    # always() 解除失败拦截，同时显式排除 cancelled / skipped：被取消或跳过
-    # 说明采集根本没跑完（比如并发排队被取消），此时没有必要重新部署。
-    # needs: crawl 保留不动，仍靠它保证"先采集推送、后构建部署"的顺序。
-    if: always() && needs.crawl.result != 'cancelled' && needs.crawl.result != 'skipped'
+    # 部分采集失败时仍部署已推送的数据，工作流取消时也停止部署。
+    if: ${{ !cancelled() && needs.crawl.result != 'cancelled' && needs.crawl.result != 'skipped' }}
     runs-on: ubuntu-latest
-    # 顶层 concurrency（第 16 行）只对同一个 workflow 文件生效，且限制的是
-    # 整个 run（crawl+deploy 一起），无法阻止"对同一个已完成 run 手动重跑
-    # deploy job"这种操作重复执行 upload-pages-artifact 步骤，导致同一 run
-    # 产生 2 份同名 github-pages artifact，deploy-pages@v4 在
-    # getArtifactMetadata 阶段发现歧义直接报错（Multiple artifacts named
-    # "github-pages" were unexpectedly found）。这里单独给 deploy job 加一层
-    # 跨 run 的 concurrency，把所有指向同一个 Pages 环境的部署都串行化，
-    # 避免定时任务和手动重跑在部署阶段并发写同一份 artifact。
+    # 将指向同一个 Pages 环境的部署串行化。
     concurrency:
       group: pages-deploy
       cancel-in-progress: false
+    env:
+      # 同一 workflow run 手动重跑时使用新名称，避免同名产物冲突。
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: >-
+        ${{
+          (steps.deployment.outcome == 'success' && steps.deployment.outputs.page_url) ||
+          (steps.deployment_retry_1.outcome == 'success' && steps.deployment_retry_1.outputs.page_url) ||
+          (steps.deployment_retry_2.outcome == 'success' && steps.deployment_retry_2.outputs.page_url) ||
+          (steps.deployment_retry_3.outcome == 'success' && steps.deployment_retry_3.outputs.page_url) ||
+          ''
+        }}
     steps:
       - name: Checkout 仓库
         # crawl job 已把新采集的数据提交推送到当前分支，但 checkout 默认取的是
@@ -319,9 +329,51 @@ jobs:
       - name: 上传 Pages 构建产物
         uses: actions/upload-pages-artifact@v3
         with:
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
           path: web/dist
 
+      # 各次发布复用同一份产物。只有上一轮发布失败时才等待并重试。
       - name: 部署到 GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
 
+      - name: 等待第 1 次 Pages 部署重试
+        id: wait_for_deployment_retry_1
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+
+      - name: 部署到 GitHub Pages（重试 1/3）
+        id: deployment_retry_1
+        if: steps.wait_for_deployment_retry_1.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+
+      - name: 等待第 2 次 Pages 部署重试
+        id: wait_for_deployment_retry_2
+        if: steps.deployment_retry_1.outcome == 'failure'
+        run: sleep 30
+
+      - name: 部署到 GitHub Pages（重试 2/3）
+        id: deployment_retry_2
+        if: steps.wait_for_deployment_retry_2.outcome == 'success'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
+
+      - name: 等待第 3 次 Pages 部署重试
+        id: wait_for_deployment_retry_3
+        if: steps.deployment_retry_2.outcome == 'failure'
+        run: sleep 30
+
+      - name: 部署到 GitHub Pages（重试 3/3）
+        id: deployment_retry_3
+        if: steps.wait_for_deployment_retry_3.outcome == 'success'
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}

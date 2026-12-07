@@ -8,6 +8,9 @@
   游戏行、评分与简介），无需 JS 渲染，因此复用 utils.fetch_html（带重试）解析，
   不引入 playwright。站点响应头已声明 UTF-8，无需覆盖编码。
 
+2026-12 改版后，站点给 SSR 的 CSS 类名加上“组件-module__构建哈希__”前缀，
+  今日开测的游戏链接取消了 name 类。下图使用去除构建前缀后的类名。
+
 页面结构（简化）：
   <div class="des-table">
     <div class="des-table1">            <!-- 每块 = 一个日期分组 -->
@@ -93,6 +96,7 @@ from datetime import date, datetime, timezone
 from bs4 import BeautifulSoup
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from news_dates import beijing_today  # noqa: E402
 from utils import fetch_html, has_afk_grinding_tag  # noqa: E402
 
 logging.basicConfig(
@@ -204,9 +208,20 @@ def parse_day_label(label, today):
 
 
 
+def _parse_page(html):
+    """还原官网 CSS Modules 的局部类名，使同一套选择器兼容改版前后的 SSR。"""
+    soup = BeautifulSoup(html, "html.parser")
+    for node in soup.find_all(class_=True):
+        node["class"] = [
+            name.rsplit("__", 1)[-1] if "-module__" in name else name
+            for name in node["class"]
+        ]
+    return soup
+
+
 def parse_kaice_table(html, today):
     """解析开测表页面，返回「首发」游戏的日期分组列表。"""
-    soup = BeautifulSoup(html, "html.parser")
+    soup = _parse_page(html)
 
     blocks = soup.select("div.des-table > div.des-table1")
     if not blocks:
@@ -291,8 +306,8 @@ def _extract_name_and_event(name_link, params_btn):
 
     # 干净游戏名优先取下载按钮 data-params 里的 name 字段，
     # 解析失败时退回 title 属性，再退回展示名文本。
-    game_name = None
-    if params_btn:
+    game_name = (params_btn.get("data-gamename") or "").strip() if params_btn else None
+    if not game_name and params_btn and params_btn.has_attr("data-params"):
         try:
             game_name = (
                 json.loads(params_btn["data-params"]).get("name") or ""
@@ -323,7 +338,7 @@ def _parse_game_row(tr):
         return None
 
     game_name, event_desc = _extract_name_and_event(
-        name_link, tr.select_one("td.btntr a[data-params]")
+        name_link, tr.select_one("td.btntr a[data-gamename], td.btntr a[data-params]")
     )
     if not game_name:
         return None
@@ -400,12 +415,12 @@ def _parse_today_item(li):
     if status_tag != TARGET_STATUS:
         return None
 
-    name_link = li.select_one("p.tit a.name")
+    name_link = li.select_one("p.tit a[href]")
     if not name_link:
         return None
 
     game_name, event_desc = _extract_name_and_event(
-        name_link, li.select_one("a[data-params]")
+        name_link, li.select_one("a[data-gamename], a[data-params]")
     )
     if not game_name:
         return None
@@ -448,7 +463,7 @@ def _parse_today_fields(li):
 def enrich_with_detail(game):
     """访问游戏详情页，补全九游评分与挂机/搬砖玩法判定。
 
-    - 评分：h2.score span.score-detail 文本（取不到保持 None）；
+    - 评分：旧版详情标题或新版玩家评论中的「九游评分」（取不到保持 None）；
     - 挂机/搬砖：只把 div.ngame-desc 的简介文本送入关键词匹配，
       避免整页文本（导航、推荐位等）造成误判。
     单个详情页失败只记 warning 并让上述字段降级，不中断整体采集。
@@ -462,9 +477,14 @@ def enrich_with_detail(game):
         logger.warning("详情页抓取失败，评分与挂机判定降级：%s", url)
         return
 
-    soup = BeautifulSoup(html, "html.parser")
+    soup = _parse_page(html)
 
     score_node = soup.select_one("h2.score span.score-detail")
+    if score_node is None:
+        for label in soup.select("p.score"):
+            if label.get_text(strip=True).startswith("九游评分"):
+                score_node = label.find("span")
+                break
     if score_node:
         game["score"] = score_node.get_text(strip=True) or None
 
@@ -489,7 +509,7 @@ def main():
         logger.error("开测表页面抓取失败，终止本次采集")
         return 1
 
-    today = date.today()
+    today = beijing_today()
     days = parse_kaice_table(html, today)
     total_games = sum(len(d["games"]) for d in days)
     logger.info(

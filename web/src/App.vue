@@ -3,6 +3,7 @@ import { ref, computed, onMounted, onUnmounted, watch, watchEffect, nextTick } f
 import NewGamesPanel from './components/NewGamesPanel.vue'
 import HotGamesPanel from './components/HotGamesPanel.vue'
 import GameNewsPanel from './components/GameNewsPanel.vue'
+import { buildDailyNewsTrend } from './utils/dailyNewsTrend.js'
 import DailyNewsTrend from './components/DailyNewsTrend.vue'
 import WeeklyDigestPanel from './components/WeeklyDigestPanel.vue'
 import HistoryDataPanel from './components/HistoryDataPanel.vue'
@@ -261,55 +262,7 @@ const newsSources = computed(() => [
   },
 ])
 
-// 新快照尚未部署、或某次请求失败时，仍用已加载的五份滚动资讯数据画出可用曲线。
-// 快照一旦可用就始终优先使用，fallback 仅覆盖当前新闻窗口，明确标为临时数据。
-const dailyNewsTrendData = computed(() => {
-  const snapshot = data.value.dailyNewsHistory
-  const DAILY_NEWS_START_DATE = '2026-09-01'
-  const sourceMeta = snapshot?.sources?.length
-    ? snapshot.sources
-    : newsSources.value.map(({ key, label }) => ({ key, label }))
-  const todayParts = new Intl.DateTimeFormat('en-US', {
-    timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
-  }).formatToParts(new Date())
-  const today = `${todayParts.find((part) => part.type === 'year').value}-${todayParts.find((part) => part.type === 'month').value}-${todayParts.find((part) => part.type === 'day').value}`
-  const rows = new Map((snapshot?.days || []).map((day) => [
-    day.date,
-    { date: day.date, counts: { ...(day.counts || {}) } },
-  ]).filter(([date]) => date <= today))
-  for (const source of newsSources.value) {
-    // 只有成功加载且结构有效的来源才覆盖快照，避免一次刷新失败把历史值改成 0。
-    if (!Array.isArray(source.news?.items)) continue
-    const counts = {}
-    for (const item of source.news.items) {
-      const date = String(item.published_at || '').slice(0, 10)
-      if (!date || date < DAILY_NEWS_START_DATE || date > today) continue
-      counts[date] = (counts[date] || 0) + 1
-    }
-    // 成功读取但当天没有文章时也要明确记录 0；读取失败的来源在上面的 guard 已跳过。
-    if (today >= DAILY_NEWS_START_DATE && counts[today] === undefined) counts[today] = 0
-    for (const [date, count] of Object.entries(counts)) {
-      if (!rows.has(date)) rows.set(date, { date, counts: {} })
-      rows.get(date).counts[source.key] = count
-    }
-  }
-  if (!rows.size) return null
-  return {
-    ...(snapshot || {}),
-    start_date: snapshot?.start_date || [...rows.keys()].sort()[0],
-    temporary: !snapshot?.days?.length,
-    sources: sourceMeta,
-    // 刷新资讯后用刚加载的新闻覆盖相同日期，曲线无需等待下一次页面加载。
-    days: [...rows.values()].sort((a, b) => a.date.localeCompare(b.date)).map((day) => ({
-      date: day.date,
-      // 缺失键表示该来源当日不可用，不能在展示层再伪造成 0 条。
-      counts: Object.fromEntries(sourceMeta.flatMap((source) => {
-        const value = day.counts?.[source.key]
-        return Number.isFinite(value) ? [[source.key, value]] : []
-      })),
-    })),
-  }
-})
+const dailyNewsTrendData = computed(() => buildDailyNewsTrend(data.value.dailyNewsHistory, newsSources.value))
 const dailyNewsTrendError = computed(() => dailyNewsTrendData.value ? '' : (errors.value.dailyNewsHistory || ''))
 
 // 概览里的「挂机/搬砖新游」按游戏名和实际上架日归并：同一游戏当天在多个站点出现时，
