@@ -1,29 +1,9 @@
 {
-  "crawled_at": "2026-12-07T03:17:00.324142+00:00",
+  "crawled_at": "2026-12-08T07:36:09.008951+00:00",
   "days": [
     {
-      "date": "2026-12-07",
-      "date_label": "12月07日 今天",
-      "games": [
-        {
-          "game_name": "序章",
-          "categories": [
-            "剧情",
-            "恋爱"
-          ],
-          "score": null,
-          "release_date": "2026-12-07",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1965693.html",
-          "publisher": "零域数衍",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-08",
-      "date_label": "12月08日 明天",
+      "date_label": "12月08日 今天",
       "games": [
         {
           "game_name": "全民雷霆战机",
@@ -45,7 +25,7 @@
     },
     {
       "date": "2026-12-09",
-      "date_label": "12月09日 后天",
+      "date_label": "12月09日 明天",
       "games": [
         {
           "game_name": "伍六七:暗影交锋",
@@ -73,7 +53,7 @@
     },
     {
       "date": "2026-12-10",
-      "date_label": "12月10日 周四",
+      "date_label": "12月10日 后天",
       "games": [
         {
           "game_name": "夺魂",
@@ -115,7 +95,7 @@
             "SLG",
             "三国"
           ],
-          "score": "7.3",
+          "score": "7.4",
           "release_date": "2026-12-10",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1952316.html",
@@ -129,6 +109,20 @@
       "date": "2026-12-11",
       "date_label": "12月11日 周五",
       "games": [
+        {
+          "game_name": "我在月球搞科研",
+          "categories": [
+            "建造",
+            "生存"
+          ],
+          "score": null,
+          "release_date": "2026-12-11",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1965865.html",
+          "publisher": "Jayceng的工作室",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
         {
           "game_name": "镇魂街王者归来",
           "categories": [
@@ -168,6 +162,33 @@
           "publisher": "三颗柚工作室",
           "is_major_publisher": false,
           "has_afk_grinding_tag": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "date_label": "12月14日 下周一",
+      "games": [
+        {
+          "game_name": "白银之城",
+          "categories": [
+            "编辑推荐",
+            "多平台",
+            "开放世界",
+            "二次元",
+            "侦探",
+            "动作",
+            "角色扮演",
+            "探索",
+            "UE5"
+          ],
+          "score": "8.4",
+          "release_date": "2026-12-14",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1945901.html",
+          "publisher": "上海乐元素世界",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
         }
       ]
     }
