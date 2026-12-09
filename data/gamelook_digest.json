@@ -1,22 +1,57 @@
 {
-  "generated_at": "2026-12-08T08:14:14.946296+00:00",
+  "generated_at": "2026-12-09T07:07:02.169333+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-08",
-      "article_count": 7,
-      "game_count": 1,
-      "untagged_count": 6,
-      "digest": "今日行业资讯聚焦独立游戏领域，其中单人开发者Velto Games发行的增量游戏《Lost Bitcoin》引发关注，该作主打在垃圾山翻找U盘的奇葩玩法，Steam在线人数一度逼近1.6万。",
+      "date": "2026-12-09",
+      "article_count": 8,
+      "game_count": 4,
+      "untagged_count": 4,
+      "digest": "2026年12月9日，当日GameLook共发布8条新闻，涉及4款游戏，涵盖游戏制作人坦诚沟通、抽卡赛道变化、二次元开放世界作品首曝及旗舰产品公测后调整等内容，整体呈现游戏行业在挑战与探索并行、优化与尝试深化发展态势。",
       "digest_source": "llm",
-      "input_hash": "25075a3a848814a0",
+      "input_hash": "045f74f8486f92c5",
+      "game_digests": [
+        {
+          "name": "不完全燃烧",
+          "count": 1,
+          "summary": "库洛游戏旗下《不完全燃烧》制作组通过官方公众号发布长篇制作人手信，自曝短板并强调以坦诚换信任，回应行业对制作质量与沟通的态度要求。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "无限大",
+          "count": 1,
+          "summary": "网易都市开放世界RPG《无限大》放出33分钟实机介绍并官宣公测档期，该作几乎包揽当天二次元游戏圈头条，引发玩家对抽卡二游的讨论与探索。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "无限速",
+          "count": 1,
+          "summary": "滑轮美少女二游《无限速》首曝，前散爆制作人担纲，展现二次元游戏在高端制作与内容上的新方向。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "蓝色星原",
+          "count": 1,
+          "summary": "蛮啾网络首款3D大世界旗舰产品《蓝色星原：旅谣》自公测以来，在低买量状态下交出首日流水破亿的成绩单，并于公测后发起首波大改，聚焦减负、优化与免费时装安排。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "article_count": 8,
+      "game_count": 1,
+      "untagged_count": 7,
+      "digest": "今日行业资讯聚焦于独立游戏领域，GameLook共收录8条新闻，其中7条为行业宏观动态，1条指向具体游戏《Lost Bitcoin》。该作由单人开发者Velto Games发行，主打“在垃圾山翻找U盘”的奇葩玩法，上线后Steam在线人数迅速攀升至近1.6万。",
+      "digest_source": "llm",
+      "input_hash": "c3cb166b4ba9c103",
       "game_digests": [
         {
           "name": "Lost Bitcoin",
           "count": 1,
-          "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架，主打在垃圾山翻找U盘的奇葩玩法，Steam在线人数一度逼近1.6万。",
+          "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架Steam，主打在垃圾山翻找U盘的奇葩玩法，上线后Steam在线人数近1.6万。",
           "summary_source": "llm"
         }
       ]

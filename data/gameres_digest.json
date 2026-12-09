@@ -1,40 +1,63 @@
 {
-  "generated_at": "2026-12-08T08:17:04.022832+00:00",
+  "generated_at": "2026-12-09T07:09:14.140329+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-08",
-      "article_count": 7,
-      "game_count": 4,
-      "untagged_count": 3,
-      "digest": "2026-12-08当天游资网共发布7条新闻，涉及4款游戏，整体围绕平台热点动态展开，包含3款新游戏上线动态与1条恐怖游戏联机相关报道，其中多数为独立开发或单线玩法、挂机增利类内容，节奏偏向游戏玩法探索与内容供给。",
+      "date": "2026-12-09",
+      "article_count": 3,
+      "game_count": 1,
+      "untagged_count": 2,
+      "digest": "当天游资网共发布3条新闻，涉及游戏1款，其中2条未指向具体游戏。其中幻兽帕鲁相关报道围绕独立游戏发行展开，内容聚焦其开发商与社区、发行负责人就发行事宜进行交流，并指出该游戏在成功之后成立发行品牌，为其他独立游戏团队提供资金、开发及发行支持，已推出多款风格各异的作品且部分成绩亮眼，整体呈现独立游戏发行方向与成功案例的相关信息。",
       "digest_source": "llm",
-      "input_hash": "914093654f885644",
+      "input_hash": "f0c36b2283d2fd51",
+      "game_digests": [
+        {
+          "name": "幻兽帕鲁",
+          "count": 1,
+          "summary": "独立游戏团队该怎么搞发行？我们和《幻兽帕鲁》社区与发行负责人聊了聊。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "article_count": 8,
+      "game_count": 5,
+      "untagged_count": 3,
+      "digest": "12月8日游戏行业资讯聚焦独立游戏与新品发售，Steam平台涌现《Lost Bitcoin》等增量新作，网易《无限大》公布2027年上线计划，末日题材FPS《末世神枪》登陆多平台。",
+      "digest_source": "llm",
+      "input_hash": "d877cbea9324c3d1",
       "game_digests": [
         {
           "name": "Lost Bitcoin",
           "count": 1,
-          "summary": "继之前的挖月球和碎钞票后，上周五（12月4日）又有一款由单人开发者Velto Games开发并发行的新增量游戏《Lost Bitcoin》上架Steam商城，定价为28元。",
+          "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架Steam商城，定价28元，Steam在线人数近1.6万。",
           "summary_source": "llm"
         },
         {
           "name": "多人联机",
           "count": 1,
-          "summary": "曾几何时恐怖游戏在联机领域大行其道，女鬼裙底成为多个打卡地点，本次围绕《面容》《恐鬼症》《后室》等多人恐怖杰作，主打多人情趣相关的游戏内容展开。",
+          "summary": "报道指出恐怖游戏在联机领域大行其道，提及《面容》《恐鬼症》《后室》等多人恐怖杰作，主打多人情趣。",
           "summary_source": "llm"
         },
         {
           "name": "挂机增量",
           "count": 1,
-          "summary": "《吸吸吸有限公司》主打挂机增量玩法，通过收集废料、升级装备、提高吸力，让清洁效率一路飙升，把满地污染变成源源不断的财富。",
+          "summary": "报道介绍了主打收集废料、升级装备的挂机增量游戏《吸吸吸有限公司》，强调其不盯屏也能赚翻的爽游体验。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "无限大",
+          "count": 1,
+          "summary": "网易《无限大》发布8分钟实机视频，展示双城市与多元玩法，预计2027年1月全球上线，内核为都市轻喜剧。",
           "summary_source": "llm"
         },
         {
           "name": "末世神枪",
           "count": 1,
-          "summary": "《末世神枪》现已登陆PC、PlayStation 5与Xbox Series X|S，为末日西部题材类魂FPS，支持单人或双人合作，主打策略枪战、深度配装构筑玩法。",
+          "summary": "末日西部题材类魂FPS《末世神枪》现已登陆PC、PlayStation 5与Xbox Series X|S，支持单人或双人合作。",
           "summary_source": "llm"
         }
       ]

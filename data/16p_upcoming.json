@@ -1,32 +1,44 @@
 {
-  "crawled_at": "2026-12-08T07:36:09.008951+00:00",
+  "crawled_at": "2026-12-09T06:38:13.416875+00:00",
   "days": [
     {
-      "date": "2026-12-08",
-      "date_label": "12月08日 今天",
+      "date": "2026-12-09",
+      "date_label": "12月09日 今天",
       "games": [
         {
-          "game_name": "全民雷霆战机",
+          "game_name": "拆包高手:精灵",
           "categories": [
-            "射击",
-            "弹幕射击",
+            "模拟",
+            "TapTap制造",
+            "卡牌",
             "像素",
-            "弹幕"
+            "奇幻"
           ],
-          "score": null,
-          "release_date": "2026-12-08",
+          "score": "9.8",
+          "release_date": "2026-12-09",
           "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1965020.html",
-          "publisher": "灵动在线工作室",
+          "detail_url": "https://www.16p.com/1966036.html",
+          "publisher": "烛光工作室",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": true
+        },
+        {
+          "game_name": "隐藏真探",
+          "categories": [
+            "剧情",
+            "角色扮演",
+            "互动电影",
+            "冒险",
+            "单人"
+          ],
+          "score": "9.4",
+          "release_date": "2026-12-09",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1964214.html",
+          "publisher": "凤麟工作室",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "date_label": "12月09日 明天",
-      "games": [
+        },
         {
           "game_name": "伍六七:暗影交锋",
           "categories": [
@@ -45,7 +57,7 @@
           "release_date": "2026-12-09",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1947963.html",
-          "publisher": "啊吉游",
+          "publisher": "AJEEYOO Games",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
         }
@@ -53,7 +65,7 @@
     },
     {
       "date": "2026-12-10",
-      "date_label": "12月10日 后天",
+      "date_label": "12月10日 明天",
       "games": [
         {
           "game_name": "夺魂",
@@ -95,11 +107,11 @@
             "SLG",
             "三国"
           ],
-          "score": "7.4",
+          "score": "7.2",
           "release_date": "2026-12-10",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1952316.html",
-          "publisher": "腾讯",
+          "publisher": "深圳市腾讯计算机系统有限公司",
           "is_major_publisher": true,
           "has_afk_grinding_tag": false
         }
@@ -107,7 +119,7 @@
     },
     {
       "date": "2026-12-11",
-      "date_label": "12月11日 周五",
+      "date_label": "12月11日 后天",
       "games": [
         {
           "game_name": "我在月球搞科研",
@@ -182,11 +194,80 @@
             "探索",
             "UE5"
           ],
-          "score": "8.4",
+          "score": "8.3",
           "release_date": "2026-12-14",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1945901.html",
           "publisher": "上海乐元素世界",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "date_label": "12月15日 下周二",
+      "games": [
+        {
+          "game_name": "象棋公社",
+          "categories": [
+            "棋牌游戏",
+            "休闲",
+            "益智",
+            "策略",
+            "回合",
+            "竞技"
+          ],
+          "score": null,
+          "release_date": "2026-12-15",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1966029.html",
+          "publisher": null,
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "恐龙岛生存进化",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "release_date": "2026-12-15",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1965691.html",
+          "publisher": "天域科技工坊",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "无尽保卫战",
+          "categories": [
+            "塔防",
+            "割草",
+            "多人联机",
+            "弹幕射击",
+            "轻度Roguelike",
+            "养成",
+            "策略"
+          ],
+          "score": "8.4",
+          "release_date": "2026-12-15",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1965216.html",
+          "publisher": "创域科技",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "小小军团合战三国",
+          "categories": [
+            "策略"
+          ],
+          "score": "9.3",
+          "release_date": "2026-12-15",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1952917.html",
+          "publisher": "分瞬网络科技（上海）有限公司",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
         }
