@@ -1,23 +1,130 @@
 {
-  "generated_at": "2026-12-09T06:52:55.491110+00:00",
+  "generated_at": "2026-12-10T10:36:35.094712+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-09",
-      "article_count": 66,
-      "game_count": 45,
-      "untagged_count": 7,
-      "digest": "12月9日 3DMGame 共 66 条新闻，涉及 45 款游戏。报道最集中的是《GTA6》（12 条）、《堡垒之夜》（2 条）、《宝可梦：Pokopia》（2 条）。另有 7 条未指向具体游戏的行业或平台资讯。",
+      "date": "2026-12-10",
+      "article_count": 91,
+      "game_count": 65,
+      "untagged_count": 16,
+      "digest": "12月10日 3DMGame 共 91 条新闻，涉及 65 款游戏。报道最集中的是《GTA6》（6 条）、《质量效应》（3 条）、《双峰》（2 条）。另有 16 条未指向具体游戏的行业或平台资讯。另外还有《失落星船：马拉松》（2 条）、《魔兽世界：无限》（2 条）、《GTA》（1 条）也有报道。",
       "digest_source": "rules",
-      "input_hash": "b0a8ca9527ce3495",
+      "input_hash": "a8cc3f9ba8515eed",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 12,
-          "summary": "《GTA6》在PS5上显示疑似PC图形菜单 可见显卡选项；《GTA6》非官方PC移植开发者称已用C++重写！新版达30帧；第三方估算《GTA6》截至11月底售约5850万份！总收入约50亿美元（当天共 12 条）",
+          "count": 6,
+          "summary": "《GTA6》现货轮彩蛋 船尾数字对应《侠盗猎车4》发行20周年！；《GTA6》非官方PC移植追踪站短时无法访问 用户称已恢复；《GTA6》非官方移植版低画质测试：室内可达30帧 复杂区域13至15帧（当天共 6 条）",
           "summary_source": "rules"
+        },
+        {
+          "name": "质量效应",
+          "count": 3,
+          "summary": "演员刘易斯·格里本声援《质量效应》请愿！呼吁保留三部曲实体盘；BioWare联合创始人认为CDPR适合接手《质量效应》；CDPR表露收购IP意向后 粉丝呼吁其买下《质量效应》。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "双峰",
+          "count": 2,
+          "summary": "《双峰》改编游戏正式公布，玩家将扮演库珀调查劳拉案并设法逃离黑屋；大卫·林奇经典美剧《双峰》游戏版公布 登陆PC和主机平台。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "失落星船：马拉松",
+          "count": 2,
+          "summary": "《失落星船：马拉松》免费周同步更新！Steam同时在线破5万创数月新高；《失落星船：马拉松》推出共生更新并开启一周免费试玩，Steam在线峰值达50538人。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "魔兽世界：无限",
+          "count": 2,
+          "summary": "《魔兽世界：无限》12月10日开放三个60级团本，公布组队人数；《魔兽世界：无限》开放PC免费试玩，角色最高10级，交易功能受限。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "GTA",
+          "count": 1,
+          "summary": "《GTA》超越《原神》 登顶P站年度游戏搜索榜。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "RPG制作大师U2U",
+          "count": 1,
+          "summary": "《RPG制作大师U2U》发布首支战斗预告，自制P2D地图可作战斗背景。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Substrata",
+          "count": 1,
+          "summary": "多人射击新作《Substrata》公开首支预告 故事设在最后的恒星熄灭之际。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Win11",
+          "count": 1,
+          "summary": "微软发布Windows 11累积更新KB5135566！修复部分旧刻录驱动引发的反复重启。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "东方红魔乡：新典",
+          "count": 1,
+          "summary": "95款东方游戏特卖开启 《东方红魔乡：新典》首次打折。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "丝袜模拟器",
+          "count": 1,
+          "summary": "《丝袜模拟器》上架Steam 各种丝袜随便扯。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "九阴真经：武侠",
+          "count": 1,
+          "summary": "承蒙期待，不负江湖！《九阴真经：武侠》荣获2026金翎奖“玩家最期待的网络游戏”。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "亚路塔：狐狸与面包",
+          "count": 1,
+          "summary": "《亚路塔：狐狸与面包》登陆三大主机平台！Steam同步推出免费更新。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "外媒盘点十款动作游戏 《仁王3》《影之刃零》等入选。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "刺猬索尼克4",
+          "count": 1,
+          "summary": "电影《刺猬索尼克4》定档明年3月19日 将成系列首部IMAX电影。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "article_count": 113,
+      "game_count": 83,
+      "untagged_count": 11,
+      "digest": "今日游戏资讯聚焦于《GTA6》PC版硬件需求测试、《人间地狱：越南》2.0更新、以及《堡垒之夜》AI素材争议等热点。此外，EA拟被沙特PIF合并、多款新作公布发售日期及试玩版上线，行业动态丰富。",
+      "digest_source": "llm",
+      "input_hash": "71a44462bcad3342",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 15,
+          "summary": "油管频道Hardware Unboxed对比测试显示，AMD锐龙7 5800X3D在14款游戏中性能提升50%至80%，但可能不足以让AM4平台在《GTA6》中实现主机30帧到60帧的跨越。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "人间地狱：越南",
+          "count": 2,
+          "summary": "TeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeam",
+          "summary_source": "llm"
         },
         {
           "name": "堡垒之夜",
@@ -32,15 +139,57 @@
           "summary_source": "rules"
         },
         {
+          "name": "潜渊症",
+          "count": 2,
+          "summary": "特别好评深海恐惧多人合作游戏《潜渊症》现已推出“港以为家”扩展包；多人深海恐怖生存游戏《潜渊症》“港以为家”DLC将于12.2发布，第三期开发者日志现已上线。",
+          "summary_source": "rules"
+        },
+        {
           "name": "绝地潜兵2",
           "count": 2,
           "summary": "沙丘联动即将登陆超级地球？《绝地潜兵2》新版本都更新了啥；《绝地潜兵2》发布更新 新增机械猎犬和击落舰队航母任务。",
           "summary_source": "rules"
         },
         {
+          "name": "BanG Dream! 交织的乐章",
+          "count": 1,
+          "summary": "年末版本重磅更新！《BanG Dream! 交织的乐章》圣诞节 MyGO!!!!! 特别活动即将登场。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "EA公司 美商艺电",
+          "count": 1,
+          "summary": "消息称沙特拟将EA并入旗下公司Savvy Games Group。",
+          "summary_source": "rules"
+        },
+        {
           "name": "Gunny Ascend",
           "count": 1,
           "summary": "《Gunny Ascend》定于2027年2月11日发售！首次公布两款主机版。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "HYPERyuki：单板滑雪辛迪加",
+          "count": 1,
+          "summary": "《HYPERyuki：单板滑雪辛迪加》试玩版登陆Steam！支持最多4人分屏。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Holstin 统一计划",
+          "count": 1,
+          "summary": "《Holstin 统一计划》确认将于2027年夏季发售，免费试玩版开放中。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Moove",
+          "count": 1,
+          "summary": "赶牛群、造哥布林筏：《Moove》与《Raftcraft》12月10日正式发售。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Shadows of Chroma Tower",
+          "count": 1,
+          "summary": "多人奇幻搜打撤《Shadows of Chroma Tower》，开放测试现已开启。",
           "summary_source": "rules"
         },
         {
@@ -53,54 +202,6 @@
           "name": "Xplorite",
           "count": 1,
           "summary": "手绘科幻动作冒险游戏《Xplorite》将于2027年3月18日发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "万智牌",
-          "count": 1,
-          "summary": "威世智确认《万智牌》将于2027年推出《星球大战》联动卡牌。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "上古卷轴5",
-          "count": 1,
-          "summary": "《上古卷轴5》前首席设计师称B社曾因协作不合拒绝人才。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "人间地狱：越南",
-          "count": 1,
-          "summary": "《人间地狱：越南》2.0更新已上线，新增溪山地图，医疗兵可边拖边救。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "以血作画",
-          "count": 1,
-          "summary": "《以血作画》第二章将于2027年2月14日上线！新增五个关卡。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "光环：无限",
-          "count": 1,
-          "summary": "《光环：无限》战役上线五周年！外媒回顾多人测试与功能姗姗来迟。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "十字军之王3",
-          "count": 1,
-          "summary": "《十字军之王3》DLC补上AI说明 Paradox拟扩大披露范围。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "午夜以南",
-          "count": 1,
-          "summary": "Compulsion Games宣布改编《午夜以南》电视剧，聚焦海泽尔。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "合金装备",
-          "count": 1,
-          "summary": "小岛秀夫曾希望借《合金装备》热卖争取制作怪游戏的机会。",
           "summary_source": "rules"
         }
       ]
@@ -208,101 +309,101 @@
     },
     {
       "date": "2026-12-07",
-      "article_count": 87,
+      "article_count": 91,
       "game_count": 56,
-      "untagged_count": 16,
-      "digest": "今日游戏资讯聚焦于《GTA6》的非官方PC移植测试及《上古卷轴6》的早期试玩评价，同时《绿意新生》与《喵喵工厂》等模拟经营游戏登陆Steam引发关注，此外《任天堂明星大乱斗特别版》迎来发售八周年回顾，EA与科乐美也分别公布了反作弊系统拓展计划及《兵蜂》40周年纪念内容。",
+      "untagged_count": 20,
+      "digest": "今日游戏资讯聚焦于《GTA6》的PC移植测试与《上古卷轴6》的试玩评价，同时《绿意新生》与《喵喵工厂》等新作登陆Steam。此外，EA计划将反作弊系统引入SteamOS，科乐美发布《兵蜂》40周年插画，以及《冲就完事模拟器2》推出芭比联动。",
       "digest_source": "llm",
-      "input_hash": "372a4e0d3ce53936",
+      "input_hash": "f63a09d157335bf5",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 14,
-          "summary": "《GTA6》PC移植版现可在锐龙和SteamOS掌机上运行，多名Reddit用户分享了非官方移植版本在联想和华硕掌机上的实机画面，测试涵盖Windows和SteamOS。",
+          "summary": "《GTA6》PC移植版现可在锐龙和SteamOS掌机上运行，联想和华硕掌机实测显示在30W功耗下帧率约为17至22帧，开启帧生成后升至约40帧。",
           "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 2,
-          "summary": "《上古卷轴6：哨兵》早期试玩者给出积极评价，称这绝对是粉丝们想要的，目前开发周期已相当长，距离发售至少还需要两年时间。",
+          "summary": "《上古卷轴6：哨兵》早期试玩者给出积极评价，认为这绝对是粉丝们想要的，目前游戏已进入全面制作阶段，距离发售至少还需两年。",
           "summary_source": "llm"
         },
         {
           "name": "绿意新生",
           "count": 2,
-          "summary": "种植模拟游戏《绿意新生》已在Steam上线，玩家可恢复湿地并重建栖息地，目前好评率为94%。",
+          "summary": "种植模拟游戏《绿意新生》已在Steam上线，好评率为94%，玩家扮演栖息地修复者，通过播种、净化土地和恢复湿地来重建家园。",
           "summary_source": "llm"
         },
         {
           "name": "AWD工业：ELE-6",
           "count": 1,
-          "summary": "多人射击生存游戏《AWD工业：ELE-6》开放Steam愿望单，发售日期待定，开发商表示游戏已开发三年。",
+          "summary": "多人射击生存游戏《AWD工业：ELE-6》开放Steam愿望单，开发商Chaotic Works表示游戏已开发三年，玩家需在风暴循环中建造求生。",
           "summary_source": "llm"
         },
         {
           "name": "EA SPORTS FC 27",
           "count": 1,
-          "summary": "《EA SPORTS FC 27》制作人谈街区球场，百人空间可约球招队友，新第3赛季将把等级上限提高到70级。",
+          "summary": "《EA SPORTS FC 27》制作人谈街区球场，The Grounds共享空间最多可容纳100名玩家，新第3赛季将等级上限提高到70级。",
           "summary_source": "llm"
         },
         {
           "name": "EA公司 美商艺电",
           "count": 1,
-          "summary": "EA招聘信息显示正探索将Javelin反作弊引入SteamOS和ARM64 Windows。",
+          "summary": "EA招聘信息显示正探索将Javelin反作弊引入SteamOS和ARM64 Windows，公司列出的主要职责之一是协助将反作弊系统带到新平台。",
           "summary_source": "llm"
         },
         {
           "name": "九日",
           "count": 1,
-          "summary": "吉田修平与《九日》制作人杨适维谈独立游戏如何靠原创玩法突围，活动于12月4日至6日举行。",
+          "summary": "吉田修平与《九日》制作人杨适维在台北游戏活动G-EIGHT 2026上谈独立游戏如何靠原创玩法突围，团队曾重做游戏机制直到确定2D战斗方向。",
           "summary_source": "llm"
         },
         {
           "name": "任天堂明星大乱斗特别版",
           "count": 1,
-          "summary": "法米通回顾《任天堂明星大乱斗特别版》历代斗士齐聚，该作于2018年12月7日登陆Nintendo Switch，至今已满八年。",
+          "summary": "法米通回顾《任天堂明星大乱斗特别版》已满八年，游戏集齐了系列以往作品中登场的所有斗士，并加入了单人模式“灯火之星”。",
           "summary_source": "llm"
         },
         {
           "name": "使命召唤",
           "count": 1,
-          "summary": "《使命召唤》主播因价值观冲突退掉《GTA6》引发热议，她玩了约五小时后因直播内容让自己感到不适而决定退掉游戏。",
+          "summary": "Twitch主播PrincessUnicorn因价值观冲突退掉《GTA6》，她玩了约五小时后感到不适，不愿为了直播热度而搁置个人价值观和信念。",
           "summary_source": "llm"
         },
         {
           "name": "兵蜂",
           "count": 1,
-          "summary": "KONAMI发布《兵蜂》家用版40周年插画，描绘虚构主题咖啡馆，插画中咖啡馆深处的座位上还能看到五右卫门一行人。",
+          "summary": "KONAMI发布《兵蜂》家用版40周年插画，描绘虚构主题咖啡馆“ファンタジアン”，插画中还能看到五右卫门一行人。",
           "summary_source": "llm"
         },
         {
           "name": "冲就完事模拟器2",
           "count": 1,
-          "summary": "《冲就完事模拟器2》芭比联动组合包12月3日正式上线，登陆 PlayStation®5、Xbox Series X|S 与 PC 平台。",
+          "summary": "《冲就完事模拟器2》芭比联动组合包已于12月3日登陆PS5、Xbox Series X|S与PC平台，Nintendo Switch 2版本将于12月14日推出。",
           "summary_source": "llm"
         },
         {
           "name": "喵喵工厂",
           "count": 1,
-          "summary": "《喵喵工厂》Steam正式上线，主打“猫咪承包工业生产”的反差玩法，玩家既要搭建自动化流水线，也要管理一群会偷懒、会捣乱、甚至会炸厂的喵员工。",
+          "summary": "工业模拟游戏《喵喵工厂》Steam正式上线，玩家需管理一群会偷懒、捣乱甚至炸厂的喵员工，首发首周限时85折。",
           "summary_source": "llm"
         },
         {
           "name": "埋谷季",
           "count": 1,
-          "summary": "《埋谷季》将于2027年3月登陆PC，玩家可边务农边查连环命案，游戏把农场经营和连环命案调查放在同一座村子里。",
+          "summary": "《埋谷季》将于2027年3月登陆PC，游戏把农场经营和连环命案调查放在同一座村子里，玩家需在务农的同时调查命案。",
           "summary_source": "llm"
         },
         {
           "name": "大地机械",
           "count": 1,
-          "summary": "2D采矿建厂游戏《大地机械》定于12月14日正式发售，支持日语，最多可供4人在线合作游玩。",
+          "summary": "2D采矿建厂游戏《大地机械》定于12月14日正式发售，支持日语，最多可供4人在线合作游玩，玩家需用钻头向地下挖掘并实现自动化生产。",
           "summary_source": "llm"
         },
         {
           "name": "大白鲨4：复仇",
           "count": 1,
-          "summary": "迈克尔·凯恩回忆拍《大白鲨4：复仇》两周赚百万美元，并用这笔钱给母亲买了房。",
+          "summary": "迈克尔·凯恩回忆拍摄《大白鲨4：复仇》两周赚100万美元，并用这笔钱给母亲买了房，他表示对用片酬买下的房子很满意。",
           "summary_source": "llm"
         }
       ]
@@ -511,136 +612,136 @@
     },
     {
       "date": "2026-12-04",
-      "article_count": 144,
+      "article_count": 147,
       "game_count": 99,
-      "untagged_count": 13,
-      "digest": "2026年12月4日游戏行业资讯聚焦于《GTA6》剧情新动向、《战锤40K：战争黎明4》发售及画质表现、以及《生化危机9》获大奖并开启促销。此外，多款新作如《噬时荒野》《漫威钢铁侠》公布发售日，而《守望先锋》新英雄、Xbox对光环工作室的收购传闻等也引发关注。",
+      "untagged_count": 16,
+      "digest": "今日游戏行业资讯主要集中在《GTA6》剧情设定、多款新游发售与预告、以及部分老游的促销与奖项动态。Rockstar透露《GTA6》将淡化讽刺以聚焦双主角真挚情感；《战锤40K：战争黎明4》正式发售并公布画质对比；《三国群英传：武魂》开启Steam全球免费试玩；《噬时荒野》公布试玩并定档2027年4月；此外《生化危机9》获大奖并开启新史低促销，《守望先锋》新英雄哈德森将于12月8日登场。",
       "digest_source": "llm",
-      "input_hash": "8661fb0854cc285e",
+      "input_hash": "1f379b3cc7e03e94",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 16,
-          "summary": "Rockstar Games联合负责人罗布·尼尔森透露《GTA6》将淡化讽刺，以双主角杰森和露西亚的真挚感情为主线，旨在展现相爱的人在分裂社会中的力量。",
+          "summary": "Rockstar透露《GTA6》将淡化讽刺，把杰森和露西亚的关系放在故事中心，罗布·尼尔森表示展现相爱的人是对当今分裂社会最有力的挑战。",
           "summary_source": "llm"
         },
         {
           "name": "战锤40K：战争黎明4",
           "count": 4,
-          "summary": "《战锤40K：战争黎明4》于今日解锁发售，官方发布了最低与最高画质对比视频，显示最高画质下显卡占用率可达85%，显存普遍超过11GB。",
+          "summary": "《战锤40K：战争黎明4》现已在今日解锁发售，官方公布了最低和最高画质对比视频，CPU利用率在20%-40%左右，显卡占用率高达85%。",
           "summary_source": "llm"
         },
         {
           "name": "三国群英传：武魂",
           "count": 2,
-          "summary": "宇峻奥汀开发的3D对战格斗游戏《三国群英传：武魂》在G-Eight游戏展亮相，Steam全球免费试玩开放至12月10日，提供8名武将与10关剧情。",
+          "summary": "《三国群英传：武魂》于12月4日亮相G-Eight游戏展，并在Steam面向全球开放限时免费试玩，提供8名武将与10关剧情。",
           "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 2,
-          "summary": "Variety确认Xbox和动视在收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前因2026年9月裁员引发玩家担忧。",
+          "summary": "Xbox和动视确认收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前343 Industries于2024年更名为光环Studios。",
           "summary_source": "llm"
         },
         {
           "name": "噬时荒野",
           "count": 2,
-          "summary": "肉鸽体素版大表哥《噬时荒野 Erosion》今日开启首次公开试玩，游戏定于2027年4月2日发售，仅内测阶段已斩获20万愿望单。",
+          "summary": "开发商Plot Twist与Lyrical Games宣布《噬时荒野》将于2027年4月2日发售，今日在PC Gaming Show首播预告片并开放免费试玩。",
           "summary_source": "llm"
         },
         {
           "name": "回声谷",
           "count": 2,
-          "summary": "末世科幻农场经营建造游戏《回声谷》在PC Gaming Show亮相并公开Steam商店页，玩家需重返地表废土重建家园，对抗机械势力“白塔”。",
+          "summary": "末世科幻农场经营建造游戏《回声谷》于12月4日凌晨在PC Gaming Show首次亮相，同步公开了Steam商店页面。",
           "summary_source": "llm"
         },
         {
           "name": "守望先锋",
           "count": 2,
-          "summary": "暴雪公布新输出英雄哈德森将于12月8日随第6赛季登场，此前该角色曾以支援定位公布，开发团队在测试后将其改为输出定位。",
+          "summary": "暴雪公布新英雄哈德森将于12月8日随第6赛季登场，定位为输出，此前该角色曾以支援身份公布，团队在开发过程中将其改为输出定位。",
           "summary_source": "llm"
         },
         {
           "name": "怪物猎人：荒野",
           "count": 2,
-          "summary": "Switch 2版《怪物猎人：荒野》性能模式可达约50帧，画质模式约35至45帧，Nintendo Life给予8分评价，认为移植版画质下降但适合掌机游玩。",
+          "summary": "视频作者对比了《怪物猎人：荒野》Switch 2版和PS5版，Switch 2性能模式可达约50帧，画质模式约为35至45帧。",
           "summary_source": "llm"
         },
         {
           "name": "漫威钢铁侠",
           "count": 2,
-          "summary": "EA与Marvel Games宣布《漫威钢铁侠》将于2027年登陆PS5、Xbox Series及PC，由Motive Studio打造，玩家将在原创故事中扮演钢铁侠。",
+          "summary": "EA与Marvel Games宣布《漫威钢铁侠》将于2027年登陆PS5、XBOX Series及PC，该作由Motive Studio与Marvel Games共同打造。",
           "summary_source": "llm"
         },
         {
           "name": "烽火十四",
           "count": 2,
-          "summary": "抗日战争FPS《烽火十四》发布12分钟实机预告，玩家将扮演7位角色参与16场真实战役，开发商因资金和人力短缺正在招聘大量人才。",
+          "summary": "深圳开发商烽火工作室发布了《烽火十四》12分钟实机预告和新截图，官方表示游戏将重现1931年至1945年抗日战争历史。",
           "summary_source": "llm"
         },
         {
           "name": "生化危机9",
           "count": 2,
-          "summary": "《生化危机9》在Steam开启新史低促销，标准版降价43%至198.36元，此前在PlayStation Partner Awards 2026 Japan Asia颁奖典礼上获得GRAND AWARD大奖。",
+          "summary": "《生化危机9》在Steam开启新史低促销，标准版降价43%售价198.36元，游戏在索尼主办的颁奖典礼上获得“GRAND AWARD（大奖）”。",
           "summary_source": "llm"
         },
         {
           "name": "神界",
           "count": 2,
-          "summary": "拉瑞安公布《神界》多项新情报，对话量超过《博德之门3》，玩家选择对剧情影响更大，该作在PC Gaming Show获得「最受期待游戏」奖。",
+          "summary": "拉瑞安公布了《神界》多项新情报，透露对话量将超过《博德之门3》，玩家选择对剧情的影响将更大，游戏目前尚未透露发售日期。",
           "summary_source": "llm"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "《红色沙漠》开发总监赵容贤表示后续更新可能放缓，该作在PlayStation Partner Awards 2026 Japan Asia获得GRAND AWARD，获评内容密度高的开放世界。",
+          "summary": "《红色沙漠》开发总监赵容贤表示游戏后续更新可能放缓，但已拟定部分内容，该作在PlayStation Partner Awards 2026 Japan Asia上获得GRAND AWARD。",
           "summary_source": "llm"
         },
         {
           "name": "罪恶装备：STRIVE",
           "count": 2,
-          "summary": "Arc System Works确认第五季票第三位斗士将在2026年TGA揭晓，身份为客串角色，计划于冬季推出。",
+          "summary": "Arc System Works确认《罪恶装备：STRIVE》第五季票第三位斗士将在2026年TGA揭晓，计划于2026年至2027年冬季推出。",
           "summary_source": "llm"
         },
         {
           "name": "超英派遣中心",
           "count": 2,
-          "summary": "《超英派遣中心》第二季正式公布，承接前作剧情，玩家在第一季做出的选择将影响续作发展，目前开发进度尚处于早期阶段。",
+          "summary": "《超英派遣中心》第二季正式公布，承接前作剧情，玩家在第一季做出的选择将影响续作，开发进度目前处于非常早期的阶段。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-03",
-      "article_count": 128,
+      "article_count": 129,
       "game_count": 79,
-      "untagged_count": 14,
-      "digest": "3DMGame今日共收录128条新闻，涉及79款游戏。GTA6相关新闻占据头条，非官方PC移植项目因创始人被捕而终止，引发玩家对PC版发售的担忧；Switch 2平台迎来《上行战场》终极版发售及《星之卡比：跃然世界》盒装版采用钥匙卡引发的定价争议；此外，Epic开启《堡垒之夜》Linux测试，NAND行业营收创季度新高，多款新游如《铁甲飞龙2：重制版》及Dan Houser新作相继公布发售日期。",
+      "untagged_count": 15,
+      "digest": "今日游戏行业资讯聚焦于《GTA6》非官方移植项目因创始人被捕而终止，以及《宝可梦：Pokopia》公布圣诞活动与DLC发售信息。此外，《上行战场》Switch 2版发售，Epic开启《堡垒之夜》Linux测试，任天堂回应《星之卡比：跃然世界》采用钥匙卡，Cygames发布《碧蓝幻想 Relink》新皮肤，NAND存储行业营收创季度新高，多款新游公布发售日期。",
       "digest_source": "llm",
-      "input_hash": "9a580646a44a732c",
+      "input_hash": "131074fe1e045922",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 26,
-          "summary": "非官方PC移植项目Leonida Legacy因创始人Orkan被捕而突然停止开发，项目终止引发玩家对官方PC版发售进程的担忧。",
+          "summary": "《GTA6》非官方PC移植项目Leonida Legacy因创始人Orkan被捕而停止开发，项目终止引发玩家对PC版体验进程延后的担忧。",
           "summary_source": "llm"
         },
         {
           "name": "宝可梦：Pokopia",
           "count": 3,
-          "summary": "官方公布圣诞活动“帮信使鸟收集礼物”，将于12月11日开启，玩家可收集礼盒兑换节日家具，DLC《乐陶陶百变装饰》将于12月9日推出。",
+          "summary": "《宝可梦：Pokopia》公布圣诞活动“帮信使鸟收集礼物”，活动将于12月11日开启，玩家可兑换节日家具。",
           "summary_source": "llm"
         },
         {
           "name": "DOTA2",
           "count": 2,
-          "summary": "数据挖掘者在最新更新中发现HLX字符串，疑似指向《半条命3》的时间停止玩法机制，引发玩家猜测。",
-          "summary_source": "llm"
+          "summary": "数据挖掘者称《DOTA2》更新现HLX字符串 或指向《半条命3》时间暂停玩法！；《DOTA2》暗黑狂欢最终幕上线 新增四人合作PvE与幽暗沼泽地形。",
+          "summary_source": "rules"
         },
         {
           "name": "上行战场",
           "count": 2,
-          "summary": "KRAFTON宣布《上行战场终极版》已于12月3日登陆Switch 2，收录三款主要DLC，仅提供下载版。",
+          "summary": "《上行战场》Switch 2版《上行战场终极版》已于12月3日全球发售，收录三款主要DLC及剧情扩展内容。",
           "summary_source": "llm"
         },
         {
@@ -652,102 +753,102 @@
         {
           "name": "宝可梦",
           "count": 2,
-          "summary": "万代南梦宫宣布将于12月18日至2027年2月28日在日本Namco游乐设施举办“Pokémon Colorful Pop”联动活动，推出皮卡丘船长等毛绒玩偶。",
+          "summary": "万代南梦宫将于12月18日至2027年2月28日在日本全国“ナムコ”游乐设施举办联动活动，推出皮卡丘船长等毛绒玩偶。",
           "summary_source": "llm"
         },
         {
           "name": "星之卡比：跃然世界",
           "count": 2,
-          "summary": "任天堂回应玩家对盒装版采用钥匙卡的不满，表示会根据每款游戏内容逐一判断发行形式，盒装版仍比数字版贵10美元。",
+          "summary": "任天堂回应《星之卡比：跃然世界》Switch 2盒装版采用钥匙卡，解释称会根据游戏内容逐一判断发行形式，盒装版比数字版贵10美元。",
           "summary_source": "llm"
         },
         {
           "name": "硬件",
           "count": 2,
-          "summary": "Counterpoint数据显示2026年第三季度NAND行业营收增长23%创季度新高，三星和SK hynix份额领先，铠侠营收增长40%。",
-          "summary_source": "llm"
+          "summary": "2026年第三季度NAND行业营收增长23% 创季度新高！；美光开始向PC厂商送样单条64GB DDR5-8000内存 计划推出9200 MT/s版。",
+          "summary_source": "rules"
         },
         {
           "name": "碧蓝幻想 Relink 无尽黄昏",
           "count": 2,
-          "summary": "游戏发布ver.2.1.1版本更新，同步上线娜露梅和希耶提的专属角色皮肤，数字版开启首次优惠活动。",
+          "summary": "《碧蓝幻想 Relink 无尽黄昏》发布ver.2.1.1版本更新，同步上线娜露梅和希耶提的专属角色皮肤。",
           "summary_source": "llm"
         },
         {
           "name": "铁甲飞龙2：重制版",
           "count": 2,
-          "summary": "发行商Forever Entertainment确认游戏将于2027年1月21日发售，改登Switch 2平台，提供经典与现代两种操作方案。",
+          "summary": "《铁甲飞龙2：重制版》定于2027年1月21日发售，登陆Switch 2平台，提供经典与现代两种操作方案。",
           "summary_source": "llm"
         },
         {
           "name": "D1AL+ogue : Hardwire",
           "count": 1,
-          "summary": "赛博朋克维修解谜游戏定于2027年发售，Steam页面及首支PV已公开，前作评价良好。",
-          "summary_source": "llm"
+          "summary": "赛博维修新游《D1AL+ogue : Hardwire》定档2027，Steam页及首支PV现已公开。",
+          "summary_source": "rules"
         },
         {
           "name": "DC格斗",
           "count": 1,
-          "summary": "2对2组队格斗手游定于2027年2月25日上线，闪电侠确认首发，包含瞭望塔竞技场等异步对战模式。",
+          "summary": "2对2组队格斗手游《DC格斗》定于2027年2月25日全球上线，闪电侠确认首发，首发阵容包含蝙蝠侠、超人等角色。",
           "summary_source": "llm"
         },
         {
           "name": "Funghi Days",
           "count": 1,
-          "summary": "菇菇系列15周年新作《Funghi Days》将于2027年4月22日登陆Switch 2。",
-          "summary_source": "rules"
+          "summary": "为纪念Nameko系列15周年，新作《Funghi Days》将于2027年4月22日登陆Switch 2，售价6,380日元。",
+          "summary_source": "llm"
         },
         {
           "name": "GTA",
           "count": 1,
-          "summary": "前GTA编剧Dan Houser创立Absurd Ventures工作室，与Smilegate合作开发3A开放世界讽刺动作冒险游戏，注重角色记忆机制。",
+          "summary": "前《GTA》编剧Dan Houser创立Absurd Ventures工作室，与Smilegate合作开发3A开放世界讽刺动作冒险游戏，注重角色记忆机制。",
           "summary_source": "llm"
         },
         {
           "name": "HUNGER",
           "count": 1,
-          "summary": "搜打撤RPG PvPvE射击游戏《HUNGER》登陆Steam抢先体验，总体评价特别好评，但中文区评价较差，存在定价高和缺中文问题。",
+          "summary": "搜打撤RPG PvPvE射击游戏《HUNGER》登陆Steam抢先体验，总体评价“特别好评”，但中文区评价较差。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-02",
-      "article_count": 128,
+      "article_count": 131,
       "game_count": 85,
-      "untagged_count": 20,
-      "digest": "今日游戏资讯聚焦于《GTA6》的细节探讨与《星之卡比：跃然世界》的Switch 2版发售信息，同时《漫威刀锋战士》的开发前景与《ARC Raiders》的玩法调整也引发关注。此外，多款新作如《Hela：鼠鼠奇旅》正式发售，而《Metro》游戏栏目则宣布结束16年报道。",
+      "untagged_count": 23,
+      "digest": "12月2日游戏行业资讯聚焦于《GTA6》的细节探讨与《漫威刀锋战士》的开发归属，同时《星之卡比：跃然世界》Switch 2版公布文件大小，多款新作如《Hela：鼠鼠奇旅》与《Fallout 76》更新也引发关注。",
       "digest_source": "llm",
-      "input_hash": "1a7a667c87e52370",
+      "input_hash": "f025b354c4722eff",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 22,
-          "summary": "前银行劫匪Jeffrey Morgan在节目中点评游戏抢劫细节，质疑角色在现实中抢劫小店的风险与合理性，并分析了Jason和Lucia在压力下的表现。",
+          "summary": "前银行劫匪Jeffrey Morgan在节目中点评了《GTA6》的抢劫场面，质疑现实中抢劫小店的风险与回报，并分析了角色在压力下的反应与动作细节。",
           "summary_source": "llm"
         },
         {
           "name": "星之卡比：跃然世界",
           "count": 2,
-          "summary": "Switch 2版美区eShop页面显示预估文件大小为9.7GB，实体版或采用游戏钥匙卡发行，需下载完整游戏。",
+          "summary": "《星之卡比：跃然世界》Switch 2版美区eShop页面显示预估文件大小为9.7GB，实体版或采用游戏钥匙卡发行，日本页面显示为9.6GB。",
           "summary_source": "llm"
         },
         {
           "name": "漫威刀锋战士",
           "count": 2,
-          "summary": "Xbox已为Arkane Studios找到买家，未透露名称的公司即将收购该工作室，使其能完成《漫威刀锋战士》开发并作为Xbox Game Pass首发游戏。",
+          "summary": "Xbox已为Arkane Studios找到买家，该未透露名称的公司将收购Arkane以完成《漫威刀锋战士》开发，并将其作为Xbox Game Pass首发游戏。",
           "summary_source": "llm"
         },
         {
           "name": "ARC Raiders",
           "count": 1,
-          "summary": "Embark Studios将于12月8日起轮换开放纯PvE地图条件“停火”，期间战利品稀有度降低且ARC机械更难对付。",
+          "summary": "Embark Studios将于12月8日起轮换开放纯PvE地图条件“停火”，期间玩家可探索搜集物资对抗ARC机械，但战利品稀有度会降低。",
           "summary_source": "llm"
         },
         {
           "name": "Apex英雄",
           "count": 1,
-          "summary": "在10Gbps光纤宽带环境下实测，游戏Ping值保持在15～25毫秒，丢包率为0，且在并行下载时万兆网络延迟更低。",
+          "summary": "在10Gbps光纤宽带环境下实测，《Apex英雄》Ping值保持在15～25毫秒，丢包率为0，下载约100GB游戏时操作手感与单独游玩相近。",
           "summary_source": "llm"
         },
         {
@@ -759,55 +860,55 @@
         {
           "name": "Fallout 76：世界宠物",
           "count": 1,
-          "summary": "第72个免费更新现已推出，C.A.M.P.宠物终于可以走出基地，玩家可为其穿戴装备、指挥作战。",
+          "summary": "《Fallout 76》第72个免费更新《世界宠物》现已推出，C.A.M.P.宠物终于可以走出基地，玩家可为其穿戴装备并指挥其作战。",
           "summary_source": "llm"
         },
         {
           "name": "Hela：鼠鼠奇旅",
           "count": 1,
-          "summary": "治愈系冒险游戏于12月1日在Steam与Epic Games Store正式发售，玩家将化身小鼠陪伴女巫守护世界。",
+          "summary": "治愈系冒险游戏《Hela：鼠鼠奇旅》于12月1日在Steam与Epic正式发售，玩家将化身小鼠陪伴女巫，体验助人与守护世界的奇幻旅程。",
           "summary_source": "llm"
         },
         {
           "name": "JUNKERS",
           "count": 1,
-          "summary": "合作破坏探索游戏《JUNKERS》首次公开，登陆PC Steam平台，支持最多4人联机，玩家需在怪物横行的地牢中搜集废料。",
+          "summary": "合作破坏探索游戏《JUNKERS》首次公开，玩家需在末日地牢中搜集废料并完成发电指标，支持最多4人联机合作，目前全力开发中。",
           "summary_source": "llm"
         },
         {
           "name": "Little Cheese Works",
           "count": 1,
-          "summary": "合作潜行动作游戏将于2027年登陆Steam，玩家需在猫眼皮底下运送奶酪，出声可能吵醒猫。",
+          "summary": "合作潜行动作游戏《Little Cheese Works》宣布将于2027年登陆Steam，玩家需在猫眼皮底下运送奶酪，支持2～4人游玩。",
           "summary_source": "llm"
         },
         {
           "name": "Metro",
           "count": 1,
-          "summary": "英国《Metro》游戏栏目GameCentral于11月30日结束16年报道，该栏目由记者戴维·詹金斯负责。",
+          "summary": "英国《Metro》游戏栏目GameCentral于11月30日结束16年报道，该栏目由记者戴维·詹金斯负责，此前已参与The Game Awards评审。",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫表示曾想过给《OD》特别版附送纸尿裤，以此比喻游戏有多吓人，但该想法可能只是玩笑。",
+          "summary": "小岛秀夫表示曾想过给《OD》特别版附送纸尿裤，以此比喻游戏可能带来的极度恐怖体验，但他也承认自己很容易被吓到。",
           "summary_source": "llm"
         },
         {
           "name": "Palia",
           "count": 1,
-          "summary": "Switch 2增强版将于12月8日推出，分辨率提升至60帧，支持Joy-Con 2鼠标操控，并推出专属工具外观。",
+          "summary": "《Palia》Switch 2增强版将于12月8日推出，掌机与电视模式分辨率提升，支持60帧运行及Joy-Con 2鼠标操控，并推出专属工具外观。",
           "summary_source": "llm"
         },
         {
           "name": "Project ZETA",
           "count": 1,
-          "summary": "第三轮全球社区测试将于12月3日开启，新增射手英雄“莱拉·博尔特”，她能造成与对手最大生命值成正比的伤害。",
+          "summary": "《Project ZETA》第三轮全球社区测试将于12月3日开启，新增射手英雄“莱拉·博尔特”，她能造成与对手最大生命值成正比的伤害。",
           "summary_source": "llm"
         },
         {
           "name": "Rain98",
           "count": 1,
-          "summary": "开发工作室C#4R4CT3R公开第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款放置游戏，玩家可在桌面上布置充满诅咒宝宝的小屋。",
+          "summary": "日本工作室C#4R4CT3R宣布了第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款放置类游戏，玩家可在桌面上布置充满诡异气息的小屋。",
           "summary_source": "llm"
         }
       ]
@@ -909,107 +1010,6 @@
           "name": "上古卷轴6",
           "count": 1,
           "summary": "B社多数员工参与开发，游戏总监托德·霍华德表示项目已进入全面制作阶段，团队对当前进度和落锤省设定感到满意。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "article_count": 98,
-      "game_count": 65,
-      "untagged_count": 9,
-      "digest": "今日资讯聚焦于《GTA6》破解帧率突破与《影之刃零》口碑回暖，格斗游戏《饿狼传说：群狼之城》SWC2026决赛落幕，B社透露《上古卷轴6》故事背景及《刺客信条》重制计划取消，多款新作如《C.L.T.》、《余影》及《一起搬家吧！Carry On Together》陆续发售或上线。",
-      "digest_source": "llm",
-      "input_hash": "7db24c3c27fffbc6",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 23,
-          "summary": "破解PS5 Pro实现帧生成技术，借助DLSS 5与漏洞突破30帧限制，画面效果接近现实。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "制作人梁其伟复盘上线一月表现，Steam好评率升至95%，全平台通关率近50%。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "饿狼传说：群狼之城",
-          "count": 2,
-          "summary": "日本选手GO1在SWC2026决赛击败小孩夺冠，获150万美元奖金及SNK冠军称号。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "B社",
-          "count": 1,
-          "summary": "总裁Jill Braff强调优先保证质量与稳定节奏，称《辐射》电视剧旨在维持系列热度。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "C.L.T.",
-          "count": 1,
-          "summary": "巴西版“GTA”《C.L.T.》登陆Steam抢先体验，获92%好评，支持多人合作与程序化地图生成。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA",
-          "count": 1,
-          "summary": "Rockstar联合负责人罗布·尼尔森表示团队很少认真讨论将舞台设在美国以外，美国背景契合玩法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "RuneScape",
-          "count": 1,
-          "summary": "Jagex确认遭遇安全事件并已控制，两款游戏现已恢复登录，玩家需重置身份验证令牌。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "一起搬家吧！Carry On Together",
-          "count": 1,
-          "summary": "物理模拟合作搬家游戏于11月27日登陆Steam，支持最多四人在线合作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "B社多数人员投入开发，故事确定设在落锤省，托德·霍华德称内容制作推进很快。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "世界虚幻管理联盟：WPCA",
-          "count": 1,
-          "summary": "5minlab新作首测招募开始，将于12月16日至22日开放PC与PS5测试。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "中土世界：暗影同捆包",
-          "count": 1,
-          "summary": "获澳洲MA 15+分级，有望登陆PS5和Xbox Series X/S，此前已登陆Switch 2。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "任天堂Labo：多功能套装",
-          "count": 1,
-          "summary": "任天堂在21个地区注册商标，此前未注册地区出现明显扩张，或预示产品线回归。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "余影",
-          "count": 1,
-          "summary": "中式梦核恐怖解谜游戏定档12月4日发售，售价25.2元，玩家将扮演兰兰寻找失踪父亲。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条",
-          "count": 1,
-          "summary": "外媒爆料育碧已取消另一款《刺客信条》重制作品，公司重心转向开发新游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "勇者斗恶龙怪物仙境4",
-          "count": 1,
-          "summary": "Switch 2版需11.7GB，Switch版需6.8GB，将于12月3日推出。",
           "summary_source": "llm"
         }
       ]

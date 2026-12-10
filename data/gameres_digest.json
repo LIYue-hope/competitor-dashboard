@@ -1,23 +1,52 @@
 {
-  "generated_at": "2026-12-09T07:09:14.140329+00:00",
+  "generated_at": "2026-12-10T10:43:44.298767+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-09",
-      "article_count": 3,
+      "date": "2026-12-10",
+      "article_count": 4,
       "game_count": 1,
-      "untagged_count": 2,
-      "digest": "当天游资网共发布3条新闻，涉及游戏1款，其中2条未指向具体游戏。其中幻兽帕鲁相关报道围绕独立游戏发行展开，内容聚焦其开发商与社区、发行负责人就发行事宜进行交流，并指出该游戏在成功之后成立发行品牌，为其他独立游戏团队提供资金、开发及发行支持，已推出多款风格各异的作品且部分成绩亮眼，整体呈现独立游戏发行方向与成功案例的相关信息。",
+      "untagged_count": 3,
+      "digest": "12月10日游戏行业资讯共4条，主要聚焦于AI技术在游戏开发中的应用与探索。其中1条具体报道指向独立游戏《叨叨巫师》，其余3条为行业宏观动态。行业动态涉及游戏出海、AI游戏开发工具及游戏版号发放等话题，整体关注点集中在技术创新与市场环境变化。",
       "digest_source": "llm",
-      "input_hash": "f0c36b2283d2fd51",
+      "input_hash": "b6d7237e2018c5ec",
       "game_digests": [
+        {
+          "name": "叨叨巫师",
+          "count": 1,
+          "summary": "一点小火工作室耗时一年多打造可语音施法的AI游戏《叨叨巫师》，负责人青枫在罗斯基第二期AI游戏私享会上分享研发经验，称团队紧跟模型迭代，以玩家施法体验为核心判断标准。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "article_count": 10,
+      "game_count": 3,
+      "untagged_count": 7,
+      "digest": "今日游戏行业资讯主要围绕投资合作、发行策略及新游评测展开。巨人网络投资《妹居物语》制作人新公司占股20%，Pocketpair成立发行品牌支持独立游戏，KRAFTON旗下《磕磕绊绊圆舞曲》登陆多平台获Fami通评测关注。",
+      "digest_source": "llm",
+      "input_hash": "6905c50f305cced9",
+      "game_digests": [
+        {
+          "name": "妹居物语",
+          "count": 1,
+          "summary": "巨人网络投资《妹居物语》制作人彩奈创立的上海优记为你公司，占股20%，此前已申请相关商标软著，双方合作或启动更早，该AI文字生活模拟游戏人气不俗。",
+          "summary_source": "llm"
+        },
         {
           "name": "幻兽帕鲁",
           "count": 1,
-          "summary": "独立游戏团队该怎么搞发行？我们和《幻兽帕鲁》社区与发行负责人聊了聊。",
-          "summary_source": "rules"
+          "summary": "《幻兽帕鲁》开发商日本独立团队Pocketpair成立发行品牌Pocketpair Publishing，为其他独立游戏团队提供资金、开发及发行支持，已推出多款风格各异的作品。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "磕磕绊绊圆舞曲",
+          "count": 1,
+          "summary": "KRAFTON旗下Flyway Games开发的平台动作冒险游戏《磕磕绊绊圆舞曲》已于2026年12月3日登陆多平台，主角为人狗搭档，爱犬可变身助力解谜，获Fami通评测关注。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -263,53 +292,6 @@
           "name": "联合开发",
           "count": 1,
           "summary": "结合维塔士高级游戏制作人唐萌佳的一线经验，解析全平台游戏开发的复杂度来源，探讨联合开发的模式选择、组织难点与实际效用。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "article_count": 12,
-      "game_count": 6,
-      "untagged_count": 6,
-      "digest": "2026年11月30日，国家新闻出版署公布当月网游审批信息，205款国产网络游戏、7款进口网络游戏版号获批，涉及网易、B站等旗下产品，另有14款游戏变更审批信息；同日多款游戏陆续发布或上线，包括物理模拟合作搬家游戏《一起搬家吧！Carry On Together》上线Steam、工业模拟新作《喵喵工厂》上线Steam、Roguelike策略战棋游戏《天外来袭》正式发售、《太吾绘卷》发布制作理念、2D洞穴生存游戏《未知伤亡》上线并展现亮眼销量。",
-      "digest_source": "llm",
-      "input_hash": "d6fcf551abbdb018",
-      "game_digests": [
-        {
-          "name": "2026年11月",
-          "count": 1,
-          "summary": "205款国产网络游戏、7款进口网络游戏版号获批，含网易、B站等旗下产品，另有14款游戏变更审批信息。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "一起搬家吧！Carry On Together",
-          "count": 1,
-          "summary": "搭把手，别撒手！《一起搬家吧！Carry On Together》现已上线Steam，最多四人合伙接单，为Butiq Games开发、Red Axe Games发行的物理模拟合作搬家游戏，支持单人及最多4人在线合作，含搬运、驾驶、经营玩法，支持简中。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "喵喵工厂",
-          "count": 1,
-          "summary": "打工猫反向炸厂！《喵喵工厂》Steam正式上线，支持中文配音，主打猫咪承包生产的反差玩法，首周享85折优惠，还可叠加多款捆绑包折上折。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天外来袭",
-          "count": 1,
-          "summary": "走位就是进攻！Roguelike策略战棋游戏《天外来袭》现已发售，由Hewer's Workshop开发、Gamirror Games发行，核心玩法为移动即攻击，试玩版获100%好评，正式版内容更丰富。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "太吾绘卷",
-          "count": 1,
-          "summary": "《太吾绘卷》制作人茄子：用AI做游戏，别丢掉创作者的灵魂，针对有创意但无制作团队的情况给出创作建议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "未知伤亡",
-          "count": 1,
-          "summary": "对话《未知伤亡》开发者：我只是想做自己感兴趣的游戏，2D洞穴探索硬核生存游戏《未知伤亡》2026年11月登陆Steam，首周销量12.5万份、进入畅销榜前五，此前Demo及愿望单成绩亮眼。",
           "summary_source": "llm"
         }
       ]
