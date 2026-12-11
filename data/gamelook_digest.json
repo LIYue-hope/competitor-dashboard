@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-12-10T10:42:42.881588+00:00",
+  "generated_at": "2026-12-11T11:50:04.318711+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-11",
+      "article_count": 7,
+      "game_count": 3,
+      "untagged_count": 4,
+      "digest": "今日行业资讯聚焦于多品类新作表现与生态争议。国漫IP改编手游《伍六七》首日登顶免费榜，被玩家视为粉丝向填坑之作；二游《影之诗》因玩家利用AI三天内四职业夺冠引发对作弊摧毁游戏生态的担忧；RTS游戏《战争黎明4》上线首周收入突破1.6亿元，为该品类带来新希望。",
+      "digest_source": "llm",
+      "input_hash": "1d33065b2e72f2b4",
+      "game_digests": [
+        {
+          "name": "伍六七",
+          "count": 1,
+          "summary": "国漫IP改编手游《伍六七》于12月9日正式开启公测，首日登顶免费榜，玩家评价其为粉丝向填坑之作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之诗",
+          "count": 1,
+          "summary": "二游《影之诗》出现玩家利用AI三天内四职业夺冠的情况，引发外界对AI作弊摧毁游戏生态的担忧。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战争黎明4",
+          "count": 1,
+          "summary": "RTS游戏《战争黎明4》于12月3日上线，上线首周收入突破1.6亿元，为RTS品类带来新希望。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "article_count": 7,
@@ -221,29 +250,6 @@
           "name": "雾海之下",
           "count": 1,
           "summary": "网易《雾海之下》与B站《三国火凤燎原》等205款国产游戏及7款进口游戏获得11月版号。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "article_count": 6,
-      "game_count": 2,
-      "untagged_count": 4,
-      "digest": "三消赛道竞争激烈，Royal Match夺冠后引发行业对《糖果传奇》的深度思考；LPL赛区时隔五年重夺S16全球总决赛冠军，随后《英雄联盟电竞经理》宣布停服，走过了4年半的运营历程。",
-      "digest_source": "llm",
-      "input_hash": "800231a8360792c2",
-      "game_digests": [
-        {
-          "name": "Royal Match",
-          "count": 1,
-          "summary": "三消赛道竞争激烈，Royal Match夺冠后引发行业对《糖果传奇》的深度思考。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "英雄联盟电竞经理",
-          "count": 1,
-          "summary": "LPL赛区时隔五年重夺S16全球总决赛冠军，随后《英雄联盟电竞经理》宣布停服，走过了4年半的运营历程。",
           "summary_source": "llm"
         }
       ]

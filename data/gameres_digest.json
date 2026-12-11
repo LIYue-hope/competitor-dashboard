@@ -1,9 +1,50 @@
 {
-  "generated_at": "2026-12-10T10:43:44.298767+00:00",
+  "generated_at": "2026-12-11T11:51:21.769390+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-11",
+      "article_count": 8,
+      "game_count": 5,
+      "untagged_count": 3,
+      "digest": "当日游资网发布8条新闻，共涉及5款游戏，核心围绕游戏产品动态展开，其中3条为未指向具体游戏的总体信息，其余报道覆盖游戏上新、平台上线、机制创新、销量表现等方向，整体呈现产品动态活跃、市场信息更新及时的态势。",
+      "digest_source": "llm",
+      "input_hash": "7180a85c63f6ce67",
+      "game_digests": [
+        {
+          "name": "小骑士冲冲冲",
+          "count": 1,
+          "summary": "三线分屏+15人小队！《小骑士冲冲冲》的魔兽卡牌有点新意！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "机动战士高达 激战任务 3",
+          "count": 1,
+          "summary": "《机动战士高达 激战任务 3》Fami 通试玩前瞻：大胆改变是一把双刃剑。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "装备大师",
+          "count": 1,
+          "summary": "《装备大师》12 月 12 日登陆 Steam ，一人一月、99% AI 制作的像素动作肉鸽。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "酒鬼女神的酒诡",
+          "count": 1,
+          "summary": "全球登顶，百万销量，《酒鬼女神的酒诡》有诡计！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "镇魂街王者归来",
+          "count": 1,
+          "summary": "《镇魂街王者归来》今日全平台上线！热血再战，超能打的正版镇魂街IP动作手游来了！。",
+          "summary_source": "rules"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "article_count": 4,
@@ -245,53 +286,6 @@
           "name": "星球大战：银河赛车手",
           "count": 1,
           "summary": "《星球大战：银河赛车手》由Fuse工作室打造，是星战赛车系列时隔24年的新作，主打反重力竞速、碰撞对抗与改装。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "article_count": 8,
-      "game_count": 6,
-      "untagged_count": 2,
-      "digest": "2026年12月1日当天游资网发布8条新闻，涉及6款游戏，重点围绕《CaTHaRSiS》首发8折登陆Steam、游民专访《Rain98》创作理念、橙光古风探案AI影游《京门之下》定档上线、国产标杆《异环》表现亮眼带动厂商利润增长、米哈游《星布谷地》分享项目设计思路及维塔士解析联合开发复杂度等问题展开，整体呈现游戏内容动态多样、涉及领域多元、行业观点探讨丰富的特征。",
-      "digest_source": "llm",
-      "input_hash": "0159f366bc8a737f",
-      "game_digests": [
-        {
-          "name": "CaTHaRSiS",
-          "count": 1,
-          "summary": "沉浸式艺术冒险游戏《CaTHaRSiS》于2026年12月1日登陆Steam，以梵高、莫奈等名家名画打造10个探索世界，开启两周首发8折活动，并亮相INDIE Live Expo特惠环节。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Rain98",
-          "count": 1,
-          "summary": "游民在刚刚结束的Weplay文化展上采访制作团队，了解《Rain98》创作理念，包括游戏总监、美术总监、过场演出总监的职业背景与创作思路。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "京门之下",
-          "count": 1,
-          "summary": "橙光经典古风探案IP改编的《京门之下》定档12月4日上线Steam，该游戏定价29.9元，首发14天享8折，包含探案、多分支剧情及角色感情线。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异环",
-          "count": 1,
-          "summary": "国产“都市开放世界”游戏《异环》1.5版本海内外表现突出，入围TGA2026最佳移动游戏，其自主全球化发行、多端布局模式获验证，带动完美世界游戏利润增长。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星布谷地",
-          "count": 1,
-          "summary": "米哈游《星布谷地》主创团队分享项目立项逻辑、球形世界设计难点、反效率玩法、外观付费商业化及轻社交的设计思路。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "联合开发",
-          "count": 1,
-          "summary": "结合维塔士高级游戏制作人唐萌佳的一线经验，解析全平台游戏开发的复杂度来源，探讨联合开发的模式选择、组织难点与实际效用。",
           "summary_source": "llm"
         }
       ]

@@ -1,48 +1,9 @@
 {
-  "crawled_at": "2026-12-10T10:17:53.990041+00:00",
+  "crawled_at": "2026-12-11T11:31:02.312851+00:00",
   "days": [
     {
-      "date": "2026-12-10",
-      "date_label": "12月10日 今天",
-      "games": [
-        {
-          "game_name": "新三国",
-          "categories": [
-            "策略"
-          ],
-          "score": "7.5",
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/xsgryzq/",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "纯白大作战",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": null,
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/chunbaidazuozhan/",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "斗神萌将",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": null,
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/doushenmengjiang/",
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-11",
-      "date_label": "12月11日 明天",
+      "date_label": "12月11日 今天",
       "games": [
         {
           "game_name": "天神传",
@@ -131,6 +92,34 @@
       ]
     },
     {
+      "date": "2026-12-18",
+      "date_label": "12月18日 下周五",
+      "games": [
+        {
+          "game_name": "泉愈",
+          "categories": [
+            "模拟"
+          ],
+          "score": null,
+          "event_desc": "国风心境疗愈手游",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/quanyu1/",
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "御龙争霸",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/yulongzhengba1/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "date_label": "12月19日 下周六",
       "games": [
@@ -169,6 +158,17 @@
       "date_label": "12月23日",
       "games": [
         {
+          "game_name": "小兵打天下",
+          "categories": [
+            "策略"
+          ],
+          "score": null,
+          "event_desc": "多文明SLG手游",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/xbdtx/",
+          "has_afk_grinding_tag": false
+        },
+        {
           "game_name": "时空之镜",
           "categories": [
             "冒险"
@@ -177,6 +177,102 @@
           "event_desc": null,
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/shikongzhijing/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "date_label": "12月25日",
+      "games": [
+        {
+          "game_name": "猛犸崛起",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "复古打金传奇",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/mengmajueqi/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "date_label": "12月30日",
+      "games": [
+        {
+          "game_name": "天命传奇",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "高爆打金传奇",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/tianmingchuanqi/",
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "愤怒的小鸟",
+          "categories": [
+            "休闲"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/fndxngl1/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "date_label": "12月31日",
+      "games": [
+        {
+          "game_name": "漫画群星集结",
+          "categories": [
+            "MOBA"
+          ],
+          "score": null,
+          "event_desc": "12月31日首发",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/mhqxdjj/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "date_label": "01月06日",
+      "games": [
+        {
+          "game_name": "新大奉打更人",
+          "categories": [
+            "卡牌"
+          ],
+          "score": "8.1",
+          "event_desc": "1月6日上线",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/xdfdgr/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "date_label": "01月21日",
+      "games": [
+        {
+          "game_name": "英雄决战",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/atmyxjz/",
           "has_afk_grinding_tag": false
         }
       ]
