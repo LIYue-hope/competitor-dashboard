@@ -1,22 +1,171 @@
 {
-  "generated_at": "2026-12-11T11:49:05.297976+00:00",
+  "generated_at": "2026-12-12T12:16:31.692197+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-11",
-      "article_count": 65,
-      "game_count": 46,
-      "untagged_count": 15,
-      "digest": "12月11日 游侠网 共 65 条新闻，涉及 46 款游戏。报道最集中的是《喋血复仇2》（2 条）、《巫师4》（2 条）、《影之刃》（2 条）。另有 15 条未指向具体游戏的行业或平台资讯。另外还有《影之刃零》（2 条）、《007 初露锋芒》（1 条）、《For The Stars》（1 条）也有报道。",
-      "digest_source": "rules",
-      "input_hash": "b01546a58127510e",
+      "date": "2026-12-12",
+      "article_count": 39,
+      "game_count": 27,
+      "untagged_count": 6,
+      "digest": "当日游侠网发布39条新闻，涉及27款游戏，整体围绕游戏发行、优化更新、口碑销量及平台动态展开，涵盖《巫师4》《双人成行2》《影之刃零》等游戏发售与更新、高销量与获奖表现、不同平台内容上线等热点，相关动态多元且信息丰富，整体呈现游戏行业在发行与运营方面的活跃态势。",
+      "digest_source": "llm",
+      "input_hash": "2ad88bf9f5f1788c",
       "game_digests": [
+        {
+          "name": "巫师4",
+          "count": 4,
+          "summary": "一天不到！《巫师4》全球愿望单数量已经突破100万份，CDPR官方宣布其已在昨日TGA颁奖典礼公开最新宣传片，同时正式上架各大平台游戏商店并开放愿望单；另有内容探讨其“蹭热度”问题，以及预告制作回应、新增可探索地区等动态。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "双人成行2",
+          "count": 2,
+          "summary": "《双人成行2》配音公开，科迪回归并出演新人青春期女儿，同时该作改为父女关系引发热议，情侣玩家难以接受相关内容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "《影之刃零》首发仅10小时即回本，商业口碑与销量双双突破，获TGA最佳动作游戏奖；前PS高管晒与团队合影庆祝获奖，该作被视作国产3A工业化重要标杆，同时也是继《黑神话：悟空》后第二款获该奖项的国产游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "流放之路2",
+          "count": 2,
+          "summary": "《流放之路2》1.0正式版于当天免费上线被挤爆，开服前已有20万人排队；经过两年抢先体验吸纳反馈后，该作结束抢先体验，正式推出1.0版本。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007",
+          "count": 1,
+          "summary": "《007》全平台销量突破500万，首个新任务定档2027年2月，官方宣布免费DLC「孤注一掷」上线，首个零零委托「阿列夫之王」亦定档2027年2月。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Warframe",
+          "count": 1,
+          "summary": "不充钱也能爽玩全部内容，《Warframe》Tau星系上线，玩家可加入战士群体、驾驭战甲、研究武器配置，自由组建战斗风格，所有战甲与武器可免费获取。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "丝之歌",
+          "count": 1,
+          "summary": "“悲恸之海”上线后，《丝之歌》Steam在线人数超25万，工作室坚持DLC免费策略，并确认未来将持续推出更多扩展内容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "丧尸围城：大清算",
+          "count": 1,
+          "summary": "昨晚TGA公布十年来首款全新《丧尸围城》游戏后，其Steam页面暗示合作模式不会回归。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仙剑四重制版",
+          "count": 1,
+          "summary": "《仙剑四重制版》主机版独占PS5，登陆PS5、Steam、Epic、方块游戏、咪咕及蒸汽平台，Xbox玩家集体破防。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "刺客信条",
+          "count": 1,
+          "summary": "Steam平台开启《刺客信条》系列专题促销，活动持续至2026年12月17日，本轮折扣最高直降90%，《刺客信条：英灵殿》标准版原价248元直降至25元，创国区历史新低。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "哥特王朝",
+          "count": 1,
+          "summary": "Ksana Syn发布全新cos照，致敬经典邪典RPG《哥特王朝》的重制版，将游戏角色塞拉菲娅带至现实。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "指环王",
+          "count": 1,
+          "summary": "由水晶动力与中土世界企业合作打造的《指环王：莱戈拉斯》近日在官网放出更多情报。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星球大战 旧共和国武士",
+          "count": 1,
+          "summary": "2026年游戏大奖公布后，《星球大战：旧共和国武士 重制版》是否被纳入现代《星战》正史引发热议。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星际战甲",
+          "count": 1,
+          "summary": "2026年12月9日，Digital Extremes工作室推出《Warframe》年度版本《Warframe》Tau星系，带来科幻机甲风全新体验。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "洛克人：双重超载",
+          "count": 1,
+          "summary": "《洛克人：双重超载》发售日即将揭晓，官方直播定于12月中旬举行，届时将公开该作正式发售日期。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "article_count": 109,
+      "game_count": 67,
+      "untagged_count": 27,
+      "digest": "12月11日 游侠网 共 109 条新闻，涉及 67 款游戏。报道最集中的是《黄昏血族》（3 条）、《007 初露锋芒》（2 条）、《GTA6》（2 条）。另有 27 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "797bdc1d0ab6de87",
+      "game_digests": [
+        {
+          "name": "黄昏血族",
+          "count": 3,
+          "summary": "任天堂公布《黄昏血族》限定版NS 2，27年3月18日发售；高能加码!《黄昏血族》典藏版公布 主题手办+系列徽章；TGA26:《黄昏血族》全新预告放出!FS社NS2独占新作。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "007 初露锋芒",
+          "count": 2,
+          "summary": "《007 初露锋芒》| 1.4.0版本更新 | 免费DLC 「孤注一掷」；《007 初露锋芒》TGA预告片 DLC阿列夫之王 正式定档27年2月 豆荚猫加盟出演。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "GTA6",
+          "count": 2,
+          "summary": "TGA26：毫无悬念！《GTA6》拿下TGA年度游戏大奖！；TGA26：《GTA6》夺得TGA最佳叙事奖！奖项拿不停。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "不义联盟3",
+          "count": 2,
+          "summary": "TGA26:《不义联盟3》首支预告公布!明年4月27日发售；预购直接解锁哈莉奎茵！《不义联盟3》多版本信息公开。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "原子之心：The CUBE",
+          "count": 2,
+          "summary": "Mundfish 于 TGA 2026 首曝《原子之心：The CUBE》实机演示，揭晓旋转世界；TGA26：《原子之心The CUBE》实机预告！2027 年发售。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "双人成行2",
+          "count": 2,
+          "summary": "《双人成行2》Steam页面公开！主角是科迪和女儿罗斯；TGA26：《双人成行2》正式公布！2028年登陆全平台。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "古墓丽影：亚特兰蒂斯遗迹",
+          "count": 2,
+          "summary": "揭秘《古墓丽影：亚特兰蒂斯遗迹》 全新叙事架构；TGA26：《古墓丽影：亚特兰蒂斯遗迹》剧情预告片！。",
+          "summary_source": "rules"
+        },
         {
           "name": "喋血复仇2",
           "count": 2,
           "summary": "求生之路玩家狂喜！《喋血复仇2》带着大地图和巨型游荡boss亮相TGA，龟岩这次真的开窍了！；TGA26：《喋血复仇2》预告片公布！角色新机制曝光。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "地平线6",
+          "count": 2,
+          "summary": "TGA26：《地平线6》首个DLC定档2027年1月21日；福利拉满！《地平线6》多项改装功能免费 无需购买DLC。",
           "summary_source": "rules"
         },
         {
@@ -38,171 +187,123 @@
           "summary_source": "rules"
         },
         {
-          "name": "007 初露锋芒",
-          "count": 1,
-          "summary": "《007 初露锋芒》| 1.4.0版本更新 | 免费DLC 「孤注一掷」。",
+          "name": "战神：劳菲",
+          "count": 2,
+          "summary": "打破系列规则！《战神：劳菲》神陨落就再也无法复生；TGA26：《战神：劳菲》故事预告片公布！奎爷登场。",
           "summary_source": "rules"
         },
         {
-          "name": "For The Stars",
-          "count": 1,
-          "summary": "TGA多款科幻大作集中亮相：太空沙盒《For The Stars》新预告引关注，2027或迎科幻游戏大年？。",
+          "name": "逆转裁判",
+          "count": 2,
+          "summary": "时隔多年！《逆转裁判》完全新作官宣 巧舟发文回应；整整十年!《逆转裁判》TGA压轴公布新作 巧舟亲自操刀。",
           "summary_source": "rules"
         },
         {
-          "name": "GTA6",
+          "name": "FF7：启示",
           "count": 1,
-          "summary": "TGA26：毫无悬念！《GTA6》拿下TGA年度游戏大奖！。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 1,
-          "summary": "TGA26:《不义联盟3》首支预告公布!明年4月27日发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "严阵以待",
-          "count": 1,
-          "summary": "TGA26:《严阵以待》系列新作预告首曝！新增故事模式。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "丧尸围城",
-          "count": 1,
-          "summary": "《丧尸围城》新作实机演示翻车？画面卡顿引玩家热议。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "丧尸围城：大清算",
-          "count": 1,
-          "summary": "TGA26：《丧尸围城：大清算》正式公布！2028年发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "人中之龙",
-          "count": 1,
-          "summary": "Animate×世嘉联动企划第六弹 《人中之龙》联动活动现已开始 促销活动及联动餐饮限时开启。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "人类 2",
-          "count": 1,
-          "summary": "《人类 2》将于 2027 年 3 月 16 日开启抢先体验。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "仙剑奇侠传四RE",
-          "count": 1,
-          "summary": "《仙剑奇侠传四RE》PC配置公开：最低RTX2060 Super。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "仙剑奇侠传四：重制版",
-          "count": 1,
-          "summary": "《仙剑奇侠传四：重制版》上架Steam！全新截图公开。",
+          "summary": "硬盘告急！《FF7：启示》PC配置出炉 下载需250GB。",
           "summary_source": "rules"
         }
       ]
     },
     {
       "date": "2026-12-10",
-      "article_count": 92,
-      "game_count": 63,
-      "untagged_count": 26,
-      "digest": "12月10日 游侠网 共 92 条新闻，涉及 63 款游戏。报道最集中的是《影之刃零》（2 条）、《控制：共振》（2 条）、《赛博朋克2077》（2 条）。另有 26 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
-      "input_hash": "a4e8c00058946e63",
+      "article_count": 102,
+      "game_count": 70,
+      "untagged_count": 28,
+      "digest": "2026年12月10日游戏行业资讯共涵盖游侠网102条新闻，涉及70款游戏，涵盖影之刃零、恶魔城贝尔蒙特的诅咒、控制共振、赛博朋克2077、007初露锋芒、Dota 2、FF7启示、Farming Simulator 25、GT赛车、X4：基石、上古卷轴3晨风、东方红魔乡新典、九阴真经：武侠、仁王3、刺客信条等多款游戏动态，整体以版本更新、内容动态、平台发售与奖项评选等内容为主，游戏销量与反馈相关动态较丰富，部分游戏争议与热点引发关注。",
+      "digest_source": "llm",
+      "input_hash": "f7ed4728764de8be",
       "game_digests": [
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "甄子丹将登TGA颁奖台，《影之刃零》借“魔渊”造势；《影之刃零》官方开启二创征集 最高可获千元现金奖励。",
-          "summary_source": "rules"
+          "summary": "开启江湖高手请出招二创征集，投稿至2027年1月22日，多形式参与，最高获千元现金奖励并有机会官方展示",
+          "summary_source": "llm"
+        },
+        {
+          "name": "恶魔城 贝尔蒙特的诅咒",
+          "count": 2,
+          "summary": "新增多个功能，内容以玩法优化与漏洞修复为主，未新增关卡或角色",
+          "summary_source": "llm"
         },
         {
           "name": "控制：共振",
           "count": 2,
-          "summary": "无攻略全收集太难 《控制: 共振》通关时长曝光引热议；拍照模式+新难度！《控制: 共振》1.5版本更新上线。",
-          "summary_source": "rules"
+          "summary": "1.5版本大型更新上线，面向PS5、Xbox Series、PC平台推送，官方推修与难度调整",
+          "summary_source": "llm"
         },
         {
           "name": "赛博朋克2077",
           "count": 2,
-          "summary": "18位MOD大神被写入《赛博朋克2077》游戏致谢名单；《赛博朋克2077》确认后续无DLC！往日之影成绝唱。",
-          "summary_source": "rules"
+          "summary": "确认后续无DLC，往日之影成绝唱，2023年推出的往日之影为唯一大型扩展内容",
+          "summary_source": "llm"
         },
         {
           "name": "007 初露锋芒",
           "count": 1,
-          "summary": "特工装备更新！《007 初露锋芒》免费DLC正式上线。",
-          "summary_source": "rules"
+          "summary": "免费DLC“You Only Live Once”正式上线，含两项全新挑战模式，体实用潜行玩法",
+          "summary_source": "llm"
         },
         {
           "name": "Dota 2",
           "count": 1,
-          "summary": "《Dota 2》时隔近一年来首个新英雄“贝格至友”上线。",
-          "summary_source": "rules"
+          "summary": "推出全新智力型远程英雄“贝格至友”，为近一年上线“朗戈”后再度新英雄",
+          "summary_source": "llm"
         },
         {
           "name": "FF7启示",
           "count": 1,
-          "summary": "存储压力拉满！《FF7启示》Switch2版预估容量涨到140G。",
-          "summary_source": "rules"
+          "summary": "Switch2版预估容量涨至140G，2027年4月发售，最终容量未定",
+          "summary_source": "llm"
         },
         {
           "name": "Farming Simulator 25",
           "count": 1,
-          "summary": "《Farming Simulator 25》免费DLC第8弹发布！《Farming Simulator 26》免费更新亦将于近日上线。",
-          "summary_source": "rules"
+          "summary": "免费DLC第8弹发布于12月8日，本次更新适用Nintendo Switch 2版《Farming Simulator: Signature Edition》",
+          "summary_source": "llm"
         },
         {
           "name": "GT赛车",
           "count": 1,
-          "summary": "《GT赛车》30周年纪念版PS5手柄发售！数量有限。",
-          "summary_source": "rules"
+          "summary": "30周年纪念版PS5 DualSense无线控制器发售，国行定价639元，数量限定",
+          "summary_source": "llm"
         },
         {
           "name": "X4：基石",
           "count": 1,
-          "summary": "《X4：基石》10.00大型版本更新制作中！预告片公布。",
-          "summary_source": "rules"
+          "summary": "10.00大型版本更新制作中，预告短片公布，全新付费DLC预计2027年推出",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴3晨风",
           "count": 1,
-          "summary": "《上古卷轴3晨风》加入Xbox成就系统!有重玩的理由了。",
-          "summary_source": "rules"
+          "summary": "加入Xbox成就系统，玩家可通过升级、完成任务等挑战解锁成就并积累Gamerscore",
+          "summary_source": "llm"
         },
         {
           "name": "东方红魔乡：新典",
           "count": 1,
-          "summary": "95款东方游戏特卖开启 《东方红魔乡：新典》首次打折。",
-          "summary_source": "rules"
+          "summary": "95款东方游戏特卖开启，12月10日起在Steam举办活动至12月18日",
+          "summary_source": "llm"
         },
         {
           "name": "九阴真经：武侠",
           "count": 1,
-          "summary": "承蒙期待，不负江湖！《九阴真经：武侠》荣获2026金翎奖“玩家最期待的网络游戏”。",
-          "summary_source": "rules"
+          "summary": "荣获2026金翎奖“玩家最期待的网络游戏”，为蜗牛数字旗下开放世界武侠新作",
+          "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "《仁王3》新DLC解锁时间公布：PC版12月17日下午1点。",
-          "summary_source": "rules"
+          "summary": "PC版DLC「天草大乱」解锁时间公布为12月17日下午1点，PS5平台为12月17日凌晨0点",
+          "summary_source": "llm"
         },
         {
           "name": "刺客信条",
           "count": 1,
-          "summary": "玩家评选最烂的《刺客信条》游戏：竟然是《奥德赛》。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "双峰",
-          "count": 1,
-          "summary": "经典美剧《双峰》游戏预告！伪PS1画风还原诡异小镇。",
-          "summary_source": "rules"
+          "summary": "玩家投票结果显示《奥德赛》以23.46%得票率被评为系列最差作品",
+          "summary_source": "llm"
         }
       ]
     },
@@ -891,107 +992,6 @@
           "name": "Rain98",
           "count": 1,
           "summary": "开发工作室C#4R4CT3R公开第二款游戏“咒物酱：桌面诅咒宝宝”，将于2027年登陆Steam。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "article_count": 114,
-      "game_count": 52,
-      "untagged_count": 30,
-      "digest": "今日游戏资讯聚焦于《GTA6》的持续热度与补丁传闻，任天堂公布《星之卡比：跃然世界》及Switch 2手柄，小岛秀夫新作《OD》宣发策略引热议，多款新作如《地铁2039》宣布进厂压盘，同时《上古卷轴OL》宣布关停论坛，《漫威刀锋战士》面临工作室变动。",
-      "digest_source": "llm",
-      "input_hash": "72a8a69285846566",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 24,
-          "summary": "海外博主获赠限定版PS5 Pro，R星维持每周一更节奏，传闻12月7日将推出修复致命报错与卡关的新补丁。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星之卡比：跃然世界",
-          "count": 4,
-          "summary": "任天堂公布Switch 2新作及主题Joy-Con 2手柄，定档2027年3月4日，预购开启售价499港币。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 3,
-          "summary": "小岛秀夫在播客中调侃新作恐怖至极，表示将坚持“零剧透”以保留原生恐惧感，游戏还设有辅助机制。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "地铁2039",
-          "count": 3,
-          "summary": "系列第四部主线作品宣布进厂压盘，将于2027年2月4日发售，成为首款原生支持光线追踪的《地铁》游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 2,
-          "summary": "将于12月3日凌晨上线第1赛季季中更新，新增无人区PvE部署选项，并推出限时免费试玩活动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "漫威刀锋战士",
-          "count": 2,
-          "summary": "曝Xbox出售Arkane协议后，该作或推迟至2028年发售，但将确保首发登陆Game Pass。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "2077",
-          "count": 1,
-          "summary": "凭借大幅折扣，游戏较上期暴涨39位，重返Steam周销榜全球第一。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FF9",
-          "count": 1,
-          "summary": "SE品牌经理表示未来将优先投入新作开发，未排除重制可能，但取决于原班创作者是否有明确创作理由。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Little Cheese Works",
-          "count": 1,
-          "summary": "多美旗下独立游戏品牌宣布将于2027年登陆Steam，支持简体中文，玩法为合作潜行。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Subnautica2：异星水域",
-          "count": 1,
-          "summary": "抢先体验阶段首个大型更新“焦油迷航”上线，新增焦油三角洲探索区域及“海蛙底盘”载具。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Titanium Court",
-          "count": 1,
-          "summary": "获INDIE Live Expo大奖，展会期间全球首曝6款新作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴OL",
-          "count": 1,
-          "summary": "官方宣布将于明年1月彻底关停论坛，将资源集中至Discord、Reddit等平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不朽之树",
-          "count": 1,
-          "summary": "试玩版在Steam再次开放一周，开发商在INDIE Live Expo上展示了这款开放世界生物收集游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "英伟达推送621.47驱动，修复了游戏画面偏色、笔记本睡眠唤醒失败等Bug。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "曝系列工作室可能在“光环嘉年华”后关闭，目前仅有30名员工。",
           "summary_source": "llm"
         }
       ]

@@ -1,107 +1,208 @@
 {
-  "generated_at": "2026-12-11T11:44:45.152182+00:00",
+  "generated_at": "2026-12-12T12:09:57.334485+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-11",
-      "article_count": 109,
-      "game_count": 75,
-      "untagged_count": 9,
-      "digest": "12月11日 3DMGame 共 109 条新闻，涉及 75 款游戏。报道最集中的是《GTA6》（11 条）、《巫师4》（4 条）、《不义联盟3》（3 条）。另有 9 条未指向具体游戏的行业或平台资讯。",
+      "date": "2026-12-12",
+      "article_count": 44,
+      "game_count": 30,
+      "untagged_count": 7,
+      "digest": "12月12日 3DMGame 共 44 条新闻，涉及 30 款游戏。报道最集中的是《GTA6》（3 条）、《巫师4》（2 条）、《巫火》（2 条）。另有 7 条未指向具体游戏的行业或平台资讯。另外还有《流放之路2》（2 条）、《生化危机9》（2 条）、《生化奇兵》（2 条）也有报道。",
       "digest_source": "rules",
-      "input_hash": "64e71f39eebcaea2",
+      "input_hash": "87daaac62668a1b4",
       "game_digests": [
         {
           "name": "GTA6",
-          "count": 11,
-          "summary": "伊拉克宣布禁售《GTA6》，每起违规最高罚3000万第纳尔；《GTA6》斩获TGA 2026年度最佳游戏！洛圣都登顶年度之巅；TGA:《GTA6》登顶，《影之刃零》获最佳动作（当天共 11 条）",
+          "count": 3,
+          "summary": "《GTA6》两位主演在游戏大奖同框引发恋情猜测，双方未确认；《GTA6》评分微跌至九十八分 高分表现完全无需介怀；《GTA6》MOD：将露西亚替换成曼迪 需已越狱PS5。",
           "summary_source": "rules"
         },
         {
           "name": "巫师4",
-          "count": 4,
-          "summary": "《巫师4》披露战斗细节，希里改用完整法术并可挥链作战；《巫师4》官方高清截图：希里更美 杰洛特依旧帅；《巫师4》斩获TGA 2026最受期待游戏！杰洛特之后新传奇引全网翘首（当天共 4 条）",
-          "summary_source": "rules"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 3,
-          "summary": "TGA：《不义联盟3》Steam国区298元 首批截图；《不义联盟3》首发阵容爆料中12名角色与预告或现场发言吻合！；TGA 2026：《不义联盟3》新预告和演示公布。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "007 初露锋芒",
           "count": 2,
-          "summary": "《007 初露锋芒》首个零零委托「阿列夫之王」Doja Cat与莱尼·克拉维茨加盟出演；《007 初露锋芒》| 1.4.0版本更新 | 免费DLC 「孤注一掷」。",
+          "summary": "《巫师4》总监希望任务叙事比《巫师3：狂猎》血腥男爵篇更深入；《巫师4》TGA预告是游戏内制作 成品画面将逼近甚至超越这一水平。",
           "summary_source": "rules"
         },
         {
-          "name": "古墓丽影：亚特兰蒂斯遗迹",
+          "name": "巫火",
           "count": 2,
-          "summary": "揭秘《古墓丽影：亚特兰蒂斯遗迹》 全新叙事架构；TGA 2026：《古墓丽影：亚特兰蒂斯遗迹》新预告。",
+          "summary": "《巫火》抢先体验三年 如今终于将在二月正式发售；TGA 2026：《巫火》1.0正式版2027年2月16日上线。",
           "summary_source": "rules"
         },
         {
-          "name": "喋血复仇2",
+          "name": "流放之路2",
           "count": 2,
-          "summary": "时隔多年，合作丧尸射击终于迎来新作《喋血复仇2》，UE5引擎3A王炸来袭；TGA 2026：《喋血复仇2》公布 2027年5月发售。",
+          "summary": "《流放之路2》正式版免费上线，Steam同时在线峰值达57.3万，逼近纪录；《流放之路2》1.0正式版国服中午12点正式上线。",
           "summary_source": "rules"
         },
         {
-          "name": "地铁2039",
+          "name": "生化危机9",
           "count": 2,
-          "summary": "TGA《地铁2039》最新预告片发布：系列迄今最黑暗的故事；TGA 2026：《地铁2039》新预告 继续废土冒险。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "实至名归！《影之刃零》获TGA 2026年度最佳动作游戏；国产武侠扬眉吐气！《影之刃零》拿下TGA最佳动作游戏大奖。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "怪物猎人：荒野",
-          "count": 2,
-          "summary": "《怪物猎人：荒野 》DLC可挑战炎王龙并试用武器新招；TGA 2026：《怪物猎人：荒野》大型DLC今晚开启测试。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "战神：劳菲",
-          "count": 2,
-          "summary": "《战神：劳菲》公开冥界新设定：诸神一旦遭遇真正死亡便无法复生；TGA 2026：《战神：劳菲》新预告 奎爷登场亮相。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "星球大战：旧共和国武士 重制版",
-          "count": 2,
-          "summary": "《星球大战：旧共和国武士 重制版》Steam页面上线！已可加入愿望单；TGA 2026：《星球大战：旧共和国武士 重制版》新预告。",
+          "summary": "《生化危机9》DLC角色档案 故事发生在本篇战役之前；《生化危机9》DLC新主角凯因介绍 猎犬狼小队的年轻士兵。",
           "summary_source": "rules"
         },
         {
           "name": "生化奇兵",
           "count": 2,
-          "summary": "TGA 2026：《生化奇兵》主创新作《犹大》2027年发售；《生化奇兵》开启全新纪元！初代重制版、续作《永昼》公布，《传承版》今日免费上线。",
+          "summary": "《生化奇兵》重制版完整还原销魂城 弥补初代技术遗憾；《生化奇兵》初代重制版扩展销魂城、加入新敌人，武器与质粒可同时使用。",
           "summary_source": "rules"
+        },
+        {
+          "name": "不义联盟3",
+          "count": 1,
+          "summary": "《不义联盟3》三百美元收藏版 疑似泄露更多登场角色。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "丧尸围城：大清算",
+          "count": 1,
+          "summary": "《丧尸围城：大清算》预告太卡 玩家吐槽帧数太低。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "代号幻影",
+          "count": 1,
+          "summary": "机甲动作游戏《代号幻影》将于2027年2月10日在Steam发售。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "半条命3",
+          "count": 1,
+          "summary": "《半条命3》又缺席 外媒盘点TGA上没公布的6大消息。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "地铁2039",
+          "count": 1,
+          "summary": "地铁2039制作人详解PS5 60帧光追 榨干CPU与GPU性能。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "天国：拯救2",
+          "count": 1,
+          "summary": "《天国：拯救2》首席设计师称《GTA6》成功有望提振大作投资。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "失落秩序",
+          "count": 1,
+          "summary": "FFT编剧松野泰己 详解《失落秩序》阶级斗争核心设定。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "战争机器：事变日",
+          "count": 1,
+          "summary": "《战争机器：事变日》据估算直售46.8万份，分析师质疑能否回本。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "战神4",
+          "count": 1,
+          "summary": "参与《战神4》开发的设计总监称《GTA6》是杰作，盛赞玩法配合。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "article_count": 124,
+      "game_count": 85,
+      "untagged_count": 10,
+      "digest": "TGA 2026颁奖典礼于12月11日举行，《GTA6》斩获年度最佳游戏，同时伊拉克通信与媒体委员会宣布禁止在境内销售《GTA6》，每起违规最高罚3000万伊拉克第纳尔。此外，华纳兄弟游戏宣布《不义联盟3》将于2027年4月28日发售，Steam国区标准版售价28元；IO Interactive公布《007 初露锋芒》首个零零委托预告，莱尼·克拉维茨与Doja Cat加盟；灵游坊开发的《影之刃零》获得最佳动作游戏；Ghost Story Games宣布《生化奇兵》新作《犹大》将于2027年发售。",
+      "digest_source": "llm",
+      "input_hash": "15557f90c179e9c0",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 11,
+          "summary": "伊拉克通信与媒体委员会宣布禁止在境内销售和流通《GTA6》，每起违规最高罚3000万伊拉克第纳尔，委员会表示游戏内容有违公序良俗。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师4",
+          "count": 7,
+          "summary": "《巫师4》官号建议新玩家先玩《巫师3：狂猎》，官方回复称必须先玩前作以了解希里的成长。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "不义联盟3",
+          "count": 3,
+          "summary": "华纳兄弟游戏与NetherRealm Studios宣布《不义联盟3》将于2027年4月28日发售，Steam国区标准版售价28元，支持简体中文和中文配音。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星球大战：旧共和国武士 重制版",
+          "count": 3,
+          "summary": "官方公布男女主角配音阵容，男性主角由Ben Starr饰演，女性主角由Alix Wilton Regan饰演。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007 初露锋芒",
+          "count": 2,
+          "summary": "首个零零委托「阿列夫之王」预告片公布，莱尼·克拉维茨与Doja Cat加盟出演，该内容将于2027年2月推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "古墓丽影：亚特兰蒂斯遗迹",
+          "count": 2,
+          "summary": "游戏采用双重时间线叙事架构，现代线由希瓦妮·丹拉吉带来神秘文物，回忆线则重现劳拉在秘鲁、希腊和埃及的经典冒险。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "喋血复仇2",
+          "count": 2,
+          "summary": "Turtle Rock工作室公布正统续作《喋血复仇2》，发售时间锁定2027年5月27日，登陆Steam、PS5、Xbox Series X|S及Microsoft Store。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "地铁2039",
+          "count": 2,
+          "summary": "在TGA 2026上发布最新预告片，展示游戏内实机画面，本作将于2027年2月5日登陆PS5、Xbox Series X|S及PC平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "由灵游坊开发的3A武侠动作游戏《影之刃零》获得TGA 2026「最佳动作游戏」奖项，甄子丹出席典礼并颁奖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪物猎人：荒野",
+          "count": 2,
+          "summary": "卡普空在TGA 2026上宣布《怪物猎人：荒野天穹崛起》公开测试现已在PS5、Xbox Series X|S和PC开放，玩家可挑战炎王龙并试用全部14种武器的新动作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战神：劳菲",
+          "count": 2,
+          "summary": "Santa Monica工作室透露游戏剧情细节，女主角菲拥有植物魔法能力，可暂时变得没有实体躲避攻击，游戏世界设定诸神一旦遭遇真正死亡便无法复生。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化奇兵",
+          "count": 2,
+          "summary": "Ghost Story Games宣布由Ken Levine领衔开发的《生化奇兵》新作《犹大》将于2027年发售，登陆PS5、Xbox Series X|S及PC平台。",
+          "summary_source": "llm"
         },
         {
           "name": "碧海黑帆",
           "count": 2,
-          "summary": "Epic喜加十五开启！第一款游戏《碧海黑帆》锁区免费领取教程，无需小号！；Epic节日特卖首送《碧海黑帆》豪华版，12月17日截止。",
-          "summary_source": "rules"
+          "summary": "Epic开启锁区免费领取活动，玩家可通过转区操作领取该游戏，该作是一款海上开放世界动作RPG。",
+          "summary_source": "llm"
         },
         {
           "name": "Big Walk",
           "count": 1,
-          "summary": "《Big Walk》斩获TGA 2026最具影响力游戏奖！用行走传递温暖与思考。",
-          "summary_source": "rules"
+          "summary": "以行走与探索为核心的独立游戏《Big Walk》荣获TGA 2026最具影响力游戏奖。",
+          "summary_source": "llm"
         },
         {
           "name": "C2135",
           "count": 1,
-          "summary": "TGA 2026：神秘新作《C2135》公布 准备弒神。",
-          "summary_source": "rules"
+          "summary": "神秘新作《C2135》在TGA 2026上公布，设定在后末日科幻世界，玩家将操控女性角色进行高机动动作战斗。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -514,99 +615,99 @@
       "article_count": 26,
       "game_count": 18,
       "untagged_count": 1,
-      "digest": "12月6日 3DMGame 共 26 条新闻，涉及 18 款游戏。报道最集中的是《GTA6》（7 条）、《生化危机：维罗妮卡》（2 条）、《Everbloom》（1 条）。另有 1 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
+      "digest": "当日3DMGame共发布26条新闻，涉及18款游戏，整体围绕游戏发售、版本更新、行业动态及文化话题展开，既有具体新作信息，也有行业数据与争议回应，信息覆盖丰富但部分内容聚焦于游戏相关的时间调整、市场反馈与玩家诉求。",
+      "digest_source": "llm",
       "input_hash": "b2485005fd509760",
       "game_digests": [
         {
           "name": "GTA6",
           "count": 7,
-          "summary": "《GTA6》发售后 Steam 11月营收首度罕见负增长；《GTA6》非官方PC移植实测，Larp关闭帧生成比Darner快约61%；消息称《GTA6》线上模式或于上线首日以40美元单独销售（当天共 7 条）",
-          "summary_source": "rules"
+          "summary": "发售后Steam11月营收首度罕见负增长，Alinea Analytics报告指出Steam2026年11月营收15.9亿美元，较2025年11月的16.3亿美元下滑2.7%，为Valve历史上首次Steam11月营收同比下降，分析称受《GTA6》主机平台发售影响，V社无需担心",
+          "summary_source": "llm"
         },
         {
           "name": "生化危机：维罗妮卡",
           "count": 2,
-          "summary": "《生化危机：维罗妮卡》据称内部档期移至2027年8月至11月；《生化危机：维罗妮卡》将亮相12月11日TGA。",
-          "summary_source": "rules"
+          "summary": "据称内部档期移至2027年8月至11月，TGA 2026再次亮相，Dusk Golem称Capcom为《生化危机9：安魂曲》重制版留出更多开发时间，团队考虑在2027年8-11月推出，项目因玩家反馈多次调整内部时间表",
+          "summary_source": "llm"
         },
         {
           "name": "Everbloom",
           "count": 1,
-          "summary": "农场模拟游戏《Everbloom》计划2027年春季登陆Switch 2，最多4人共建农场。",
-          "summary_source": "rules"
+          "summary": "计划2027年春季登陆Switch 2，最多4人共建农场，融合《集合啦！动物森友会》和《星露谷物语》元素，登陆Steam、PS5、Xbox Series X|S，尚未确定具体发售日期",
+          "summary_source": "llm"
         },
         {
           "name": "三角符文",
           "count": 1,
-          "summary": "《三角符文》作者被曝结婚人设崩塌？本人发帖回应。",
-          "summary_source": "rules"
+          "summary": "作者被曝结婚人设崩塌，其私生活爆料引发粉丝波澜，福克斯给出简短回应称“是我老婆”",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "B社为患癌粉丝圆梦：邀请其提前试玩《上古卷轴6》。",
-          "summary_source": "rules"
+          "summary": "B社为患癌粉丝圆梦，邀请其提前试玩，该玩家可能成为首批试玩《上古卷轴6：哨兵》的玩家之一，游戏可能到2029年发售",
+          "summary_source": "llm"
         },
         {
           "name": "丝绒：借来的光",
           "count": 1,
-          "summary": "节奏跳台与约会模拟新作《丝绒：借来的光》公布。",
-          "summary_source": "rules"
+          "summary": "节奏跳台与约会模拟新作公布，结合节奏跳台与约会模拟，2027年第一季度通过Steam登陆PC，融入心理元素，围绕走红的三姐妹组合展开",
+          "summary_source": "llm"
         },
         {
           "name": "侠盗猎车6",
           "count": 1,
-          "summary": "GTA6第一章日常任务 开发者忐忑总监最爱非暴力桥段。",
-          "summary_source": "rules"
+          "summary": "第一章日常任务开发者忐忑，非暴力任务与犯罪无关，露西娅出狱、杰森带她去锈锚酒吧，涉及Rockstar Games开发与罗布·纳尔逊采访",
+          "summary_source": "llm"
         },
         {
           "name": "史克威尔·艾尼克斯",
           "count": 1,
-          "summary": "SE回应玩家经典JRPG诉求 称已看到大家诸多期待。",
-          "summary_source": "rules"
+          "summary": "推出《歧路旅人》系列回顾专题，对HD-2D产品线前景持乐观态度，参与《最终幻想：共鸣》正式发售相关介绍",
+          "summary_source": "llm"
         },
         {
           "name": "巫师4",
           "count": 1,
-          "summary": "华沙将以利维亚的杰洛特命名街道 致敬巫师系列。",
-          "summary_source": "rules"
+          "summary": "华沙为纪念角色利维亚的杰洛特命名街道，12月3日华沙议会表决通过命名提案，10名议员赞成、2人弃权",
+          "summary_source": "llm"
         },
         {
           "name": "新威龙杀阵2",
           "count": 1,
-          "summary": "《新威龙杀阵2》首张海报亮相 2027年3月31日上线Prime Video。",
-          "summary_source": "rules"
+          "summary": "首张海报亮相，电影《新威龙杀阵2》于2027年3月31日首播于Prime Video，承接2024年重拍版，头部周末吸引超5000万观众",
+          "summary_source": "llm"
         },
         {
           "name": "星球大战：旧共和国",
           "count": 1,
-          "summary": "BioWare关停旧共和国仍存续 十五年大更推出全新星球。",
-          "summary_source": "rules"
+          "summary": "BioWare关停旧共和国仍存续，15年未停更，8.0版本《原力宗师》将于12月15日正式上线，更新提升等级上限、重构装备系统、新增难度选项",
+          "summary_source": "llm"
         },
         {
           "name": "杀出重围：隐形战争",
           "count": 1,
-          "summary": "《杀出重围：隐形战争》受主机限制 缩减初代式宏大关卡。",
-          "summary_source": "rules"
+          "summary": "受主机限制缩减初代式宏大关卡，与《神偷：致命暗影》共用开发引擎，技术短板拖累整体表现",
+          "summary_source": "llm"
         },
         {
           "name": "漫威钢铁侠",
           "count": 1,
-          "summary": "全面倒退？《漫威钢铁侠》游戏版和电影版画面对比。",
-          "summary_source": "rules"
+          "summary": "首个官方预告12月4日公开，游戏正式发售时间为2027年，登陆PC、PS5、Xbox Series X|S，由EA Motive Studio与Marvel Games合作开发",
+          "summary_source": "llm"
         },
         {
           "name": "生化奇兵：遗产合集",
           "count": 1,
-          "summary": "《生化奇兵：遗产合集》《生化奇兵：无限 遗产合集》曝光。",
-          "summary_source": "rules"
+          "summary": "《生化奇兵：遗产合集》《生化奇兵：无限 遗产合集》曝光，暗示2K Games可能准备全新复刻，分级信息未透露具体改动",
+          "summary_source": "llm"
         },
         {
           "name": "真人快打",
           "count": 1,
-          "summary": "系列主创埃德·布恩确认《真人快打》下一作不会再次重启系列。",
-          "summary_source": "rules"
+          "summary": "系列主创埃德·布恩确认下一作不会再次重启系列，回应NetherRealm Studios开发问题及传闻，后续作品预计为《不义联盟3》",
+          "summary_source": "llm"
         }
       ]
     },
@@ -909,107 +1010,6 @@
           "name": "HUNGER",
           "count": 1,
           "summary": "搜打撤RPG PvPvE射击游戏《HUNGER》登陆Steam抢先体验，总体评价“特别好评”，但中文区评价较差。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "article_count": 131,
-      "game_count": 85,
-      "untagged_count": 23,
-      "digest": "12月2日游戏行业资讯聚焦于《GTA6》的细节探讨与《漫威刀锋战士》的开发归属，同时《星之卡比：跃然世界》Switch 2版公布文件大小，多款新作如《Hela：鼠鼠奇旅》与《Fallout 76》更新也引发关注。",
-      "digest_source": "llm",
-      "input_hash": "f025b354c4722eff",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 22,
-          "summary": "前银行劫匪Jeffrey Morgan在节目中点评了《GTA6》的抢劫场面，质疑现实中抢劫小店的风险与回报，并分析了角色在压力下的反应与动作细节。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星之卡比：跃然世界",
-          "count": 2,
-          "summary": "《星之卡比：跃然世界》Switch 2版美区eShop页面显示预估文件大小为9.7GB，实体版或采用游戏钥匙卡发行，日本页面显示为9.6GB。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "漫威刀锋战士",
-          "count": 2,
-          "summary": "Xbox已为Arkane Studios找到买家，该未透露名称的公司将收购Arkane以完成《漫威刀锋战士》开发，并将其作为Xbox Game Pass首发游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "ARC Raiders",
-          "count": 1,
-          "summary": "Embark Studios将于12月8日起轮换开放纯PvE地图条件“停火”，期间玩家可探索搜集物资对抗ARC机械，但战利品稀有度会降低。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Apex英雄",
-          "count": 1,
-          "summary": "在10Gbps光纤宽带环境下实测，《Apex英雄》Ping值保持在15～25毫秒，丢包率为0，下载约100GB游戏时操作手感与单独游玩相近。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "DOOM: The Dark Ages | Revelations",
-          "count": 1,
-          "summary": "《DOOM: The Dark Ages | Revelations》屠戮模式更新现已推出。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Fallout 76：世界宠物",
-          "count": 1,
-          "summary": "《Fallout 76》第72个免费更新《世界宠物》现已推出，C.A.M.P.宠物终于可以走出基地，玩家可为其穿戴装备并指挥其作战。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Hela：鼠鼠奇旅",
-          "count": 1,
-          "summary": "治愈系冒险游戏《Hela：鼠鼠奇旅》于12月1日在Steam与Epic正式发售，玩家将化身小鼠陪伴女巫，体验助人与守护世界的奇幻旅程。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "JUNKERS",
-          "count": 1,
-          "summary": "合作破坏探索游戏《JUNKERS》首次公开，玩家需在末日地牢中搜集废料并完成发电指标，支持最多4人联机合作，目前全力开发中。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Little Cheese Works",
-          "count": 1,
-          "summary": "合作潜行动作游戏《Little Cheese Works》宣布将于2027年登陆Steam，玩家需在猫眼皮底下运送奶酪，支持2～4人游玩。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Metro",
-          "count": 1,
-          "summary": "英国《Metro》游戏栏目GameCentral于11月30日结束16年报道，该栏目由记者戴维·詹金斯负责，此前已参与The Game Awards评审。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 1,
-          "summary": "小岛秀夫表示曾想过给《OD》特别版附送纸尿裤，以此比喻游戏可能带来的极度恐怖体验，但他也承认自己很容易被吓到。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Palia",
-          "count": 1,
-          "summary": "《Palia》Switch 2增强版将于12月8日推出，掌机与电视模式分辨率提升，支持60帧运行及Joy-Con 2鼠标操控，并推出专属工具外观。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Project ZETA",
-          "count": 1,
-          "summary": "《Project ZETA》第三轮全球社区测试将于12月3日开启，新增射手英雄“莱拉·博尔特”，她能造成与对手最大生命值成正比的伤害。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Rain98",
-          "count": 1,
-          "summary": "日本工作室C#4R4CT3R宣布了第二款游戏《咒物酱：桌面诅咒宝宝》，这是一款放置类游戏，玩家可在桌面上布置充满诡异气息的小屋。",
           "summary_source": "llm"
         }
       ]

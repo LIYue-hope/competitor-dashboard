@@ -1,85 +1,39 @@
 {
-  "crawled_at": "2026-12-11T11:31:49.801971+00:00",
+  "crawled_at": "2026-12-12T11:54:47.791556+00:00",
   "days": [
     {
-      "date": "2026-12-11",
-      "date_label": "12月11日 今天",
-      "games": [
-        {
-          "game_name": "归藏现",
-          "categories": [
-            "角色扮演",
-            "武侠",
-            "回合制",
-            "国风"
-          ],
-          "score": "8.7",
-          "release_date": "2026-12-11",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1956615.html",
-          "publisher": "北京络汀科技有限公司",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "我在月球搞科研",
-          "categories": [
-            "建造",
-            "生存"
-          ],
-          "score": null,
-          "release_date": "2026-12-11",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1965865.html",
-          "publisher": "Jayceng的工作室",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "镇魂街王者归来",
-          "categories": [
-            "角色扮演",
-            "动作",
-            "动漫改编",
-            "国漫",
-            "多端互通",
-            "多平台"
-          ],
-          "score": "8.6",
-          "release_date": "2026-12-11",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1945890.html",
-          "publisher": "NIRVANA工作室",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "白银之城",
-          "categories": [
-            "编辑推荐",
-            "多平台",
-            "开放世界",
-            "二次元",
-            "侦探",
-            "动作",
-            "角色扮演",
-            "探索",
-            "UE5"
-          ],
-          "score": "8.3",
-          "release_date": "2026-12-11",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1945901.html",
-          "publisher": "上海乐元素世界",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-12",
-      "date_label": "12月12日 明天",
+      "date_label": "12月12日 今天",
       "games": [
+        {
+          "game_name": "末世:我有一辆房车",
+          "categories": [
+            "策略",
+            "角色扮演",
+            "休闲",
+            "冒险",
+            "剧情",
+            "文字",
+            "末日",
+            "生存",
+            "竖屏",
+            "模拟",
+            "经营",
+            "丧尸",
+            "探索",
+            "单人",
+            "Roguelike",
+            "卡牌",
+            "2D"
+          ],
+          "score": "7.7",
+          "release_date": "2026-12-12",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1952872.html",
+          "publisher": "光年切片工作室",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
         {
           "game_name": "抽卡文明:星火",
           "categories": [
@@ -100,7 +54,7 @@
     },
     {
       "date": "2026-12-13",
-      "date_label": "12月13日 后天",
+      "date_label": "12月13日 明天",
       "games": [
         {
           "game_name": "野兽朋友们之大转盘",
@@ -115,6 +69,33 @@
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1963676.html",
           "publisher": "森内马",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "date_label": "12月14日 后天",
+      "games": [
+        {
+          "game_name": "白银之城",
+          "categories": [
+            "编辑推荐",
+            "多平台",
+            "开放世界",
+            "二次元",
+            "侦探",
+            "动作",
+            "角色扮演",
+            "探索",
+            "UE5"
+          ],
+          "score": "8.2",
+          "release_date": "2026-12-14",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1945901.html",
+          "publisher": "上海乐元素世界",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
         }
@@ -149,7 +130,7 @@
           "release_date": "2026-12-15",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1913140.html",
-          "publisher": "心动",
+          "publisher": "Paleo",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
         },
@@ -188,13 +169,13 @@
           "game_name": "无尽保卫战",
           "categories": [
             "塔防",
+            "卡牌",
+            "放置",
             "轻度Roguelike",
             "多人联机",
-            "割草",
-            "卡牌",
-            "放置"
+            "割草"
           ],
-          "score": "8.4",
+          "score": "8.3",
           "release_date": "2026-12-15",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1965216.html",
@@ -221,6 +202,21 @@
       "date": "2026-12-16",
       "date_label": "12月16日 下周三",
       "games": [
+        {
+          "game_name": "疯狂兵工厂",
+          "categories": [
+            "塔防",
+            "策略",
+            "休闲"
+          ],
+          "score": null,
+          "release_date": "2026-12-16",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1966579.html",
+          "publisher": null,
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
         {
           "game_name": "武道仙宗",
           "categories": [
@@ -401,6 +397,59 @@
           "detail_url": "https://www.16p.com/1926501.html",
           "publisher": "腾讯",
           "is_major_publisher": true,
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "date_label": "12月18日 下周五",
+      "games": [
+        {
+          "game_name": "旱纪:沙海孤城",
+          "categories": [
+            "策略",
+            "模拟"
+          ],
+          "score": null,
+          "release_date": "2026-12-18",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1966038.html",
+          "publisher": "Cider",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "跃火行动",
+          "categories": [
+            "TapTap制造",
+            "射击",
+            "平台跳跃",
+            "多人联机"
+          ],
+          "score": "9.8",
+          "release_date": "2026-12-18",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1965729.html",
+          "publisher": "心宝的工作室",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "泉愈",
+          "categories": [
+            "休闲",
+            "角色扮演",
+            "剧情",
+            "模拟经营",
+            "古风"
+          ],
+          "score": "9.8",
+          "release_date": "2026-12-18",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1951895.html",
+          "publisher": "泉愈网络",
+          "is_major_publisher": false,
           "has_afk_grinding_tag": false
         }
       ]
