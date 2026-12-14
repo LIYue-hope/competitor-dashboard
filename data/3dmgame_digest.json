@@ -1,28 +1,129 @@
 {
-  "generated_at": "2026-12-13T09:51:09.301713+00:00",
+  "generated_at": "2026-12-14T10:11:24.345009+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-13",
-      "article_count": 38,
-      "game_count": 33,
-      "untagged_count": 0,
-      "digest": "12月13日 3DMGame 共 38 条新闻，涉及 33 款游戏。报道最集中的是《巫师4》（4 条）、《GTA6》（3 条）、《007：初露锋芒》（1 条）。另外还有《不义联盟3》（1 条）、《丧尸围城：大清算》（1 条）、《侠盗猎车6》（1 条）也有报道。",
+      "date": "2026-12-14",
+      "article_count": 66,
+      "game_count": 53,
+      "untagged_count": 2,
+      "digest": "12月14日 3DMGame 共 66 条新闻，涉及 53 款游戏。报道最集中的是《GTA6》（5 条）、《流放之路2》（3 条）、《巫师4》（2 条）。另有 2 条未指向具体游戏的行业或平台资讯。另外还有《影之刃零》（2 条）、《最终幻想14》（2 条）、《深渊传奇 重响》（2 条）也有报道。",
       "digest_source": "rules",
-      "input_hash": "cf909ef67dd6b77d",
+      "input_hash": "9c3013ca2a819cdf",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 5,
+          "summary": "《GTA6》发售后 《荒野大镖客2》《GTA4》Steam同时在线人数创新高；罗布·纳尔逊谈《GTA6》内测：远超100小时仍有许多内容想试；《GTA6》非官方PC移植项目连发更新，单项测试帧率提升27.1%（当天共 5 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "流放之路2",
+          "count": 3,
+          "summary": "《流放之路2》1.0正式版上线 Steam同时在线峰值破68万；《流放之路2》推瓦尔克拉斯征服者盲盒：每盒5美元 奖池含61种内容；《流放之路2》1.0转为免费游玩 Steam同时在线峰值63万。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "巫师4",
+          "count": 2,
+          "summary": "《巫师4》叙事总监谈Lady Gaga选角 辛特拉总督角色先于选角成形；《巫师4》借鉴《赛博朋克2077》的角色构筑和互动过场。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "谢锋发文祝贺《影之刃零》TGA 获奖，向世界传递中国功夫内核；庆祝《影之刃零》TGA获奖，咪咕游戏60元抵扣券、66小时云时长免费送。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "最终幻想14",
+          "count": 2,
+          "summary": "《最终幻想14》斗兽奇弈排行榜第2赛季开启 将持续至8.0版本；《最终幻想14》新版基准工具上线 新增肤色全色轮自定义系统。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "深渊传奇 重响",
+          "count": 2,
+          "summary": "《深渊传奇 重响》确认删去原版温泉支线 剧情将更聚焦卢克成长；《深渊传奇 重响》集结原版与《绯红结系》开发成员 新成员主张保留部分原版体验。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "生化危机9",
+          "count": 2,
+          "summary": "《生化危机9》首个剧情DLC主角曾在《生化危机8》登场；《生化危机9》DLC“斯宾塞的回响”日本定价1200日元。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "曝《上古卷轴6》重做战斗系统 技能与法术可组合。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "《仁王3》第二弹DLC《天草大乱》公开武士新招演示 各类武器共新增超50种武技。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仁王4",
+          "count": 1,
+          "summary": "柴田刚平称讨论《仁王4》为时尚早 若推出续作需带来全新体验。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "任天堂Switch运动",
+          "count": 1,
+          "summary": "任天堂日本商店推出Switch及Switch 2数字游戏礼盒！扫码兑换。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "余震",
+          "count": 1,
+          "summary": "GPT-6.3 Astra辅助开发的浏览器游戏《余震》展示建筑逐步坍塌！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "侏罗纪公园",
+          "count": 1,
+          "summary": "《侏罗纪公园》热潮下推出的特种部队恐龙狩猎套装！停产后原盒品相估值逾千美元。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "劲力高尔夫：终极版",
+          "count": 1,
+          "summary": "《劲力高尔夫：终极版》在韩国和澳大利亚获评级！两地申请方均为微软。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "地下赌场",
+          "count": 1,
+          "summary": "《地下赌场》公布并开放Steam试玩！玩家扮鼹鼠挖赌机凑筹码。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "article_count": 42,
+      "game_count": 35,
+      "untagged_count": 0,
+      "digest": "12月13日 3DMGame 共 42 条新闻，涉及 35 款游戏。报道最集中的是《巫师4》（5 条）、《GTA6》（4 条）、《007：初露锋芒》（1 条）。另外还有《不义联盟3》（1 条）、《丧尸围城：大清算》（1 条）、《光环：战役进化》（1 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "f5fc30de45103afb",
       "game_digests": [
         {
           "name": "巫师4",
-          "count": 4,
-          "summary": "《巫师4》延续前三作设定，以原著事件为正史；Lady Gaga加盟《巫师4》 饰演系列全新原创怪物角色；《巫师4》在2026年游戏大奖期间上架，不到24小时获100万愿望单（当天共 4 条）",
+          "count": 5,
+          "summary": "《巫师4》剧情宣传片全实机渲染 游戏即将进入Alpha阶段；《巫师4》延续前三作设定，以原著事件为正史；Lady Gaga加盟《巫师4》 饰演系列全新原创怪物角色（当天共 5 条）",
           "summary_source": "rules"
         },
         {
           "name": "GTA6",
-          "count": 3,
-          "summary": "消息称Take-Two就《GTA6》非官方PC移植向Cloudflare投诉；《GTA6》发售三周迎来三次大更新，最新补丁修复三处剧情卡关；PC玩家用5060 8G显卡通关了《GTA6》 开启帧生成后帧数在25-40之间。",
+          "count": 4,
+          "summary": "顽皮狗前开发者称《GTA6》叙事手法与其团队多年来的做法相近；消息称Take-Two就《GTA6》非官方PC移植向Cloudflare投诉；《GTA6》发售三周迎来三次大更新，最新补丁修复三处剧情卡关（当天共 4 条）",
           "summary_source": "rules"
         },
         {
@@ -44,15 +145,15 @@
           "summary_source": "rules"
         },
         {
-          "name": "侠盗猎车6",
-          "count": 1,
-          "summary": "GTA6玩家自制MOD 实现游戏内主机运行罪恶都市物语。",
-          "summary_source": "rules"
-        },
-        {
           "name": "光环：战役进化",
           "count": 1,
           "summary": "《光环：战役进化》PS5版拟于12月15日免费更新枪林弹雨 新增10张合作地图。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "圣战士丹拜因",
+          "count": 1,
+          "summary": "奥利·巴德谈《圣战士丹拜因》动作游戏改编难点：挥剑与空战难兼顾。",
           "summary_source": "rules"
         },
         {
@@ -86,6 +187,12 @@
           "summary_source": "rules"
         },
         {
+          "name": "小龙斯派罗：天外国度",
+          "count": 1,
+          "summary": "《小龙斯派罗：天外国度》NS2实体版采用游戏密钥卡。",
+          "summary_source": "rules"
+        },
+        {
           "name": "怪猎荒野：升华",
           "count": 1,
           "summary": "《怪猎荒野：升华》公测试玩遇炎王龙连放两次超新星，操虫棍相杀。",
@@ -95,12 +202,6 @@
           "name": "愤怒的小鸟3",
           "count": 1,
           "summary": "动画电影《愤怒的小鸟3》公开首支索尼克登场片段，角色戏份待披露。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "战锤40K：战争黎明4",
-          "count": 1,
-          "summary": "《战锤40K：战争黎明4》登顶12月1日至8日Steam畅销榜。",
           "summary_source": "rules"
         }
       ]
@@ -909,107 +1010,6 @@
           "name": "漫威金刚狼",
           "count": 1,
           "summary": "PS5版更新加入《X战警 ’97》风格战衣、四项噩梦试炼及永久死亡模式“金刚狼之死”，技能树新增热爪适应能力。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "article_count": 147,
-      "game_count": 99,
-      "untagged_count": 16,
-      "digest": "今日游戏行业资讯主要集中在《GTA6》剧情设定、多款新游发售与预告、以及部分老游的促销与奖项动态。Rockstar透露《GTA6》将淡化讽刺以聚焦双主角真挚情感；《战锤40K：战争黎明4》正式发售并公布画质对比；《三国群英传：武魂》开启Steam全球免费试玩；《噬时荒野》公布试玩并定档2027年4月；此外《生化危机9》获大奖并开启新史低促销，《守望先锋》新英雄哈德森将于12月8日登场。",
-      "digest_source": "llm",
-      "input_hash": "1f379b3cc7e03e94",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 16,
-          "summary": "Rockstar透露《GTA6》将淡化讽刺，把杰森和露西亚的关系放在故事中心，罗布·尼尔森表示展现相爱的人是对当今分裂社会最有力的挑战。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "战锤40K：战争黎明4",
-          "count": 4,
-          "summary": "《战锤40K：战争黎明4》现已在今日解锁发售，官方公布了最低和最高画质对比视频，CPU利用率在20%-40%左右，显卡占用率高达85%。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "三国群英传：武魂",
-          "count": 2,
-          "summary": "《三国群英传：武魂》于12月4日亮相G-Eight游戏展，并在Steam面向全球开放限时免费试玩，提供8名武将与10关剧情。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 2,
-          "summary": "Xbox和动视确认收购Methodical Games后不会关闭光环Studios，该工作室将继续支持现有《光环》游戏，此前343 Industries于2024年更名为光环Studios。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "噬时荒野",
-          "count": 2,
-          "summary": "开发商Plot Twist与Lyrical Games宣布《噬时荒野》将于2027年4月2日发售，今日在PC Gaming Show首播预告片并开放免费试玩。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "回声谷",
-          "count": 2,
-          "summary": "末世科幻农场经营建造游戏《回声谷》于12月4日凌晨在PC Gaming Show首次亮相，同步公开了Steam商店页面。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "守望先锋",
-          "count": 2,
-          "summary": "暴雪公布新英雄哈德森将于12月8日随第6赛季登场，定位为输出，此前该角色曾以支援身份公布，团队在开发过程中将其改为输出定位。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "怪物猎人：荒野",
-          "count": 2,
-          "summary": "视频作者对比了《怪物猎人：荒野》Switch 2版和PS5版，Switch 2性能模式可达约50帧，画质模式约为35至45帧。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "漫威钢铁侠",
-          "count": 2,
-          "summary": "EA与Marvel Games宣布《漫威钢铁侠》将于2027年登陆PS5、XBOX Series及PC，该作由Motive Studio与Marvel Games共同打造。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "烽火十四",
-          "count": 2,
-          "summary": "深圳开发商烽火工作室发布了《烽火十四》12分钟实机预告和新截图，官方表示游戏将重现1931年至1945年抗日战争历史。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化危机9",
-          "count": 2,
-          "summary": "《生化危机9》在Steam开启新史低促销，标准版降价43%售价198.36元，游戏在索尼主办的颁奖典礼上获得“GRAND AWARD（大奖）”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 2,
-          "summary": "拉瑞安公布了《神界》多项新情报，透露对话量将超过《博德之门3》，玩家选择对剧情的影响将更大，游戏目前尚未透露发售日期。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "红色沙漠",
-          "count": 2,
-          "summary": "《红色沙漠》开发总监赵容贤表示游戏后续更新可能放缓，但已拟定部分内容，该作在PlayStation Partner Awards 2026 Japan Asia上获得GRAND AWARD。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "罪恶装备：STRIVE",
-          "count": 2,
-          "summary": "Arc System Works确认《罪恶装备：STRIVE》第五季票第三位斗士将在2026年TGA揭晓，计划于2026年至2027年冬季推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "超英派遣中心",
-          "count": 2,
-          "summary": "《超英派遣中心》第二季正式公布，承接前作剧情，玩家在第一季做出的选择将影响续作，开发进度目前处于非常早期的阶段。",
           "summary_source": "llm"
         }
       ]
