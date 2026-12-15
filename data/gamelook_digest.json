@@ -1,9 +1,32 @@
 {
-  "generated_at": "2026-12-14T10:27:40.905473+00:00",
+  "generated_at": "2026-12-15T16:23:32.452017+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-15",
+      "article_count": 7,
+      "game_count": 2,
+      "untagged_count": 5,
+      "digest": "2026-12-15当天GameLook发布7条新闻，涉及2款游戏，其中1款为《GTA6》重点报道，该作在TGA中斩获多项大奖且获得业内高度认可；另一款为《酒鬼女神的酒诡》，其一周Steam销量突破200万套，主题曲播放量达3000万次，相关数据亮眼且口碑良好。",
+      "digest_source": "llm",
+      "input_hash": "a74d29dcf1242548",
+      "game_digests": [
+        {
+          "name": "GTA6",
+          "count": 1,
+          "summary": "《GTA6》狂揽八项大奖，但今年TGA不止一个主角。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "酒鬼女神的酒诡",
+          "count": 1,
+          "summary": "《酒鬼女神的酒诡》一周Steam爆卖200万套！主题曲播放量3000万次。",
+          "summary_source": "rules"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "article_count": 8,
