@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-12-15T16:23:32.452017+00:00",
+  "generated_at": "2026-12-16T10:10:52.153653+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-16",
+      "article_count": 7,
+      "game_count": 3,
+      "untagged_count": 4,
+      "digest": "2026年12月16日，游戏行业聚焦于AI技术对游戏开发流程的颠覆性影响。腾讯推出AI工具《吐司》以实现“一句话造游戏”，二游《白银之城》在日韩台及PS主机市场表现亮眼，而《赛博朋克2077》则因AI在12小时内生成的Demo引发开发者热议。",
+      "digest_source": "llm",
+      "input_hash": "1690e078f3918bb9",
+      "game_digests": [
+        {
+          "name": "吐司",
+          "count": 1,
+          "summary": "腾讯推出AI神器《吐司》，旨在让普通玩家通过“一句话”生成小游戏或应用。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "白银之城",
+          "count": 1,
+          "summary": "二游《白银之城》开门红，成功跻身日韩台畅销榜TOP10及PS主机日韩23国TOP10。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "赛博朋克2077",
+          "count": 1,
+          "summary": "OpenAI发布GPT-6.3 Astra后，有人仅用12小时便通过AI手搓出《赛博朋克2077》Demo。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "article_count": 7,
