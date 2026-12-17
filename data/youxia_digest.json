@@ -1,40 +1,58 @@
 {
-  "generated_at": "2026-12-16T10:04:34.476493+00:00",
+  "generated_at": "2026-12-17T02:21:04.729616+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-16",
-      "article_count": 43,
-      "game_count": 36,
-      "untagged_count": 5,
-      "digest": "今日游戏资讯聚焦于《使命召唤》系列的历史回顾与未来规划，以及《如龙》系列制作人的争议言论与制作铁律。此外，多款游戏如《剑星》、《吸血鬼幸存者》等公布新版本或DLC计划，独立游戏《地狱不空》发布新预告，同时《光环》电影立项引发关注。",
+      "article_count": 70,
+      "game_count": 54,
+      "untagged_count": 13,
+      "digest": "今日游戏资讯聚焦于《使命召唤》系列的历史回顾与未来规划，以及《吸血鬼幸存者》与《泰拉瑞亚》的联动DLC公布。此外，《如龙》制作人谈及游戏制作铁律与女性玩家占比，《赛博朋克2077》限量版SSD送修遭回收引发关注，多款游戏如《仁王3》、《剑星》及《分裂之门2》也均有新动态。",
       "digest_source": "llm",
-      "input_hash": "3ac750185cbb9fde",
+      "input_hash": "ac566bba2a0d4b59",
       "game_digests": [
         {
           "name": "使命召唤",
           "count": 2,
-          "summary": "Infinity Ward联合工作室负责人Jack O'Hara接受采访，坦言团队确实讨论过推出《使命召唤》单人剧情扩展包，但玩家更偏向在线内容。",
+          "summary": "Infinity Ward联合工作室负责人Jack O'Hara接受采访，坦言团队确实讨论过推出单人剧情扩展包，但玩家更偏向在线内容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "吸血鬼幸存者",
+          "count": 2,
+          "summary": "官方宣布“最终更新”之后还有三次更新，向《泰拉瑞亚》多次推出“最终更新”的老梗致意。",
           "summary_source": "llm"
         },
         {
           "name": "如龙",
           "count": 2,
-          "summary": "横山昌义透露《如龙》坚持了20年的制作铁律：主角绝不主动动手，所有战斗必须由对方挑衅开始，他20年来不断寻找“殴打的理由”把对话能解决的冲突扭成“帅气”的男子汉对决。",
+          "summary": "横山昌义透露系列坚持了20年的铁律：主角绝不主动动手，所有战斗必须由对方挑衅开始，工作就是不断寻找“殴打的理由”。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2077",
+          "count": 1,
+          "summary": "博主将《赛博朋克2077》限量版SSD送修，结果硬盘连同极具收藏价值的定制散热片均被希捷回收处理。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Bunnyhop",
+          "count": 1,
+          "summary": "Epic游戏商城开启限时免费领取活动，由Oddbrd开发的温馨横版冒险游戏《Bunnyhop》免费领。",
           "summary_source": "llm"
         },
         {
           "name": "PhotoSim Top Models",
           "count": 1,
-          "summary": "3DIVISION工作室正式公开旗下全新模拟作品《PhotoSim Top Models》，预计2027年Q2开启抢先体验，该作由硬核城市建造游戏《工人与资源：苏维埃共和国》团队开发。",
+          "summary": "3DIVISION公开旗下全新模拟作品《PhotoSim Top Models》，预计2027年Q2开启抢先体验。",
           "summary_source": "llm"
         },
         {
           "name": "SEGA 新创造球会2027",
           "count": 1,
-          "summary": "世嘉足球俱乐部经营模拟游戏《SEGA 新创造球会2026》今日迎来Ver.3.0大型更新，并正式更名为《SEGA 新创造球会2027》。",
+          "summary": "世嘉足球俱乐部经营模拟游戏《SEGA 新创造球会2026》迎来Ver.3.0大型更新，并正式更名为《SEGA 新创造球会2027》。",
           "summary_source": "llm"
         },
         {
@@ -44,63 +62,45 @@
           "summary_source": "llm"
         },
         {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "VGC刊登赞助推荐文章，选出八款值得年底补玩的游戏，《仁王3》和《识质存在》均在其中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "使命召唤3",
+          "count": 1,
+          "summary": "粉丝通过静态重编译技术将《使命召唤3》移植至PC，支持键鼠操作、120帧模式与多人联机对战。",
+          "summary_source": "llm"
+        },
+        {
           "name": "使命召唤：现代战争4",
           "count": 1,
-          "summary": "《使命召唤：现代战争4》多人模式创意总监接受采访，回应玩家关于游戏设计的提问，强调不是把无人区变成另一款游戏。",
+          "summary": "多人模式创意总监接受采访，谈及游戏设计理念，表示不是把无人区变成另一款游戏。",
           "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 1,
-          "summary": "12月15日，一部叫《Halo'd》的《光环》电影立项，主角不是士官长，而是Bungie这家工作室：芝加哥一个小团队“不小心做出了史上最大的游戏系列之一”，随后“被微软整个吞下，差点把自己毁掉”。",
+          "summary": "电影《Halo'd》立项，主角不是士官长，而是讲述Bungie被微软吞并的故事。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "分裂之门2",
+          "count": 1,
+          "summary": "1047 Games两位联合创始人发长文复盘，承认《分裂之门2》暴死后团队曾认真考虑直接把公司关掉。",
           "summary_source": "llm"
         },
         {
           "name": "剑星",
           "count": 1,
-          "summary": "Switch2版《剑星：完整版》推送1.0.4版本更新，为电视模式新增VRR（可变刷新率）支持，改善了角色头发渲染效果，并修复了部分BUG。",
+          "summary": "Switch2版《剑星：完整版》推送1.0.4版本更新，新增画面模式设置、VRR支持并修复多处BUG。",
           "summary_source": "llm"
         },
         {
           "name": "剑星：血雨",
           "count": 1,
-          "summary": "Gifted Creation Studio推出的《剑星：血雨》女角伊薇1/4比例GK雕像现开启预订，全球限量168体，预计2027年第三季度出货。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "半衰期2",
-          "count": 1,
-          "summary": "《半衰期2》官方设定集《Raising the Bar》修订扩充版将于2027年6月15日发售，首次把《第一章》《第二章》以及未完成的“第三章”资料纳入公开出版记录。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "卧龙2",
-          "count": 1,
-          "summary": "《卧龙2：凤火连天》官方公开“妖魔概念图”系列第一弹，主角是中国民间传说中的上古妖魔无支祁，官方称其实在太过难缠，以至于上古帝王不得不将其封印。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "吸血鬼幸存者",
-          "count": 1,
-          "summary": "官方宣布2027年2月推出与《泰拉瑞亚》联动的DLC《吸血鬼幸存者：最终更新》，紧接着又公布“最终更新”之后还有三次更新。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "地狱不空",
-          "count": 1,
-          "summary": "独立游戏团队 HellWorkerStudio 开发的像素风模拟审判叙事游戏《地狱不空》今日发布全新预告，并追加多语言支持。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堡垒之夜",
-          "count": 1,
-          "summary": "《堡垒之夜》意大利选手AlbaXna陷入代打争议，在开赛前夕退出奖金10万美元的Girlies Cup女子赛事，该赛事硬性要求选手全程开启摄像头核验身份。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录4",
-          "count": 1,
-          "summary": "《女神异闻录4 Revival》官方公布「服装展示Vol.1」宣传片，向玩家展示调查小队多款风格各异的换装，呈现角色换上新衣之后不一样的战斗氛围。",
+          "summary": "《剑星：血雨》女角伊薇1/4比例GK雕像开启预订，全球限量168体，预计2027年第三季度出货。",
           "summary_source": "llm"
         }
       ]
@@ -110,99 +110,99 @@
       "article_count": 94,
       "game_count": 63,
       "untagged_count": 20,
-      "digest": "12月15日 游侠网 共 94 条新闻，涉及 63 款游戏。报道最集中的是《巫师4》（5 条）、《神界》（3 条）、《仁王3》（2 条）。另有 20 条未指向具体游戏的行业或平台资讯。另外还有《双人成行2》（2 条）、《方舟：生存飞升》（2 条）、《最终幻想7：启示》（2 条）也有报道。",
-      "digest_source": "rules",
+      "digest": "今日游戏资讯聚焦多款重磅新作与DLC，CDPR新作《巫师4》因取消俄语配音引发争议，Lady Gaga确认参演并透露项目保密程度极高；拉瑞安新作《神界》公布首段实机演示，观众可决定玩法；《方舟：生存飞升》推出新DLC并开启本体限时免费；《最终幻想7：启示》公布250GB容量需求；《仁王3》最终DLC上线，难度极高；Hazelight新作《双人成行2》公布角色配音人选。",
+      "digest_source": "llm",
       "input_hash": "f63165deae33f1b8",
       "game_digests": [
         {
           "name": "巫师4",
           "count": 5,
-          "summary": "LadyGaga畅谈《巫师4》幕后 导演曝知情者不到百人；《巫师4》“第二次天球交汇”将影响玩法与政治格局；CDPR取消《巫师4》俄语配音！俄玩家怒批\"这是歧视\"（当天共 5 条）",
-          "summary_source": "rules"
+          "summary": "Lady Gaga确认参演并透露项目极度保密，知情者不足百人，CDPR取消俄语配音引发俄玩家不满。",
+          "summary_source": "llm"
         },
         {
           "name": "神界",
           "count": 3,
-          "summary": "拉瑞安新作《神界》将让观众决定玩法！比博德3更自由；《神界》官宣！将在PAX East带来90分钟纯实机演示；一眼沦陷！《神界》神秘角色刚露面 玩家:想谈恋爱了。",
-          "summary_source": "rules"
+          "summary": "拉瑞安新作《神界》首段实机演示将于2027年4月22日亮相，现场观众可投票决定玩法，并公布神秘角色引发玩家热议。",
+          "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 2,
-          "summary": "《仁王3》DLC提前推出原因曝光 通关竟比四周目还难；《仁王3》最终DLC武技详情 16种武器全员追加新招式。",
-          "summary_source": "rules"
+          "summary": "最终DLC“天草大乱”上线，追加100层“修罗战场”挑战，制作人称难度高于第四周目，制作人柴田刚平表示是强行要求年内发售。",
+          "summary_source": "llm"
         },
         {
           "name": "双人成行2",
           "count": 2,
-          "summary": "《双人成行2》青春期女儿演员是她！明媚张扬的大美女；《双人成行2》片场照公布：制作人与男女主演员叠罗汉。",
-          "summary_source": "rules"
+          "summary": "Hazelight工作室公布罗丝的配音人选为英国演员阿米莉娅·盖辛，并发布制作人与男女主演员叠罗汉的片场照。",
+          "summary_source": "llm"
         },
         {
           "name": "方舟：生存飞升",
           "count": 2,
-          "summary": "《方舟：生存飞升》“龙之国度”DLC完整上线，骑乘神话巨龙遨游苍穹；《方舟：生存飞升》龙之托邦DLC上线 本体限时免费玩。",
-          "summary_source": "rules"
+          "summary": "“龙之国度”DLC完整上线，含五大区域与神话巨龙，同时“龙之托邦”DLC上线，本体开启限时免费。",
+          "summary_source": "llm"
         },
         {
           "name": "最终幻想7：启示",
           "count": 2,
-          "summary": "硬盘杀手！《最终幻想7：启示》容量250GB引玩家吐槽；《最终幻想7：启示》大量高清截图公开：蒂法猛猛出拳。",
-          "summary_source": "rules"
+          "summary": "PC版公布250GB存储空间需求引发玩家吐槽，GA 2026颁奖典礼公布第四支预告片及高清截图。",
+          "summary_source": "llm"
         },
         {
           "name": "维罗妮卡RE",
           "count": 2,
-          "summary": "《维罗妮卡RE》地图或超生化9！洛克福特岛改半开放；前克莱尔配音批评《维罗妮卡RE》新配音：没一点锋芒。",
-          "summary_source": "rules"
+          "summary": "爆料称重制版将改为半开放式探索，洛克福特岛规模或超《生化危机：安魂曲》，前克莱尔配音演员批评新版演绎缺乏锋芒。",
+          "summary_source": "llm"
         },
         {
           "name": "007 初露锋芒",
           "count": 1,
-          "summary": "《007 初露锋芒》登陆亚马逊云游戏 Prime会员免费玩。",
-          "summary_source": "rules"
+          "summary": "《007：初露锋芒》登陆亚马逊云游戏平台，Prime会员无需下载即可免费游玩。",
+          "summary_source": "llm"
         },
         {
           "name": "Aftershock",
           "count": 1,
-          "summary": "疯狂拆楼 爽到极点！AI生成游戏《Aftershock》爆火。",
-          "summary_source": "rules"
+          "summary": "开发者利用AI辅助编程开发浏览器游戏《Aftershock》，支持大规模环境破坏，玩家可使用火箭筒攻击城市。",
+          "summary_source": "llm"
         },
         {
           "name": "FF7：启示",
           "count": 1,
-          "summary": "《FF7:启示》存档福利公布！无存档通关主线也可解锁。",
-          "summary_source": "rules"
+          "summary": "公布存档福利，拥有前作存档可领取奖励，Switch2版将于2027年4月8日推出。",
+          "summary_source": "llm"
         },
         {
           "name": "P4格斗版",
           "count": 1,
-          "summary": "游侠早报：巫师4不做无缝大地图！《P4格斗版》遭破解。",
-          "summary_source": "rules"
+          "summary": "《P4格斗版》遭破解，同时报道《巫师4》不做无缝大地图。",
+          "summary_source": "llm"
         },
         {
           "name": "Roblox",
           "count": 1,
-          "summary": "《Roblox》免费游戏强制插广告！且开发者无权关闭？。",
-          "summary_source": "rules"
+          "summary": "宣布向移动端免费游戏用户推送贴片广告，付费游戏及订阅用户不受影响。",
+          "summary_source": "llm"
         },
         {
           "name": "世界之战：西伯利亚",
           "count": 1,
-          "summary": "火星人入侵！《世界之战：西伯利亚》剧情预告曝光。",
-          "summary_source": "rules"
+          "summary": "发布剧情预告，讲述1896年架空俄罗斯帝国遭火星人入侵，主角乘火车向东逃亡的故事。",
+          "summary_source": "llm"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "解包挖出关键词!《丝之歌》新DLC或是钢铁之城与刺客。",
-          "summary_source": "rules"
+          "summary": "解包挖出新线索，暗示首个免费大型DLC可能与“钢铁之城”与“刺客”有关。",
+          "summary_source": "llm"
         },
         {
           "name": "仁王3完全版",
           "count": 1,
-          "summary": "《仁王3完全版》将于明年1月发售！首次登陆Xbox平台。",
-          "summary_source": "rules"
+          "summary": "将于2027年1月28日发售，首次登陆Xbox平台，收官DLC《天草之乱》已于12月先行上线。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -909,107 +909,6 @@
           "name": "人间地狱：越南",
           "count": 1,
           "summary": "《人间地狱：越南》2.0版本更新上线，带来新枪械、新地图与天气机制。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "article_count": 87,
-      "game_count": 58,
-      "untagged_count": 26,
-      "digest": "Epic Games正式发布《堡垒之夜 无限》第一赛季，新增“无限跑”玩法与100人第一人称零建造模式，但大量玩家因AI美术瑕疵发起抵制。任天堂修补《时之笛》重制版漏洞并修复速通Bug，原版游戏亦重回M站榜首。拉瑞安工作室发布《神界》预热视频并预告将于TGA公布新内容。此外，《上古卷轴6》邀请患癌玩家试玩，山内一典确认《GT7》新作开发中，Halo工作室推出《原神》手办。",
-      "digest_source": "llm",
-      "input_hash": "46f923bfd021ba75",
-      "game_digests": [
-        {
-          "name": "堡垒之夜",
-          "count": 2,
-          "summary": "Epic Games正式发布《堡垒之夜 无限》第一赛季，新增“无限跑”玩法与100人第一人称零建造模式，但大量玩家因AI美术瑕疵发起抵制。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "时之笛",
-          "count": 2,
-          "summary": "任天堂修补《时之笛》重制版漏洞并修复速通Bug，原版游戏亦重回M站榜首。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 2,
-          "summary": "拉瑞安工作室发布《神界》预热视频并预告将于TGA公布新内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FF7重生",
-          "count": 1,
-          "summary": "有Mod作者正在制作路径追踪Mod，利用NVIDIA光线重建技术，让赤红十三发光的尾巴真实照亮整个房间。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GT7",
-          "count": 1,
-          "summary": "山内一典确认《GT赛车7》新作开发中，并表示针对全新挑战的开发正在推进。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA6",
-          "count": 1,
-          "summary": "有人专门制作了一个网站来收集《GTA6》PC移植版的制作进度，但在这个主要工作内容就是盗版的网站上，竟然出现了正版游戏的售卖链接。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 1,
-          "summary": "小岛秀夫介绍恐怖游戏OD，恐怖感来自未知，设有供胆小玩家使用的机制。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Perfect Hosts",
-          "count": 1,
-          "summary": "波兰独立游戏工作室 Bambaa 正式公开剧情驱动的第三人称动作游戏《完美宿主》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "B社邀请患癌老滚粉丝提前试玩上古卷轴6，为他圆梦。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丧尸围城4",
-          "count": 1,
-          "summary": "《丧尸围城4》在Steam国区迎来新史低，仅需29.60元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "《仁王3》官方公布了DLC2“天草大乱”的核心终局内容“修罗的战场”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑奇侠传四RE",
-          "count": 1,
-          "summary": "一组《仙剑奇侠传四》女主角柳梦璃的COS照片在漫展现场引发关注。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光与影：33号远征队",
-          "count": 1,
-          "summary": "《光与影：33号远征队》获奖后卖爆，单日冲上10万份。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "光环联合创始人马库斯・莱托公开发声，愿意协助Methodical Games开发光环新作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原神",
-          "count": 1,
-          "summary": "Halo Studio正式推出《原神》「月之少女」系列第二弹——愚人众执行官「女士」月之少女形象：哥伦比亚·希珀塞莱尼娅 GK雕像。",
           "summary_source": "llm"
         }
       ]

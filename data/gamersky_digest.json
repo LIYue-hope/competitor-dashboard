@@ -1,106 +1,171 @@
 {
-  "generated_at": "2026-12-16T10:10:16.208687+00:00",
+  "generated_at": "2026-12-17T02:24:16.075069+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-16",
-      "article_count": 94,
-      "game_count": 44,
-      "untagged_count": 37,
-      "digest": "2026年12月16日，游民星空当日新闻总数94条，涉及游戏44款，整体呈现多款游戏动态与热点信息。当天围绕游戏发售、更新、平台开发、玩家争议及销量表现等方向展开，涉及《给他爱6》《巫师4》《如龙》《影之刃》《GT》《GTA4重制》《GTA6》《丝之歌》《仁王3》等游戏，内容覆盖发售、玩法变化、平台适配、优化更新、玩家反馈及社区诉求等维度。",
+      "date": "2026-12-17",
+      "article_count": 18,
+      "game_count": 9,
+      "untagged_count": 8,
+      "digest": "当日游民星空相关新闻共18条，涉及9款游戏，整体呈现各品类游戏动态多样，既有《影之刃零》的官方致谢与挑战进展，也涉及《OD》的开发阶段调整、多款新作与游戏进展，还有《底特律：变人》销量突破、国产游戏上线及速通纪录诞生的相关内容，整体内容覆盖丰富，游戏动态较为分散。",
       "digest_source": "llm",
-      "input_hash": "21601906bf78b954",
+      "input_hash": "aa0c875f6600c9f5",
+      "game_digests": [
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "《影之刃零》获知名外媒年度最佳！官方致谢:无比荣幸 —— 《影之刃零》获知名外媒年度最佳！官方转发致谢：无比荣幸",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OD",
+          "count": 1,
+          "summary": "小岛新作《OD》开发进入新阶段！加入喜剧元素 —— 小岛秀夫在接受日媒《anan》采访时透露，心理恐怖游戏《OD》将融入喜剧元素，让玩家在紧张与放松之间切换。他希望连日常的敲门声都能让玩家吓一跳。团队正在打磨现有内容，为进入第二阶段开发做准备。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光与影：33号远征队",
+          "count": 1,
+          "summary": "曝TGA年度最佳《光与影：33号远征队》新作来了？代号午夜 红月暗藏彩蛋 —— 玩家在《光与影：33号远征队》音乐会预告片中发现了人脸红月画面，并在官网找到文件名含“Midnight”的视频，猜测Sandfall Interactive正在为代号“午夜”的新作预热。目前官方尚未证实这些线索与新作有关。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "古墓丽影",
+          "count": 1,
+          "summary": "《古墓丽影》新作劳拉性感新衣！圆润翘臀身材劲爆 —— 水晶动力工作室公布了《古墓丽影：亚特兰蒂斯遗迹》最新概念图，展示劳拉在现代剧情线中的日常装扮。玩家将操控劳拉探索克劳馥庄园、解谜并抵御雇佣兵的袭击。现代剧情线中的劳拉还将出现在《古墓丽影：催化剂》中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "塞尔达传说",
+          "count": 1,
+          "summary": "曝任天堂还有一场发布会！专为《塞尔达传说》 —— 据任天堂媒体Universo Nintendo记者Necrolipe的消息，针对网传《塞尔达传说》真人电影预告将在电影放映会上公布的消息提出不同看法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "底特律",
+          "count": 1,
+          "summary": "《底特律》销量破2000万！PS5仍30帧 团队新作暴死 —— Quantic Dream宣布，《底特律：变人》全球累计销量突破2000万份。这款发售已有8年多的互动叙事冒险游戏，在不到一年的时间里又卖出了500万份。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异人之下",
+          "count": 1,
+          "summary": "腾讯《异人之下》开服！彭于晏代言 四大平台数据互通 —— 腾讯《异人之下》新游开服！彭于晏代言 四大平台数据互通",
+          "summary_source": "llm"
+        },
+        {
+          "name": "白银之城",
+          "count": 1,
+          "summary": "国产《白银之城》M站玩家评分7.4！下载破1100万 —— 免费RPG《白银之城》上线约24小时，PS5、PC及移动端累计下载量突破1100万次。为庆祝这一里程碑，开发商Elementa将向全体玩家免费发放30抽奖励。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "给他爱6",
+          "count": 1,
+          "summary": "《给他爱6》首个速通纪录诞生！21小时打完主线 —— 玩家English_Ben用时21小时38分14秒打通《给他爱6》主线，登顶Any%速通排行榜，成为首位在24小时内通关并获得认证的玩家。为节省时间，他跳过了大量非必要任务，选择了能省去一段长途车程和过场动画的结局。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "article_count": 122,
+      "game_count": 53,
+      "untagged_count": 44,
+      "digest": "今日游戏资讯聚焦于《给他爱6》的硬件极限挑战与PS5版打折，以及《巫师4》愿望单破200万与希里登顶Steam。此外，《仁王3》开启新周目与最终DLC，《如龙》系列女性玩家占比近四成且开启史低特惠，《影之刃零》获外媒年度最佳并开放PS5试玩，R星则上架了《给他爱6》主题曲并展示了iPhone 18 Pro上的运行帧率。",
+      "digest_source": "llm",
+      "input_hash": "7a7ac50740bf86bc",
       "game_digests": [
         {
           "name": "给他爱6",
-          "count": 7,
-          "summary": "“情侣”被传生子事件引发争议，海外博主称该内容为假，同时Epic高管提出AI可短时间内制作《给他爱6》级别游戏，另有《给他爱6》玩家遭遇NPC袭击自卫反遭追捕，民间PC版性能提升突破PS5极限。",
+          "count": 12,
+          "summary": "菲律宾玩家使用2014年服务器平台运行《给他爱6》，开启帧生成后帧率最高达61 FPS。PS5版《给他爱6》迎来发售以来首次打折，美国零售商Woot将标准版数字兑换码降至69.99美元。部分Xbox Series X|S玩家反映终极版独占内容在快速恢复后消失，R星和微软尚未证实该问题。",
           "summary_source": "llm"
         },
         {
           "name": "巫师4",
-          "count": 5,
-          "summary": "官方确认希里青草试炼为重头剧情，希里人气爆棚登顶Steam愿望单，新预告未见Switch 2，CDPR确认是否登陆Switch 2为时过早，游戏预计2028年发售。",
+          "count": 7,
+          "summary": "CDPR官方发文确认《巫师4》愿望单突破200万。叙事总监菲利普·韦伯透露游戏将衔接《巫师3》所有三个结局，希里是唯一可操控主角，杰洛特也将登场。CDPR首席财务官表示目前确认《巫师4》是否登陆Switch 2还为时过早。据SteamDB数据，《巫师4》登顶Steam愿望单活跃度排行。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仁王3",
+          "count": 3,
+          "summary": "《仁王3》3.00.01版本更新登陆PS5和Steam，新增三周目、四周目、神宝装备及终局玩法“修罗的战场”。最终DLC《Bloody Insurrection》获Wccftech 8.5分好评，但主线剧情不足两小时。第二弹DLC《天草大乱》将于12月17日登陆PS5和Steam，为所有武器种类追加新武技。",
           "summary_source": "llm"
         },
         {
           "name": "如龙",
           "count": 3,
-          "summary": "制作总指挥透露团队设定主角与黑道断绝关系、避免黑道化，女性玩家占比逼近四成且线下参与者约九成女性，系列超史低折上折5折，明确《如龙7》改用回合制配合新主角特点。",
+          "summary": "《如龙》系列制作总指挥横山昌义透露，过去20年他一直在给角色寻找“动手打人的理由”。如龙工作室负责人透露系列女性玩家占比已从初代约1%增至近四成。游民商城开启《如龙：极》与《如龙：极2》限时特惠，给到超史低折上折5折优惠，活动持续至12月17日23点59分。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 3,
+          "summary": "PCGamesN编辑团队投票选出灵游坊开发的《影之刃零》为2026年度最佳游戏。索尼官方发文宣布向PS Plus高级会员开放3小时完整游戏试玩，港服三档会员可下载体验。游戏“少主”又更新了，丽江古城妆造受到关注。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA6",
+          "count": 2,
+          "summary": "R星将《给他爱6》中说唱组合Real Dimez的歌曲《F*** These Hoes》上架Apple Music，男主角杰森·杜瓦尔获署名“创意总监”和“作词人”。开发者威尔·浮士德借助Madeira在iPhone 18 Pro上运行非官方版本的《GTA6》，演示中游戏帧率从早期的1至5帧提升至6至8帧。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃",
           "count": 2,
-          "summary": "《影之刃零》虚空脸模黑钟馗女鬼被吓飞，知名外媒选《影之刃零》为2026年度最佳游戏，并提名《GTA6》《Deadlock》。",
+          "summary": "PCGamesN编辑团队投票选出灵游坊开发的《影之刃零》为2026年度最佳游戏，编辑Tom Hopkins尤其欣赏本作的探索玩法和关卡设计。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007",
+          "count": 1,
+          "summary": "IO Interactive推送1.4.1版本热修复补丁，修复了00难度下的招架异常、服装解锁状态显示错误及部分挑战任务问题，并为PS5版追加乌克兰语字幕及界面支持。",
           "summary_source": "llm"
         },
         {
           "name": "GT",
           "count": 1,
-          "summary": "PS5独占《GT》举办女子赛事，为职业女车手提供参赛机会，推动女性参与职业赛车运动。",
+          "summary": "PS5独占《GT》世界系列赛东京总决赛期间，官方举办了系列首场仅限女性参加的表演赛GT女子杯，制作人山内一典希望借此引起外界对女性在职业赛车运动中缺乏参赛机会的关注。",
           "summary_source": "llm"
         },
         {
           "name": "GTA4重制",
           "count": 1,
-          "summary": "自由城彩蛋在《GTA6》货轮曝光，对应《GTA4》发售20周年纪念日，推测R星可能推出20周年复刻版但尚未正式公布。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA6",
-          "count": 1,
-          "summary": "iPhone 18 Pro运行《GTA6》帧率提升至6至8帧，系统内存占用约7.7GB。",
+          "summary": "有玩家在《GTA6》的一艘货轮上发现了《GTA4》的地图、自由城字样和数字“290428”，按日、月、年解读对应《GTA4》发售20周年纪念日，据此推测R星可能推出20周年复刻版。",
           "summary_source": "llm"
         },
         {
           "name": "GTA：罪恶都市传奇",
           "count": 1,
-          "summary": "民间PC发布非官方20周年纪念版，支持PC原生运行及键鼠操作，恢复原版轮滑行人、载具、角色对话及警用通讯内容。",
+          "summary": "民间开发团队White Trash Games发布《GTA：罪恶都市传奇》非官方20周年纪念版，支持PC原生运行及键鼠操作，无需模拟器，并恢复了原版未采用的轮滑行人等内容。",
           "summary_source": "llm"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "《空洞骑士：丝之歌》1.1.33404版本更新，修复数十项Boss战、敌人行为、水下探索及机制BUG，调整游戏平衡性。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "第二弹DLC“天草大乱”12月17日登陆PS5和Steam，追加新武技，通关三周目的玩家可解锁四周目及最高稀有度“神宝”装备。",
+          "summary": "《空洞骑士：丝之歌》迎来1.1.33404版本更新，Team Cherry修复了数十项涉及Boss战、敌人行为、水下探索及游戏机制的BUG，并对游戏平衡性进行了小幅调整。",
           "summary_source": "llm"
         },
         {
           "name": "剑星完全版",
           "count": 1,
-          "summary": "Switch 2版《剑星：完整版》推送1.0.4，新增VRR支持，改善头发渲染效果并修复游戏崩溃问题。",
+          "summary": "Switch 2版《剑星：完整版》推送1.0.4版本更新，玩家可分别设置电视模式和掌机模式的画面选项，电视模式新增VRR支持，并修复了可能导致游戏崩溃的问题。",
           "summary_source": "llm"
         },
         {
           "name": "剑星完整版",
           "count": 1,
-          "summary": "Switch 2版1.0.4更新改善伊芙移动马尾辫闪烁问题，新增画面模式选项，电视模式加入VRR支持。",
+          "summary": "《星刃》Switch 2版1.0.4更新改善了伊芙移动时马尾辫闪烁的问题，新增画面模式选项，并为电视模式加入VRR支持。",
           "summary_source": "llm"
         },
         {
           "name": "勇者斗恶龙",
           "count": 1,
-          "summary": "新作凭借内容、回合制战斗和经典角色成长系统收获日本封测玩家好评。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录4",
-          "count": 1,
-          "summary": "重制版新预告“换装篇第一弹”展示队伍可替换服装，将于2027年2月18日登陆PS5、Xbox Series X|S及PC平台，Switch 2版同年5月20日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "寄生前夜",
-          "count": 1,
-          "summary": "SE官方重提《寄生前夜2》发售纪念，海外玩家集中请愿希望SE重制或高清移植《寄生前夜》系列。",
+          "summary": "《勇者斗恶龙》手游新作凭借丰富的内容、回合制战斗和经典角色成长系统，收获日本封测玩家好评。",
           "summary_source": "llm"
         }
       ]
@@ -110,99 +175,99 @@
       "article_count": 137,
       "game_count": 62,
       "untagged_count": 48,
-      "digest": "12月15日 游民星空 共 137 条新闻，涉及 62 款游戏。报道最集中的是《给他爱6》（10 条）、《巫师4》（6 条）、《白银之城》（3 条）。另有 48 条未指向具体游戏的行业或平台资讯。另外还有《神界》（3 条）、《仁王3》（2 条）、《卫青传》（2 条）也有报道。",
-      "digest_source": "rules",
+      "digest": "今日游戏资讯聚焦于《给他爱6》的删减载具、万代CEO对R星营销的赞赏以及《巫师4》的中配确认与Lady Gaga选角争议；同时《白银之城》热度飙升，国产游戏《卫青传》与《影之刃零》Steam页面及央视亮相引发关注，此外《仁王3》DLC、《堕落之主2》重视中国玩家、《真三国无双：起源》登陆PS Plus等动态也占据重要篇幅。",
+      "digest_source": "llm",
       "input_hash": "411794adb1bc1842",
       "game_digests": [
         {
           "name": "给他爱6",
           "count": 10,
-          "summary": "曝《给他爱6》删减约百款载具！R星大刀太狠了；万代要学《给他爱6》！女CEO放话：R星营销值得学习；《给他爱6》玩梗自黑！露西亚亲口调侃5代最烂任务（当天共 10 条）",
-          "summary_source": "rules"
+          "summary": "露西亚亲口调侃5代最烂任务，游戏玩梗自黑。",
+          "summary_source": "llm"
         },
         {
           "name": "巫师4",
           "count": 6,
-          "summary": "《巫师4》中配确认！《给他爱6》等大作何时才能跟进；游民采访《巫师4》总监：希里如何成为真正的猎魔人；Lady Gaga演《巫师4》粉丝内讧吵疯！直呼太出戏（当天共 6 条）",
-          "summary_source": "rules"
+          "summary": "CDPR联席首席执行官Michał Nowakowski表示从《巫师3：狂猎》到《巫师4》会是一次巨大的飞跃，其程度将和《给他爱6》从5到6一样。",
+          "summary_source": "llm"
         },
         {
           "name": "白银之城",
           "count": 3,
-          "summary": "《白银之城》全球热度超高！PS5版多地前二 老外爱玩；《白银之城》最轮椅角色爆火！大长腿御姐太顶了；《白银之城》主题曲MV公开！甜妹献唱 人美歌好听。",
-          "summary_source": "rules"
+          "summary": "《白银之城》公测主题曲MV公开，甜妹献唱。",
+          "summary_source": "llm"
         },
         {
           "name": "神界",
           "count": 3,
-          "summary": "TGA杰夫官宣：全球直播《神界》90分钟实机演示！；90分钟未剪辑！《神界》明年首秀 体量、战斗全曝光；《神界》90分钟实机定档！官方保证绝不出问题。",
-          "summary_source": "rules"
+          "summary": "拉瑞安工作室确认本作将回到Rivellon的黑暗奇幻世界，游戏总监斯温·芬克表示演示将全程不剪辑，关键选择由现场观众决定。",
+          "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 2,
-          "summary": "《仁王3》最终DLC官方新片：新增大量宝可梦|忍术|阴阳术；《仁王3》DLC新增终局内容非常难！两天后就要来了。",
-          "summary_source": "rules"
+          "summary": "《仁王3》最终DLC将于12月17日推出，包含超过10小时的剧情和100层终局挑战，开发团队估算每层约需45至60分钟。",
+          "summary_source": "llm"
         },
         {
           "name": "卫青传",
           "count": 2,
-          "summary": "《卫青传》Steam页面上线！21种结局 改变大汉天命；国产RPG《卫青传》首曝实机：朝堂权衡、江湖白刃。",
-          "summary_source": "rules"
+          "summary": "国产RPG《卫青传》今日曝光了朝堂权衡、江湖白刃的实机演示视频。",
+          "summary_source": "llm"
         },
         {
           "name": "堕落之主2",
           "count": 2,
-          "summary": "大尺度类魂新游《堕落之主2》PS5港服预购降价了！听中国玩家的劝；重视中国玩家！《堕落之主2》对玩家的态度堪称典范。",
-          "summary_source": "rules"
+          "summary": "开发商CI Games通过持续倾听玩家意见、改善游戏体验以及重视社区交流，逐渐赢得了玩家信任，被视为3A级游戏开发商与玩家沟通的典范。",
+          "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "《影之刃零》\"经典\"上央视了！玩家一听DNA就动了；黑人老外当面狂吹《影之刃零》！梁其伟听完都害羞了。",
-          "summary_source": "rules"
+          "summary": "黑人老外当面狂吹《影之刃零》，制作人梁其伟听完都害羞了。",
+          "summary_source": "llm"
         },
         {
           "name": "战神：劳菲",
           "count": 2,
-          "summary": "《战神劳菲》最新爆料！无缝大世界 下部主角是奎爷；《战神：劳菲》新情报汇总！植物魔法 新武器蛇弓。",
-          "summary_source": "rules"
+          "summary": "《战神：劳菲》新情报汇总，包含植物魔法与新武器蛇弓。",
+          "summary_source": "llm"
         },
         {
           "name": "无限大",
           "count": 2,
-          "summary": "网易《无限大》火爆了！PS5全球愿望单排第二；网易《无限大》登顶PS5预购榜首！日本玩家爱疯了。",
-          "summary_source": "rules"
+          "summary": "网易《无限大》登顶PS5预购榜首，日本玩家爱疯了。",
+          "summary_source": "llm"
         },
         {
           "name": "生化",
           "count": 2,
-          "summary": "《生化》克莱尔老配音发文暗讽新版！引发强烈不满；《生化》两款重制版爆料！维罗妮卡地图规模超生化9。",
-          "summary_source": "rules"
+          "summary": "外媒爆料《生化危机》两款重制版，维罗妮卡地图规模将超过《生化危机9》。",
+          "summary_source": "llm"
         },
         {
           "name": "真三国无双：起源",
           "count": 2,
-          "summary": "《真三国无双：起源》中文版终于进PS会员！冤枉索尼了；《真三国无双：起源》进PS会员却没中文！玩家懵了。",
-          "summary_source": "rules"
+          "summary": "游戏刚入库的瞬间，不少玩家发现初期上架的版本仅包含日语、韩语与英语三种语言，简体中文、繁体中文选项并未收录其中。",
+          "summary_source": "llm"
         },
         {
           "name": "装甲核心：囚徒守夜",
           "count": 2,
-          "summary": "FS社《装甲核心：囚徒守夜》单机体验官方保障！体量更大更密集；FS社《装甲核心：囚徒守夜》最全信息汇总！体量巨大 高难战斗。",
-          "summary_source": "rules"
+          "summary": "海外游戏博主KAMI汇总了FromSoftware新作《装甲核心：囚徒守夜》的最新采访内容与截图信息，确认体量巨大且高难战斗。",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "无需黑屏！《上古卷轴6》或实现无缝场景切换。",
-          "summary_source": "rules"
+          "summary": "Tech4Gamers报道《上古卷轴6》采用的Creation Engine 3引擎有望让场景切换更加流畅，并改进画面渲染、着色器和AI。",
+          "summary_source": "llm"
         },
         {
           "name": "丝之歌",
           "count": 1,
-          "summary": "《丝之歌》下一个DLC疑似曝光！钢铁之城与刺客。",
-          "summary_source": "rules"
+          "summary": "外网玩家在挖掘《空洞骑士：丝之歌》的本地化项目设置时，发现了一个名为“STEEL”的神秘字段。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -909,107 +974,6 @@
           "name": "博德3",
           "count": 1,
           "summary": "拉瑞安表示新《神界》将强化选择与后果的联系，工作室称其分支设计会让《博德之门3》显得更线性。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "article_count": 122,
-      "game_count": 42,
-      "untagged_count": 52,
-      "digest": "今日游戏资讯聚焦于《GTA6》的移植测试与评分争议，以及《进击的巨人3》的破解风波。此外，《影之刃零》续作确认与《最终幻想17》的TGA传闻也引发关注，多款经典游戏如《鬼武者》与《仙剑4》重制版亦有新动态。",
-      "digest_source": "llm",
-      "input_hash": "461dc995bbd4a204",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 20,
-          "summary": "媒体给《GTA6》打出8分评测被强行篡改成10分，主编公开抗议引发热议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 5,
-          "summary": "玩家攻克了游戏中最难的无伤Boss白山派高手乌冷霜，全网唯一最强近战搏杀。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "进击的巨人3",
-          "count": 3,
-          "summary": "官方公开了游戏片头动画的开头部分片段。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最终幻想17",
-          "count": 2,
-          "summary": "网络流传该作将在TGA 2026亮相，并拥有女性主角和全新战斗系统，Square Enix尚未正式公布。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "火焰纹章：万缕千丝",
-          "count": 2,
-          "summary": "IGN满分作品将于12月16日登陆Nintendo Switch 2，推出免费更新及第二弹扩展通行证“神明援助”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "鬼武者",
-          "count": 2,
-          "summary": "拼多多百亿补贴上架《鬼武者：剑之道》港版铁盒豪华版，叠加优惠券后价格低至256元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GT赛车",
-          "count": 1,
-          "summary": "14岁日本卡丁车选手岛津舞央首次参加大型电竞赛事，拿下《GT赛车》女子杯冠军。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "一名玩家试玩早期版本约1小时40分钟，认可开发团队，但游戏玩法、发售时间和更多官方信息仍未公开。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "DLC第二弹“天草大乱”将于2026年12月17日正式发售，登陆PlayStation 5与Steam平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑4重制",
-          "count": 1,
-          "summary": "官方发布宣传片，展示了最高560元的实体版礼盒内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑4：重制版",
-          "count": 1,
-          "summary": "一组柳梦璃COS照片引发关注，COSER身穿紫色薄纱披肩还原角色造型。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑奇侠传4：重制版",
-          "count": 1,
-          "summary": "《仙剑奇侠传4：重制版》女主柳梦璃COS！紫色薄纱老“肩”巨滑。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "Xbox和动视让Methodical Games负责《光环》系列后续开发，创始人马库斯·莱赫托表示愿意协助，但双方尚未公布合作安排。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "凡人修仙传",
-          "count": 1,
-          "summary": "万维猫动画宣布推出VR空间体验作品《凡人修仙传：初叩仙门》，由原力数字科技与万维猫联合打造。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说：时之笛 重制版",
-          "count": 1,
-          "summary": "任天堂发布全新宣传视频，展示了该作在Nintendo Switch 2上的面貌。",
           "summary_source": "llm"
         }
       ]

@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-16T10:11:42.163715+00:00",
+  "generated_at": "2026-12-17T02:26:33.663505+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-17",
+      "article_count": 4,
+      "game_count": 1,
+      "untagged_count": 3,
+      "digest": "12月17日游戏行业资讯共4条，其中3条未指向具体游戏，1条聚焦《白银之城》。《白银之城》于12月14日公测，初期引发争议，随后凭借全球多地亮眼榜单成绩及因地制宜的发行布局获国际认可，目前已回本，后续表现取决于长期运营。",
+      "digest_source": "llm",
+      "input_hash": "ff8ca265106c8b76",
+      "game_digests": [
+        {
+          "name": "白银之城",
+          "count": 1,
+          "summary": "12月14日公测，初期引发争议，随后凭全球多地亮眼榜单成绩、因地制宜的发行布局获国际认可，目前已回本，后续表现取决于长期运营。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "article_count": 9,
@@ -246,59 +263,6 @@
           "count": 1,
           "summary": "末日西部题材类魂FPS《末世神枪》现已登陆PC、PlayStation 5与Xbox Series X|S，支持单人或双人合作。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "article_count": 11,
-      "game_count": 7,
-      "untagged_count": 4,
-      "digest": "2026年12月7日，当天游资网发布11条新闻，涉及游戏7款，整体呈现产业布局调整、新游开发动向与产品内容更新等多元态势，涵盖多家游戏厂商的策略动作、作品动态及内容设定等内容，部分游戏伴随开发调整、新作发布与热度表现，整体产业动态较为多元。",
-      "digest_source": "llm",
-      "input_hash": "e7abc0dc0edf8b92",
-      "game_digests": [
-        {
-          "name": "Slotbound",
-          "count": 1,
-          "summary": "一周狂卖20万份，零游戏行业经验的退伍军人利用AI做出《Slotbound》。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "动视为《光环》单独成立全新工作室。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "博德之门",
-          "count": 1,
-          "summary": "《博德之门》设计总监：做游戏做到精疲力尽，我甚至开始讨厌同行。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "幸运星计划",
-          "count": 1,
-          "summary": "星座组词+靶心塔防！《幸运星计划》的召唤融合有点东西。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "无限暖暖",
-          "count": 1,
-          "summary": "《无限暖暖》3.0幕后： “搬砖工们”的艺术之都建设记。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "绿意新生",
-          "count": 1,
-          "summary": "拥抱万物生灵！治愈模拟游戏《绿意新生》12月7日发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "雷曼：传奇再叙",
-          "count": 1,
-          "summary": "篝火专访《雷曼：传奇再叙》制作总监：绝不仅仅是视觉重制。",
-          "summary_source": "rules"
         }
       ]
     }

@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-16T10:10:52.153653+00:00",
+  "generated_at": "2026-12-17T02:25:45.189897+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-17",
+      "article_count": 5,
+      "game_count": 1,
+      "untagged_count": 4,
+      "digest": "当日GameLook共发布5条新闻，其中5条内容涉及1款游戏，整体围绕游戏动态展开，涵盖游戏停服、厂商AI探索进展等具体信息，部分报道聚焦游戏相关事件，整体信息围绕游戏动态呈现，内容侧重于游戏实际动态与相关报道。",
+      "digest_source": "llm",
+      "input_hash": "a2c1aa5c858e3c82",
+      "game_digests": [
+        {
+          "name": "星之低语",
+          "count": 1,
+          "summary": "蔡浩宇首款AI游戏《星之低语》停服，但米哈游的AI探索并未停下。",
+          "summary_source": "rules"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "article_count": 7,
@@ -203,47 +220,6 @@
           "name": "Lost Bitcoin",
           "count": 1,
           "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架Steam，主打在垃圾山翻找U盘的奇葩玩法，上线后Steam在线人数近1.6万。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "article_count": 8,
-      "game_count": 5,
-      "untagged_count": 3,
-      "digest": "2026年12月7日当日共发布8条GameLook新闻，覆盖5款游戏，涉及明日方舟：终末地、星布谷地、洛克王国：世界、流放之路2与烽火十四等，整体围绕年末行业奖项公布、游戏开发动态及玩法深度解读展开，具体报道聚焦多款游戏的推出、测试进展、宣传活动与深挖内容价值。",
-      "digest_source": "llm",
-      "input_hash": "132bb4d051b61cee",
-      "game_digests": [
-        {
-          "name": "明日方舟：终末地",
-          "count": 1,
-          "summary": "年末最大赢家！《明日方舟：终末地》领跑2026年颁奖季，苹果谷歌索尼颁大奖",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星布谷地",
-          "count": 1,
-          "summary": "当“肝度内卷”成为常态，《星布谷地》为何能让玩家心甘情愿“慢下来”？",
-          "summary_source": "llm"
-        },
-        {
-          "name": "洛克王国：世界",
-          "count": 1,
-          "summary": "上线八个月后《洛克王国：世界》怎么样了",
-          "summary_source": "llm"
-        },
-        {
-          "name": "流放之路2",
-          "count": 1,
-          "summary": "彭博社独家专访《流放之路2》工作室：小团队的长期主义",
-          "summary_source": "llm"
-        },
-        {
-          "name": "烽火十四",
-          "count": 1,
-          "summary": "抗日游戏《烽火十四》放出12分钟实机：从平型关到雨花台，玩家热泪盈眶",
           "summary_source": "llm"
         }
       ]
