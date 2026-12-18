@@ -1,22 +1,38 @@
 {
-  "generated_at": "2026-12-17T02:26:33.663505+00:00",
+  "generated_at": "2026-12-18T01:42:44.977629+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-17",
-      "article_count": 4,
-      "game_count": 1,
-      "untagged_count": 3,
-      "digest": "12月17日游戏行业资讯共4条，其中3条未指向具体游戏，1条聚焦《白银之城》。《白银之城》于12月14日公测，初期引发争议，随后凭借全球多地亮眼榜单成绩及因地制宜的发行布局获国际认可，目前已回本，后续表现取决于长期运营。",
+      "date": "2026-12-18",
+      "article_count": 2,
+      "game_count": 0,
+      "untagged_count": 2,
+      "digest": "2026年12月18日游资网当天发布2条新闻，涉及游戏数量为零款，其中2条未指向具体游戏。整体呈现资讯供给相对较少、无直接游戏指向的情况，核心为无具体游戏信息呈现，需结合后续渠道进一步确认相关动态。",
       "digest_source": "llm",
-      "input_hash": "ff8ca265106c8b76",
+      "input_hash": "b09ab6c885beaad7",
+      "game_digests": []
+    },
+    {
+      "date": "2026-12-17",
+      "article_count": 9,
+      "game_count": 2,
+      "untagged_count": 7,
+      "digest": "今日资讯聚焦两款游戏，其中《梦境仙缘》作为靶心与弹球融合的测试产品，采用Q版美术与卡牌养成体系，主打爽感割草玩法；另一款《白银之城》于12月14日公测，虽初期引发争议，但凭借全球多地亮眼榜单成绩及因地制宜的发行布局，目前已实现回本。",
+      "digest_source": "llm",
+      "input_hash": "744c8da018b99dd1",
       "game_digests": [
+        {
+          "name": "梦境仙缘",
+          "count": 1,
+          "summary": "《梦境仙缘》作为靶心与弹球融合的测试产品，采用Q版混搭美术，核心玩法为能量攒满后下滑发射英雄弹球割草，沿用卡牌养成体系，主打爽感并弱化策略，目前尚存英雄特色策略如何体现的顾虑。",
+          "summary_source": "llm"
+        },
         {
           "name": "白银之城",
           "count": 1,
-          "summary": "12月14日公测，初期引发争议，随后凭全球多地亮眼榜单成绩、因地制宜的发行布局获国际认可，目前已回本，后续表现取决于长期运营。",
+          "summary": "《白银之城》于12月14日公测，虽初期引发争议，但凭借全球多地亮眼榜单成绩及因地制宜的发行布局，目前已实现回本，后续表现取决于长期运营。",
           "summary_source": "llm"
         }
       ]
@@ -221,47 +237,6 @@
           "name": "磕磕绊绊圆舞曲",
           "count": 1,
           "summary": "KRAFTON旗下Flyway Games开发的平台动作冒险游戏《磕磕绊绊圆舞曲》已于2026年12月3日登陆多平台，主角为人狗搭档，爱犬可变身助力解谜，获Fami通评测关注。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "article_count": 8,
-      "game_count": 5,
-      "untagged_count": 3,
-      "digest": "12月8日游戏行业资讯聚焦独立游戏与新品发售，Steam平台涌现《Lost Bitcoin》等增量新作，网易《无限大》公布2027年上线计划，末日题材FPS《末世神枪》登陆多平台。",
-      "digest_source": "llm",
-      "input_hash": "d877cbea9324c3d1",
-      "game_digests": [
-        {
-          "name": "Lost Bitcoin",
-          "count": 1,
-          "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架Steam商城，定价28元，Steam在线人数近1.6万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "多人联机",
-          "count": 1,
-          "summary": "报道指出恐怖游戏在联机领域大行其道，提及《面容》《恐鬼症》《后室》等多人恐怖杰作，主打多人情趣。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "挂机增量",
-          "count": 1,
-          "summary": "报道介绍了主打收集废料、升级装备的挂机增量游戏《吸吸吸有限公司》，强调其不盯屏也能赚翻的爽游体验。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "无限大",
-          "count": 1,
-          "summary": "网易《无限大》发布8分钟实机视频，展示双城市与多元玩法，预计2027年1月全球上线，内核为都市轻喜剧。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "末世神枪",
-          "count": 1,
-          "summary": "末日西部题材类魂FPS《末世神枪》现已登陆PC、PlayStation 5与Xbox Series X|S，支持单人或双人合作。",
           "summary_source": "llm"
         }
       ]

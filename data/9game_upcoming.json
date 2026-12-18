@@ -1,37 +1,9 @@
 {
-  "crawled_at": "2026-12-17T02:10:36.427642+00:00",
+  "crawled_at": "2026-12-18T01:21:37.303034+00:00",
   "days": [
     {
-      "date": "2026-12-17",
-      "date_label": "12月17日 今天",
-      "games": [
-        {
-          "game_name": "异人之下",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": "8.1",
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/yirenzhixia2/",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "激乐神秘传奇",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": null,
-          "event_desc": "三职业传奇",
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/jileshenmichuanqi1/",
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-18",
-      "date_label": "12月18日 明天",
+      "date_label": "12月18日 今天",
       "games": [
         {
           "game_name": "泉愈",
@@ -59,7 +31,7 @@
     },
     {
       "date": "2026-12-19",
-      "date_label": "12月19日 后天",
+      "date_label": "12月19日 明天",
       "games": [
         {
           "game_name": "武道仙宗",
@@ -251,6 +223,23 @@
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/xnxsj/",
           "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-12",
+      "date_label": "01月12日",
+      "games": [
+        {
+          "game_name": "梦幻合宠",
+          "categories": [
+            "回合"
+          ],
+          "score": "7.0",
+          "event_desc": "删档测试",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/menghuanhechong1/",
+          "has_afk_grinding_tag": true
         }
       ]
     },

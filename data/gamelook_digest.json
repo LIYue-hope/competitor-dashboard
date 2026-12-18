@@ -1,23 +1,29 @@
 {
-  "generated_at": "2026-12-17T02:25:45.189897+00:00",
+  "generated_at": "2026-12-18T01:40:27.268017+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-17",
-      "article_count": 5,
-      "game_count": 1,
-      "untagged_count": 4,
-      "digest": "当日GameLook共发布5条新闻，其中5条内容涉及1款游戏，整体围绕游戏动态展开，涵盖游戏停服、厂商AI探索进展等具体信息，部分报道聚焦游戏相关事件，整体信息围绕游戏动态呈现，内容侧重于游戏实际动态与相关报道。",
+      "article_count": 7,
+      "game_count": 2,
+      "untagged_count": 5,
+      "digest": "2026-12-17当日 GameLook 共发布 7 条新闻，涉及游戏 2 款，其中原神、星之低语两条具体报道已展开，围绕年末新神推进、玩家对《原神》的长期困扰及 AI 探索进展等内容进行描述，整体呈现游戏市场对年末内容热度与玩法持续关注的情况。",
       "digest_source": "llm",
-      "input_hash": "a2c1aa5c858e3c82",
+      "input_hash": "8447b5106bb255c6",
       "game_digests": [
+        {
+          "name": "原神",
+          "count": 1,
+          "summary": "《原神》7.3版本上线，原本困扰全球旅行者的长期问题得以解决，这场变革标志着其进度推进，全球旅行者有望获得更明确的提瓦特相关进展支持。",
+          "summary_source": "llm"
+        },
         {
           "name": "星之低语",
           "count": 1,
-          "summary": "蔡浩宇首款AI游戏《星之低语》停服，但米哈游的AI探索并未停下。",
-          "summary_source": "rules"
+          "summary": "12月15日，蔡浩宇首款AI游戏《星之低语》在 Steam 上停服，同时米哈游的 AI 探索动作并未停歇，相关玩法与后续进展仍持续推进。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -203,23 +209,6 @@
           "name": "蓝色星原",
           "count": 1,
           "summary": "蛮啾《蓝色星原：旅谣》公测后首波大改，宣布减负、优化与免费时装，首日流水破亿。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "article_count": 8,
-      "game_count": 1,
-      "untagged_count": 7,
-      "digest": "今日行业资讯聚焦于独立游戏领域，GameLook共收录8条新闻，其中7条为行业宏观动态，1条指向具体游戏《Lost Bitcoin》。该作由单人开发者Velto Games发行，主打“在垃圾山翻找U盘”的奇葩玩法，上线后Steam在线人数迅速攀升至近1.6万。",
-      "digest_source": "llm",
-      "input_hash": "c3cb166b4ba9c103",
-      "game_digests": [
-        {
-          "name": "Lost Bitcoin",
-          "count": 1,
-          "summary": "单人开发者Velto Games发行的增量游戏《Lost Bitcoin》上架Steam，主打在垃圾山翻找U盘的奇葩玩法，上线后Steam在线人数近1.6万。",
           "summary_source": "llm"
         }
       ]
