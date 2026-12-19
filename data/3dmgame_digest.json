@@ -1,106 +1,135 @@
 {
-  "generated_at": "2026-12-18T01:31:54.575501+00:00",
+  "generated_at": "2026-12-19T01:26:08.172888+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-18",
-      "article_count": 27,
-      "game_count": 19,
-      "untagged_count": 5,
-      "digest": "GTA6在TGA斩获八项大奖，巫师4制作人借此重申单机叙事价值；道恩·强森愿演GTA电影但版权方顾虑改编风险；小岛秀夫透露《OD》进入打磨阶段；多款新作公布发售日或试玩版，包括《直到黎明2》《流放之路2》及《异于天堂》等。",
+      "date": "2026-12-19",
+      "article_count": 3,
+      "game_count": 3,
+      "untagged_count": 0,
+      "digest": "IO Interactive宣布《007：初露锋芒》续作开发中，并确认首作销量突破500万，游戏将于2027年3月登陆Switch 2；《皇牌空战8》Steam试玩版上线收录前四任务；Epic商城免费赠送多人合作游戏《速速上菜！》。",
       "digest_source": "llm",
-      "input_hash": "30c2c62cbce0fe63",
+      "input_hash": "1a9ccfe182f04d86",
+      "game_digests": [
+        {
+          "name": "007：初露锋芒",
+          "count": 1,
+          "summary": "续作开发中，首作销量突破500万，将于2027年3月登陆Switch 2。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "皇牌空战8",
+          "count": 1,
+          "summary": "Steam试玩版上线，收录前四个任务，试玩进度可继承至完整版。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "速速上菜！",
+          "count": 1,
+          "summary": "Epic商城免费领取，支持简体中文，最多四人合作经营餐厅。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "article_count": 108,
+      "game_count": 84,
+      "untagged_count": 16,
+      "digest": "2026年12月18日游戏行业资讯丰富，GTA6在TGA斩获八项大奖引发行业震动，巫师4制作总监借此表达对单机叙事的信心；幻兽帕鲁与乡野奇运均迎来重大更新或促销，Pocketpair旗下作品表现活跃；此外，小岛秀夫透露新作《OD》进入打磨阶段，Paradox据称强制员工使用AI，而《三角洲行动》因BBC调查非洲代刷问题引发关注。",
+      "digest_source": "llm",
+      "input_hash": "99bf0c275327238a",
       "game_digests": [
         {
           "name": "巫师4",
           "count": 4,
-          "summary": "《巫师4》制作人Małgorzata Mitręga在GTA6斩获八项大奖后接受采访，表示单机游戏仍有市场，玩家渴望沉浸式好故事，团队正开发采用单人玩法的大型开放世界新作。",
+          "summary": "制作总监Mitręga在GTA6斩获八项大奖后接受采访，表示单机游戏仍有市场，玩家渴望沉浸式故事体验。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "幻兽帕鲁",
+          "count": 3,
+          "summary": "Pocketpair宣布游戏将于12月15日登陆Epic游戏商城，购买者可在《堡垒之夜》获得联动外观。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战壕惊魂：导演剪辑版",
+          "count": 2,
+          "summary": "该作正式登陆多平台，Steam同步推出v2.2更新，新增Shellshock难度、永久死亡模式及新成就。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "洛克人：双重超载",
+          "count": 2,
+          "summary": "卡普空更新Switch 2预购包装图，确认实体版采用游戏钥匙卡发行，并解释了封面变更原因。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "绝地求生",
+          "count": 2,
+          "summary": "“PUBG UNITED 2026”在伊斯坦布尔落幕，PC组别冠军由Twisted Minds夺得，现场观赛人数创历史新高。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "1666：阿姆斯特丹",
+          "count": 1,
+          "summary": "游戏推出首个大型更新v0.3.0，可探索面积扩大至原先两倍以上，新增旧教堂街区。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "ATMOSFAR-异星遗航",
+          "count": 1,
+          "summary": "首个大型更新“流浪者更新”上线，新增速度最快的天梭艇及战斗工具，Steam开启8折优惠。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "EnPASSANT!",
+          "count": 1,
+          "summary": "haicoworks公开Steam页面，这是一款支持2至8人的在线对战游戏，玩家需在500名路人中寻找伪装者。",
           "summary_source": "llm"
         },
         {
           "name": "GTA",
           "count": 1,
-          "summary": "道恩·强森在接受采访时表示愿出演《GTA》电影，但版权方Take-Two此前多次表示改编可能性较低，主要顾虑是电影收益归属及品牌受损风险。",
+          "summary": "道恩·强森表示愿出演《GTA》电影，版权方Take-Two此前因担心品牌受损而对改编持谨慎态度。",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫透露恐怖新作《OD》即将进入打磨完善阶段，形容游戏可能让人害怕敲门声，主打电影化叙事与心理层面的未知恐惧，暂未公布发售窗口。",
+          "summary": "小岛秀夫透露新作即将进入打磨完善阶段，主打电影化叙事与心理层面的未知恐惧，暂未公布发售窗口。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "P社",
+          "count": 1,
+          "summary": "Paradox据称要求员工在工作中使用生成式AI，并需说明使用环节，引发部分员工不满。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "inZOI（云族裔）",
+          "count": 1,
+          "summary": "推出全新DLC“迈向星途”及12月更新，新增演员艺人职业玩法及Mac版模组支持。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "三角洲行动",
+          "count": 1,
+          "summary": "BBC调查显示该游戏存在非洲装备代刷现象，代刷员工月薪约154美元，引发社会关注。",
           "summary_source": "llm"
         },
         {
           "name": "不义联盟3",
           "count": 1,
-          "summary": "《不义联盟3》官方宣布兄弟眼通讯将于2027年1月恢复，此前在TGA亮相后，蝙蝠侠配音已由Roger Craig Smith接替Kevin Conroy。",
+          "summary": "官方宣布兄弟眼通讯将于2027年1月恢复，暗示届时将公布新消息。",
           "summary_source": "llm"
         },
         {
-          "name": "孤寂：血脉回响",
+          "name": "乡野奇运",
           "count": 1,
-          "summary": "第一人称心理恐怖游戏《孤寂：血脉回响》于12月17日在Steam上线免费试玩，包含审讯和生存小游戏，第一章计划于2027年推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异于天堂",
-          "count": 1,
-          "summary": "RGG Studio新作《异于天堂》现已在主机推出免费序章试玩，通关可解锁竹刀，完整版将于2027年1月15日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "暗黑破坏神4",
-          "count": 1,
-          "summary": "暴雪确认《暗黑破坏神4》中冬疫病活动将于12月22日回归，持续至2027年1月5日，玩家可在地狱狂潮中挑战Blightfiends。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "枪墓GORE：血热",
-          "count": 1,
-          "summary": "世嘉宣布动作游戏《枪墓GORE：血热》将于2027年3月25日发售，登陆PS5和Steam，基于虚幻5引擎重做，强调破坏效果的爽快枪战。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "沙石镇时光",
-          "count": 1,
-          "summary": "Epic商城现可免费领取模拟经营RPG《沙石镇时光》，限时24小时，玩家需在末世后土地上收集资源、建造机械并保护小镇。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "洛克人：双重超载",
-          "count": 1,
-          "summary": "卡普空公布《洛克人：双重超载》配音阵容，伊兰·加尔科夫接棒为主角洛克人配音，游戏加入可装备的自定义芯片，让新玩家更容易上手。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "流放之路2",
-          "count": 1,
-          "summary": "《流放之路2》1.0.0c补丁上线，将终局部队招募和升级费用减半，并恢复部分因问题被撤下的地图，上线后同时在线人数峰值接近100万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "直到黎明2",
-          "count": 1,
-          "summary": "《直到黎明2》已送厂压盘，计划于2027年1月28日登陆PS5，故事讲述一群年轻电影人来到陌生岛屿记录谜团，运行帧率为30帧。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "突击风暴：零点",
-          "count": 1,
-          "summary": "FPS游戏《突击风暴：零点》更新带回16人吸血鬼模式，上线狙击地图“Cross Counter”和自定义房间列表功能。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "索尼PSN",
-          "count": 1,
-          "summary": "索尼CEO十时裕树表示，通过提供技术支持和长期合作，索尼能争取大作登陆PlayStation，建立关系是游戏业务的核心。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "红色沙漠",
-          "count": 1,
-          "summary": "《红色沙漠》发布2.07.02更新，将皇家贸易开放间隔从7天缩短至3天，并优化了相关解锁条件和角色招募机制。",
+          "summary": "推出迄今最大规模更新第二弹，Steam评测升至“特别好评”，并开启75折限时优惠。",
           "summary_source": "llm"
         }
       ]
@@ -110,99 +139,99 @@
       "article_count": 67,
       "game_count": 53,
       "untagged_count": 11,
-      "digest": "12月17日 3DMGame 共 67 条新闻，涉及 53 款游戏。报道最集中的是《42中队》（2 条）、《光环》（2 条）、《巫师4》（2 条）。另有 11 条未指向具体游戏的行业或平台资讯。另外还有《13Z：生肖试炼》（1 条）、《DJMAX RESPECT V》（1 条）、《GUNGRAVE G.O.R.E: BLOOD HEAT》（1 条）也有报道。",
-      "digest_source": "rules",
+      "digest": "2026年12月17日游戏行业资讯丰富，涵盖新作发售、配置公布及DLC更新。动视宣布CJ·考恩出任《光环》叙事设计总监，CDPR透露《巫师4》角色塑造受Lady Gaga影响，42中队公布最低配置与VR支持，仁王3发布新DLC预告，多款游戏如《人格解体》《厨房清洁大师》推出联机或节日更新。",
+      "digest_source": "llm",
       "input_hash": "882db1ecc0e87d9b",
       "game_digests": [
         {
           "name": "42中队",
           "count": 2,
-          "summary": "《42中队》最低配置公布 需16G内存和200G硬盘空间；《42中队》为哈米尔和里斯-戴维斯量身设计角色 参考《银河飞将》合作经历。",
-          "summary_source": "rules"
+          "summary": "Cloud Imperium Games公布《42中队》PC最低配置，需16G内存、200G硬盘及RTX 2060 Super等显卡，并确认发售时提供完整VR支持。",
+          "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 2,
-          "summary": "动视宣布CJ·考恩出任叙事设计总监 将参与下一部《光环》；CJ Cowan重返《光环》系列 出任新作叙事设计总监。",
-          "summary_source": "rules"
+          "summary": "动视宣布CJ·考恩出任Methodical Games叙事设计总监，协助打造下一部《光环》，考恩曾参与多部早期《光环》作品。",
+          "summary_source": "llm"
         },
         {
           "name": "巫师4",
           "count": 2,
-          "summary": "《巫师4》导演称奥蕾莉娅按Lady Gaga特质塑造 若她拒演就得重写角色；《巫师4》预告领跑2026年TGA公布项目 Steam愿望单增加逾145万。",
-          "summary_source": "rules"
+          "summary": "《巫师4》导演称奥蕾莉娅按Lady Gaga特质塑造，若她拒演需重写角色，奥蕾莉亚是CDPR首次引入的原创角色。",
+          "summary_source": "llm"
         },
         {
           "name": "13Z：生肖试炼",
           "count": 1,
-          "summary": "《13Z：生肖试炼》PS5试玩版12月17日上线 四名主要角色配音公布。",
-          "summary_source": "rules"
+          "summary": "《13Z：生肖试炼》PS5试玩版12月17日上线，支持分屏双人离线合作，正式版计划2027年1月14日登陆PS5和Switch 2。",
+          "summary_source": "llm"
         },
         {
           "name": "DJMAX RESPECT V",
           "count": 1,
-          "summary": "《DJMAX RESPECT V》 全新 DLC「V STAGE」让你化身偶像。",
-          "summary_source": "rules"
+          "summary": "NEOWIZ发布全新DLC「V STAGE」，收录20首曲目、剧情及任务，El Clear与El Fail重聚，MARINE加盟。",
+          "summary_source": "llm"
         },
         {
           "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
           "count": 1,
-          "summary": "华丽枪战动作游戏《GUNGRAVE G.O.R.E: BLOOD HEAT》2027年3月25日发售。",
-          "summary_source": "rules"
+          "summary": "世嘉宣布该作将于2027年3月25日发售，登陆PS5和PC，使用虚幻5引擎重构视觉与战斗系统。",
+          "summary_source": "llm"
         },
         {
           "name": "东京女武神",
           "count": 1,
-          "summary": "《东京女武神》Switch中文版2027年1月14日发售。",
-          "summary_source": "rules"
+          "summary": "亚克系统宣布《东京女武神》Switch中文版将于2027年1月14日发售，含实体盒装版及“邪剑解放”3D立体图卡特典。",
+          "summary_source": "llm"
         },
         {
           "name": "人格解体",
           "count": 1,
-          "summary": "跨端联机跑团来了！《人格解体》联机模组「雾都之心」今日上线。",
-          "summary_source": "rules"
+          "summary": "喵法自然工作室推出联机模组「雾都之心」，支持PC与移动端跨端联机，游戏开启全平台7折限时特惠。",
+          "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "《仁王3》第二部DLC《天草大乱》公开角色介绍 威廉之子约瑟夫成年登场。",
-          "summary_source": "rules"
+          "summary": "《仁王3》第二款DLC《天草大乱》登陆PS5和PC，公开威廉之子约瑟夫角色介绍，他是一名有异国血统的碧眼武士。",
+          "summary_source": "llm"
         },
         {
           "name": "借光",
           "count": 1,
-          "summary": "《借光》12月28日登陆Steam 玩家用手摇提灯穿梭旧楼的两个年代。",
-          "summary_source": "rules"
+          "summary": "独立游戏《借光》将于12月28日在Steam推出，玩家需用手摇提灯穿梭旧楼，在明暗交替中拼凑二十年前的往事。",
+          "summary_source": "llm"
         },
         {
           "name": "原神",
           "count": 1,
-          "summary": "原神账号交易平台有哪些？从五个核心问题看不同平台的服务能力。",
-          "summary_source": "rules"
+          "summary": "报道分析了螃蟹账号、交易猫、氪金兽、盼之代售四家原神账号交易平台的服务能力与差异。",
+          "summary_source": "llm"
         },
         {
           "name": "厨房清洁大师",
           "count": 1,
-          "summary": "圣诞惊喜即将登场！《厨房清洁大师》圣诞节免费更新 12 月 17 日上线！。",
-          "summary_source": "rules"
+          "summary": "Anshar Publishing宣布《厨房清洁大师》将于12月17日上线圣诞免费更新，带来新地图、收集品及装饰物。",
+          "summary_source": "llm"
         },
         {
           "name": "堡垒之夜",
           "count": 1,
-          "summary": "曝Epic或在开发《堡垒之夜》浏览器版 可免装客户端直接运行。",
-          "summary_source": "rules"
+          "summary": "HypeX称Epic可能在开发《堡垒之夜》浏览器版，支持免装客户端直接运行，利用WebGPU和WebAssembly技术。",
+          "summary_source": "llm"
         },
         {
           "name": "塞尔达传说",
           "count": 1,
-          "summary": "《塞尔达传说》真人电影首支预告据传将随片放映 另有记者预计直面会首发。",
-          "summary_source": "rules"
+          "summary": "《塞尔达传说》真人电影首支预告片可能随《Jumanji: Open World》放映，也有记者预计将在单独的Nintendo Direct直面会首发。",
+          "summary_source": "llm"
         },
         {
           "name": "复仇3",
           "count": 1,
-          "summary": "在超过十年等待后 GTA风格开放世界游戏《复仇3》上线。",
-          "summary_source": "rules"
+          "summary": "Apex Designs推出《复仇3》，玩法向《GTA》靠拢，取消剧情模式，地图面积达1000平方公里，警察追捕更为激进。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -910,107 +939,6 @@
           "count": 1,
           "summary": "电影《刺猬索尼克4》定档明年3月19日，将成系列首部IMAX电影，演员阵容包括伊德里斯·艾尔巴、基努·里维斯等。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "article_count": 113,
-      "game_count": 83,
-      "untagged_count": 11,
-      "digest": "今日游戏资讯聚焦于《GTA6》PC版硬件需求测试、《人间地狱：越南》2.0更新、以及《堡垒之夜》AI素材争议等热点。此外，EA拟被沙特PIF合并、多款新作公布发售日期及试玩版上线，行业动态丰富。",
-      "digest_source": "llm",
-      "input_hash": "71a44462bcad3342",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 15,
-          "summary": "油管频道Hardware Unboxed对比测试显示，AMD锐龙7 5800X3D在14款游戏中性能提升50%至80%，但可能不足以让AM4平台在《GTA6》中实现主机30帧到60帧的跨越。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人间地狱：越南",
-          "count": 2,
-          "summary": "TeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeamTeam",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堡垒之夜",
-          "count": 2,
-          "summary": "《堡垒之夜》新章节素材遭疑使用AI Epic称美术总监对成品负责；消息称Epic拟扩大《堡垒之夜》V-Bucks使用范围，或覆盖《火箭联盟》。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "宝可梦：Pokopia",
-          "count": 2,
-          "summary": "《宝可梦：Pokopia》推出3.0.0免费更新 新增道具搜索与无人机拍照；《宝可梦：Pokopia》非官方移植版在初代NS上运行约30帧。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "潜渊症",
-          "count": 2,
-          "summary": "特别好评深海恐惧多人合作游戏《潜渊症》现已推出“港以为家”扩展包；多人深海恐怖生存游戏《潜渊症》“港以为家”DLC将于12.2发布，第三期开发者日志现已上线。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "绝地潜兵2",
-          "count": 2,
-          "summary": "沙丘联动即将登陆超级地球？《绝地潜兵2》新版本都更新了啥；《绝地潜兵2》发布更新 新增机械猎犬和击落舰队航母任务。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "BanG Dream! 交织的乐章",
-          "count": 1,
-          "summary": "年末版本重磅更新！《BanG Dream! 交织的乐章》圣诞节 MyGO!!!!! 特别活动即将登场。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "EA公司 美商艺电",
-          "count": 1,
-          "summary": "消息称沙特拟将EA并入旗下公司Savvy Games Group。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Gunny Ascend",
-          "count": 1,
-          "summary": "《Gunny Ascend》定于2027年2月11日发售！首次公布两款主机版。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "HYPERyuki：单板滑雪辛迪加",
-          "count": 1,
-          "summary": "《HYPERyuki：单板滑雪辛迪加》试玩版登陆Steam！支持最多4人分屏。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Holstin 统一计划",
-          "count": 1,
-          "summary": "《Holstin 统一计划》确认将于2027年夏季发售，免费试玩版开放中。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Moove",
-          "count": 1,
-          "summary": "赶牛群、造哥布林筏：《Moove》与《Raftcraft》12月10日正式发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Shadows of Chroma Tower",
-          "count": 1,
-          "summary": "多人奇幻搜打撤《Shadows of Chroma Tower》，开放测试现已开启。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Vaultbreakers",
-          "count": 1,
-          "summary": "史艾重启独立游戏国际发行业务，已签下《Vaultbreakers》。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Xplorite",
-          "count": 1,
-          "summary": "手绘科幻动作冒险游戏《Xplorite》将于2027年3月18日发售。",
-          "summary_source": "rules"
         }
       ]
     }

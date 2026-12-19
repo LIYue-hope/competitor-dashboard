@@ -1,18 +1,49 @@
 {
-  "generated_at": "2026-12-18T01:42:44.977629+00:00",
+  "generated_at": "2026-12-19T01:32:03.034497+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-18",
-      "article_count": 2,
-      "game_count": 0,
-      "untagged_count": 2,
-      "digest": "2026年12月18日游资网当天发布2条新闻，涉及游戏数量为零款，其中2条未指向具体游戏。整体呈现资讯供给相对较少、无直接游戏指向的情况，核心为无具体游戏信息呈现，需结合后续渠道进一步确认相关动态。",
+      "article_count": 11,
+      "game_count": 5,
+      "untagged_count": 5,
+      "digest": "2026年12月18日游戏行业资讯聚焦于《异于天堂》的玩法评测与世嘉RGG工作室的“左右脑互搏”系统，以及《纵横修仙界》定档公测与《魔域》上线新资料片。此外，行业层面发布了《2026年中国游戏产业报告》披露核心数据，并报道了YouTube游戏挑战开发者专访。",
       "digest_source": "llm",
-      "input_hash": "b09ab6c885beaad7",
-      "game_digests": []
+      "input_hash": "33668394637c9d69",
+      "game_digests": [
+        {
+          "name": "异于天堂",
+          "count": 2,
+          "summary": "《异于天堂》包含横跨5个时代、贯穿50年的主线剧情，独创对应四肢操作的“左右脑互搏”战斗系统，还强化了独立于战斗的演艺经营玩法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2026年中国游戏产业报告",
+          "count": 1,
+          "summary": "《2026年中国游戏产业报告》正式发布，披露了当年游戏市场收入、用户规模、自研游戏海内外营收及各细分市场等核心数据与产业发展情况。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "专访",
+          "count": 1,
+          "summary": "德国游戏开发者Tom Bleek在YouTube发起“游戏奴隶”随机挑战，由观众投票决定游戏的视角、角色、玩法等要素，已选出死神与猪为主角等设定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "纵横修仙界",
+          "count": 1,
+          "summary": "极致游戏爽修成仙放置RPG《纵横修仙界》今日定档，将于1月8日全平台公测，推出五重入宗机缘福利，目前全平台火热预约中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "魔域",
+          "count": 1,
+          "summary": "《魔域》年终活动“世界树：天痕之上”于12月18日正式上线，推出四大全新副本、全球首通竞速、千万魔石瓜分福利，还有新时装及圣装系统优化。",
+          "summary_source": "llm"
+        }
+      ]
     },
     {
       "date": "2026-12-17",
@@ -208,35 +239,6 @@
           "name": "叨叨巫师",
           "count": 1,
           "summary": "一点小火工作室耗时一年多打造可语音施法的AI游戏《叨叨巫师》，负责人青枫在罗斯基第二期AI游戏私享会上分享研发经验，称团队紧跟模型迭代，以玩家施法体验为核心判断标准。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "article_count": 10,
-      "game_count": 3,
-      "untagged_count": 7,
-      "digest": "今日游戏行业资讯主要围绕投资合作、发行策略及新游评测展开。巨人网络投资《妹居物语》制作人新公司占股20%，Pocketpair成立发行品牌支持独立游戏，KRAFTON旗下《磕磕绊绊圆舞曲》登陆多平台获Fami通评测关注。",
-      "digest_source": "llm",
-      "input_hash": "6905c50f305cced9",
-      "game_digests": [
-        {
-          "name": "妹居物语",
-          "count": 1,
-          "summary": "巨人网络投资《妹居物语》制作人彩奈创立的上海优记为你公司，占股20%，此前已申请相关商标软著，双方合作或启动更早，该AI文字生活模拟游戏人气不俗。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "幻兽帕鲁",
-          "count": 1,
-          "summary": "《幻兽帕鲁》开发商日本独立团队Pocketpair成立发行品牌Pocketpair Publishing，为其他独立游戏团队提供资金、开发及发行支持，已推出多款风格各异的作品。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "磕磕绊绊圆舞曲",
-          "count": 1,
-          "summary": "KRAFTON旗下Flyway Games开发的平台动作冒险游戏《磕磕绊绊圆舞曲》已于2026年12月3日登陆多平台，主角为人狗搭档，爱犬可变身助力解谜，获Fami通评测关注。",
           "summary_source": "llm"
         }
       ]

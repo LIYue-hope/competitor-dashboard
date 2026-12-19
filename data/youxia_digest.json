@@ -1,107 +1,208 @@
 {
-  "generated_at": "2026-12-18T01:33:51.746542+00:00",
+  "generated_at": "2026-12-19T01:28:01.314512+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-17",
-      "article_count": 82,
-      "game_count": 60,
-      "untagged_count": 11,
-      "digest": "12月17日 游侠网 共 82 条新闻，涉及 60 款游戏。报道最集中的是《巫师4》（4 条）、《影之刃零》（4 条）、《STRANGER THAN HEAVEN》（2 条）。另有 11 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
-      "input_hash": "d786acce4da9a861",
+      "date": "2026-12-18",
+      "article_count": 63,
+      "game_count": 50,
+      "untagged_count": 12,
+      "digest": "当日游侠网新闻总数63条，涉及游戏50款，未指向具体游戏12条。当日游戏动态呈现多品类活跃，包括《魔兽世界》模式定档、多款游戏发布或更新、电竞奖金榜出炉等，涉及游戏数量众多，内容覆盖发售、更新、策略调整、平台支持等方向。",
+      "digest_source": "llm",
+      "input_hash": "5805da50a5175a96",
       "game_digests": [
         {
-          "name": "巫师4",
-          "count": 4,
-          "summary": "无视作者反对？CDPR确认《巫师4》深挖猎魔人学派；《巫师4》新角色按Lady Gaga塑造！她不演就得重写？；《巫师4》前作所有结局都将被衔接！每种命运都被尊重（当天共 4 条）",
-          "summary_source": "rules"
-        },
-        {
-          "name": "影之刃零",
-          "count": 4,
-          "summary": "《影之刃零》荣获外媒PCGamesN 2026 年度游戏；《影之刃零》虚空脸模挑战《只狼》：3遍打过赤鬼！；《影之刃零》PS会员可免费试玩！体验3小时 存档可继承（当天共 4 条）",
-          "summary_source": "rules"
-        },
-        {
-          "name": "STRANGER THAN HEAVEN",
+          "name": "魔兽世界",
           "count": 2,
-          "summary": "《STRANGER THAN HEAVEN》第二期演员访谈视频现已公开 藤冈靛、西冈德马、Ado与本宫泰风参与访谈 Ado演唱的插曲《Love of our life》音乐视频同步公开；《STRANGER THAN HEAVEN》第一期演员访谈视频现已公开 城田优、穗志萌香、大冢明夫与宇梶刚士参与访谈。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "光环",
-          "count": 2,
-          "summary": "《光环》老兵CJ Cowan回归！曾任《光环3》过场总监；《光环》工作室Halo Studios负责人欣策离职 争议缠身。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "洛克人：双重超载",
-          "count": 2,
-          "summary": "《洛克人：双重超载》开启预购：Steam国区198元！；《洛克人:双重超载》4月23日发售！超载模式实机公开。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "海岛大亨7",
-          "count": 2,
-          "summary": "《海岛大亨7》前瞻：总统阁下堂堂归来！；《海岛大亨7》预购今日在Nintendo Switch 2开启。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "英雄传说：界之轨迹2",
-          "count": 2,
-          "summary": "《英雄传说：界之轨迹2》上架Steam！高清截图公开；《英雄传说：界之轨迹2》正式公布！定档2027发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "2077",
-          "count": 1,
-          "summary": "甲亢哥重庆COS大卫与\"露西\"重逢！《2077》主创感慨。",
-          "summary_source": "rules"
+          "summary": "“无限”专家模式将定档2027年2月4日；骁龙手机跑《魔兽世界》35帧帧生成可开但体验堪忧",
+          "summary_source": "llm"
         },
         {
           "name": "42中队",
           "count": 1,
-          "summary": "星际公民宇宙新作《42中队》 定档27年6.30全球发售。",
+          "summary": "定档2027年6月30日，最低需16G内存和200G空间，发售支持完整VR",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Fate",
+          "count": 1,
+          "summary": "《Fate/EXTRA Record》从游戏开头直至第一轮结束 全部尽情畅玩！体验版现已发布！～存档数据可继承至1月28日(周四)发售的正式版！～。",
           "summary_source": "rules"
         },
         {
-          "name": "Courier of the Dead",
+          "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
           "count": 1,
-          "summary": "Epic喜加一!心理恐怖《Courier of the Dead》限时免费领。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "DJMAX RESPECT V",
-          "count": 1,
-          "summary": "《DJMAX RESPECT V》 全新 DLC「V STAGE」让你化身偶像。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "Defilade",
-          "count": 1,
-          "summary": "一人开发RTS《Defilade》Steam爆火 在线峰值超1.6万。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "LOL",
-          "count": 1,
-          "summary": "AI语音操控打《LOL》击败真人，测试玩家被拳头封禁。",
-          "summary_source": "rules"
+          "summary": "2027年3月25日发售，为华丽枪战动作游戏，全面进化的破坏美学",
+          "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫《OD》开发进入新阶段！游戏既可怕又好笑。",
-          "summary_source": "rules"
+          "summary": "小岛秀夫称《OD》进入打磨阶段，主打未知恐怖，合作阵容已公开",
+          "summary_source": "llm"
         },
         {
-          "name": "万物工厂",
+          "name": "X4：基石",
           "count": 1,
-          "summary": "万物工厂创万物！休闲工厂建造游戏《万物工厂》今日上线Steam平台。",
-          "summary_source": "rules"
+          "summary": "本体一折平史低，10.00大版本已在路上，是越玩越长等的太空模拟作品",
+          "summary_source": "llm"
+        },
+        {
+          "name": "inZOI（云族裔）",
+          "count": 1,
+          "summary": "推出全新DLC“迈向星途”及12月更新，新增城市、职业玩法，Mac版本支持游戏内模组",
+          "summary_source": "llm"
+        },
+        {
+          "name": "人类 2",
+          "count": 1,
+          "summary": "发布《大自然》加长版实机预告片，呈现适应气候的文明新挑战",
+          "summary_source": "llm"
+        },
+        {
+          "name": "人类守护者",
+          "count": 1,
+          "summary": "8.0更新“穿越计划”，为抢先体验第十次大型更新，上线一年Steam玩家累计游玩约2500万小时、人均超55小时",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "12月18日推送Ver.3.00.02更新，覆盖PS5与Steam，内容集中在第二弹DLC“天草大乱”动作调整与装备BUG修复",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环",
+          "count": 1,
+          "summary": "工作室负责人离职，初代元老回归救场，新作转交动视Methodical，莱托暂未受邀",
+          "summary_source": "llm"
+        },
+        {
+          "name": "兔兔秘密花园",
+          "count": 1,
+          "summary": "2027年支持中文，四人麻将新作可喝酒、出千，登陆Steam与Switch数字版",
+          "summary_source": "llm"
+        },
+        {
+          "name": "全面战争：战锤40000",
+          "count": 1,
+          "summary": "最新视频及《全面战争：中世纪3》新资讯公开，《全面战争》年末展示与分享直播回放上线",
+          "summary_source": "llm"
+        },
+        {
+          "name": "匹诺曹的谎言",
+          "count": 1,
+          "summary": "续作线索指向奥兹国，新商标曝光，已全面开发，或明年首曝",
+          "summary_source": "llm"
+        },
+        {
+          "name": "反恐精英2",
+          "count": 1,
+          "summary": "登顶2026电竞奖金榜，赛事总奖金超《英雄联盟》2.5倍，位居2026年所有电竞项目之首",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "article_count": 93,
+      "game_count": 67,
+      "untagged_count": 14,
+      "digest": "今日游戏资讯聚焦于《巫师4》的剧情争议与角色设定、国产3A《影之刃零》斩获年度大奖及PS试玩福利，以及《生化危机：安魂曲》与《光环》工作室的人事变动。此外，《洛克人：双重超载》开启预购，小岛新作《OD》透露开发新进展，多款游戏公布发售档期或开启试玩。",
+      "digest_source": "llm",
+      "input_hash": "8784a539f6da7789",
+      "game_digests": [
+        {
+          "name": "巫师4",
+          "count": 4,
+          "summary": "无视原著作者反对，CDPR确认将深挖猎魔人学派设定，游戏总监表示学派决定战斗风格与出身，新角色奥蕾莉亚设计深受Lady Gaga特质影响，若其不演角色需重写，且前作所有结局都将被衔接。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 4,
+          "summary": "PCGamesN评选其为2026年度最佳PC游戏，PS Plus高级会员限时开放3小时试玩，其脸模尹馨然挑战《只狼》赤鬼关卡。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "STRANGER THAN HEAVEN",
+          "count": 2,
+          "summary": "世嘉发布第二期演员访谈视频，Ado演唱插曲《Love of our life》MV同步公开，游戏定档2027年1月15日发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环",
+          "count": 2,
+          "summary": "Bungie老兵CJ Cowan加入动视Methodical Games担任叙事设计总监，Halo Studios负责人皮埃尔·欣策因争议缠身正式离职。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "安魂曲",
+          "count": 2,
+          "summary": "玩家破解涂黑文件发现收件人为白宫首席幕僚长Jeff Wallace，PC Gamer将其评为年度最佳恐怖游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "洛克人：双重超载",
+          "count": 2,
+          "summary": "卡普空开启预购，Steam国区标准版198元，定档2027年4月23日发售，恰逢系列诞生40周年。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "海岛大亨7",
+          "count": 2,
+          "summary": "策略模拟新作《海岛大亨7》预购在Nintendo Switch 2开启，此前已举办线上前瞻活动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "英雄传说：界之轨迹2",
+          "count": 2,
+          "summary": "Falcom正式公布该作副标题为\"-Welcome to NO WORLD-\"，定档2027年登陆PS5、Switch 2与Steam。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2077",
+          "count": 1,
+          "summary": "海外主播“甲亢哥”在重庆街头COS大卫与“露西”重逢，问出“Do you miss me?”，引发《2077》主创感慨。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "42中队",
+          "count": 1,
+          "summary": "CloudImperium Games宣布该作将于2027年6月30日全球发售，登陆PC平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Courier of the Dead",
+          "count": 1,
+          "summary": "Epic Games Store限时免费发放心理恐怖游戏《Courier of the Dead》，领取后永久入库。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "DJMAX RESPECT V",
+          "count": 1,
+          "summary": "全新DLC「V STAGE」上架，让玩家化身偶像，首周享10%折扣。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Defilade",
+          "count": 1,
+          "summary": "一人开发RTS游戏《Defilade》在Steam爆火，上线后一度登畅销榜第1名，在线峰值超1.6万。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "LOL",
+          "count": 1,
+          "summary": "测试玩家使用AI语音操控击败真人，随后被拳头官方封禁。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OD",
+          "count": 1,
+          "summary": "小岛秀夫透露《OD: KNOCK》开发进入新阶段，游戏既可怕又好笑。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -808,107 +909,6 @@
           "name": "刺客信条",
           "count": 1,
           "summary": "玩家投票结果显示《奥德赛》以23.46%得票率被评为系列最差作品",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "article_count": 103,
-      "game_count": 76,
-      "untagged_count": 18,
-      "digest": "12月9日游戏行业资讯丰富，国产武侠《影之刃零》公布4K材质包并开启PS5试玩，同时BAFTA提名仅一项引发争议；射击大作《绝地潜兵2》公布与《沙丘》联动预告；《酒鬼女神的酒诡》发售次日销量破50万登顶Steam热销榜；《巫师4》确认支持中文配音；《仙剑4RE》因豪华版美术设定集构图瑕疵致歉；此外《不义联盟3》疑似泄露海报、FS社新作《Ghostlights》域名注册等消息也引发关注。",
-      "digest_source": "llm",
-      "input_hash": "6a54788ab1824040",
-      "game_digests": [
-        {
-          "name": "影之刃零",
-          "count": 4,
-          "summary": "Mod制作者zaOraz发布近1800项资源的21GB 4K材质包，重点升级环境贴图；PS5版限时试玩开启，存档可继承至正式版；BAFTA游戏奖仅获动画奖1项提名。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "绝地潜兵2",
-          "count": 3,
-          "summary": "官方公布与《沙丘》联动的传奇战争债券预告片，联动内容将于12月15日上线；此前更新新增机械猎犬与城市地图扩大等内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 2,
-          "summary": "外媒爆料剧情细节，称本作有望在2026年TGA亮相；疑似主视觉图与首批截图流出，矛头指向NetherRealm Studios新作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "圣歌",
-          "count": 2,
-          "summary": "复活停服大作《圣歌》粉丝开发的reANTHEM私服与启动器开发完成；知名破解团队FCKDRM公布针对《圣歌》的离线模式补丁“FCKDRMV2.0”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 2,
-          "summary": "Xbox商店页面确认游戏将支持18种语言，并包含中文配音；CDPR考虑收购现有IP，玩家呼吁先做好《巫师4》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "酒鬼女神的酒诡",
-          "count": 2,
-          "summary": "Steam发售次日销量突破50万份，登顶全球热销榜，首日在线人数破10万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "BanG Dream! 交织的乐章",
-          "count": 1,
-          "summary": "年末版本重磅更新，圣诞节MyGO!!!!!特别活动即将登场，包含限定造型与全新剧情。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GT7",
-          "count": 1,
-          "summary": "比亚迪旗下纯电超跑仰望U9 Xtreme将于12月10日随Spec IV第二部分更新登陆游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA",
-          "count": 1,
-          "summary": "业内分析依托新版RAGE引擎，GTA新作间隔有望缩至2至5年。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GT赛车8",
-          "count": 1,
-          "summary": "制作人山内一典表示《GT赛车8》已在开发中，系列工程量巨大。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Ghostlights",
-          "count": 1,
-          "summary": "FromSoftware疑似新作《Ghostlights》官方域名已完成注册，预计明晚TGA首曝。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "三角洲行动",
-          "count": 1,
-          "summary": "S13赛季前瞻速递，官方确认零战备新图、躲猫猫扩容及新干员等内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "与汐葵的闪耀篇章",
-          "count": 1,
-          "summary": "开发商宣布游戏延期至2027年初发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "乐高蝙蝠侠",
-          "count": 1,
-          "summary": "《乐高蝙蝠侠：黑暗骑士之遗》推出可玩演示，无需下载即可在线游玩15分钟。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑4RE",
-          "count": 1,
-          "summary": "开发商UP software因豪华版美术设定集画作构图瑕疵致歉并公布补偿方案。",
           "summary_source": "llm"
         }
       ]
