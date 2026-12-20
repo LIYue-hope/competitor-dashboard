@@ -1,35 +1,124 @@
 {
-  "generated_at": "2026-12-19T01:26:08.172888+00:00",
+  "generated_at": "2026-12-20T00:51:18.984714+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-19",
-      "article_count": 3,
-      "game_count": 3,
+      "date": "2026-12-20",
+      "article_count": 1,
+      "game_count": 1,
       "untagged_count": 0,
-      "digest": "IO Interactive宣布《007：初露锋芒》续作开发中，并确认首作销量突破500万，游戏将于2027年3月登陆Switch 2；《皇牌空战8》Steam试玩版上线收录前四任务；Epic商城免费赠送多人合作游戏《速速上菜！》。",
+      "digest": "Epic商城假日特卖第四弹开启，科幻叙事冒险游戏《千年抵抗》限时免费领取，该作由sunset visitor开发、Fellow Traveller发行，曾入围2025年雨果奖，玩家可在24小时内免费入库。",
       "digest_source": "llm",
-      "input_hash": "1a9ccfe182f04d86",
+      "input_hash": "debf9f44d535fe70",
       "game_digests": [
+        {
+          "name": "千年抵抗",
+          "count": 1,
+          "summary": "Epic商城假日特卖第四弹开启，科幻叙事冒险游戏《千年抵抗》限时免费领取，该作由sunset visitor开发、Fellow Traveller发行，曾入围2025年雨果奖，玩家可在24小时内免费入库。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "article_count": 24,
+      "game_count": 18,
+      "untagged_count": 5,
+      "digest": "12月19日 3DMGame 共 24 条新闻，涉及 18 款游戏。报道最集中的是《硬件》（2 条）、《007：初露锋芒》（1 条）、《使命召唤：现代战争4》（1 条）。另有 5 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "bf002a1d85bd03fe",
+      "game_digests": [
+        {
+          "name": "硬件",
+          "count": 2,
+          "summary": "RTX 50系是10系以来采用速度最快的一代GPU 仅仅一年就达到了Steam 10%玩家；微星毁灭博士版RTX 5070在美开售，售价939.99美元，性能与标准款相同。",
+          "summary_source": "rules"
+        },
         {
           "name": "007：初露锋芒",
           "count": 1,
-          "summary": "续作开发中，首作销量突破500万，将于2027年3月登陆Switch 2。",
-          "summary_source": "llm"
+          "summary": "《007：初露锋芒》续作开发中 IOI继续操刀、销量突破500万。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "使命召唤：现代战争4",
+          "count": 1,
+          "summary": "《使命召唤：现代战争4》12月18日至21日免费试玩 开放完整DMZ。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "原子之心：The Cube",
+          "count": 1,
+          "summary": "《原子之心：The Cube》Steam页面公开 25分钟深度实机。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "命运2",
+          "count": 1,
+          "summary": "命运2民间复刻项目与Bungie会谈后终止 称系自主决定。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "女王魔域",
+          "count": 1,
+          "summary": "2026最佳类银河恶魔城《女王魔域》销量破五十万。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "宝可梦",
+          "count": 1,
+          "summary": "从《宝可梦》到《生化危机》：2026年全球“二手”市场最抢手的游戏公布。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "巫师4",
+          "count": 1,
+          "summary": "《巫师4》新增怪物并重制旧怪物 完成全套美术优化。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "幻兽帕鲁",
+          "count": 1,
+          "summary": "Epic承认自身失误下架《幻兽帕鲁》 取消《堡垒之夜》联动。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "木筏求生",
+          "count": 1,
+          "summary": "《木筏求生》公布追加内容《深海》，预计2027年初推出。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "杀手",
+          "count": 1,
+          "summary": "《杀手》工作室称创作有灵魂 正探索AI提效工作流。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "毁灭战士4",
+          "count": 1,
+          "summary": "《毁灭战士4》总监称系列仍有多种战斗风格可探索。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "环形帝国",
+          "count": 1,
+          "summary": "GOG喜加一：免费领取RTS游戏《环形帝国》。",
+          "summary_source": "rules"
         },
         {
           "name": "皇牌空战8",
           "count": 1,
-          "summary": "Steam试玩版上线，收录前四个任务，试玩进度可继承至完整版。",
-          "summary_source": "llm"
+          "summary": "《皇牌空战8》Steam试玩版上线 收录前四个任务。",
+          "summary_source": "rules"
         },
         {
-          "name": "速速上菜！",
+          "name": "赤痕：绯红契约",
           "count": 1,
-          "summary": "Epic商城免费领取，支持简体中文，最多四人合作经营餐厅。",
-          "summary_source": "llm"
+          "summary": "《赤痕：绯红契约》“剧情与角色”介绍视频 故事体量为前作3倍以上。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -837,107 +926,6 @@
           "name": "C2135",
           "count": 1,
           "summary": "神秘新作《C2135》在TGA 2026上公布，设定在后末日科幻世界，玩家将操控女性角色进行高机动动作战斗。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-10",
-      "article_count": 103,
-      "game_count": 74,
-      "untagged_count": 18,
-      "digest": "今日游戏行业资讯聚焦于《GTA6》线上模式推迟至2027年夏季、Bungie《失落星船：马拉松》开启免费周Steam在线破5万，以及《魔兽世界：无限》开放60级团本等动态。此外，《GTA》系列登顶P站年度游戏搜索榜，微软发布Win11累积更新，蜗牛数字《九阴真经：武侠》获金翎奖，多款新作与游戏机电影定档。",
-      "digest_source": "llm",
-      "input_hash": "a146115ba2883a92",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 7,
-          "summary": "Kotaku援引消息人士称线上模式最早可能要到2027年夏季才会和玩家见面，主机玩家正等待该模式接替《GTA Online》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "质量效应",
-          "count": 3,
-          "summary": "演员刘易斯·格里本声援《质量效应》请愿，呼吁玩家签名并保留三部曲实体盘，担心日后数字版可能下架。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "双峰",
-          "count": 2,
-          "summary": "《双峰》改编游戏在The Game Awards特别场正式公布，玩家将扮演库珀调查劳拉案并设法逃离黑屋。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "失落星船：马拉松",
-          "count": 2,
-          "summary": "Bungie推出共生更新并开启一周免费试玩，游戏在Steam同时在线人数突破5万创数月新高。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔兽世界：无限",
-          "count": 2,
-          "summary": "《魔兽世界：无限》开放三个60级团本，玩家可选择10人、20人或40人团队挑战地深兽穴、海加尔山或奥妮克希亚巢穴。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA",
-          "count": 1,
-          "summary": "《GTA》超越《原神》登顶P站年度游戏搜索榜，系列在游戏角色搜索榜上表现也不错，露西亚·卡米诺斯首次上榜就排在第5位。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "RPG制作大师U2U",
-          "count": 1,
-          "summary": "《RPG制作大师U2U》发布首支战斗预告，展示自制P2D地图可作战斗背景，计划于2027年1月28日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Substrata",
-          "count": 1,
-          "summary": "多人射击新作《Substrata》公开首支预告，故事设在最后的恒星熄灭之际，开发商Mirror Error由七名成员组成。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Win11",
-          "count": 1,
-          "summary": "微软发布Windows 11累积更新KB5135566，修复部分旧刻录驱动引发的反复重启问题，并带来多项功能改进。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "东方红魔乡：新典",
-          "count": 1,
-          "summary": "95款东方游戏特卖开启，《东方红魔乡：新典》迎来发售后首次打折，活动持续至12月18日。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丝袜模拟器",
-          "count": 1,
-          "summary": "独立开发团队ASAP Studio新作《丝袜模拟器》上架Steam，本作将于2026年12月发售，主打丝袜织物材质与物理效果展示。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "九阴真经：武侠",
-          "count": 1,
-          "summary": "蜗牛数字旗下开放世界武侠新作《九阴真经：武侠》荣获2026金翎奖“玩家最期待的网络游戏”奖项。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "亚路塔：狐狸与面包",
-          "count": 1,
-          "summary": "《亚路塔：狐狸与面包》登陆三大主机平台，Steam同步推出免费1.3.0大型更新，评价为“特别好评”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "外媒Game Informer盘点十款动作游戏，《仁王3》入选该名单，认为其战斗打磨得细，打起来过瘾。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺猬索尼克4",
-          "count": 1,
-          "summary": "电影《刺猬索尼克4》定档明年3月19日，将成系列首部IMAX电影，演员阵容包括伊德里斯·艾尔巴、基努·里维斯等。",
           "summary_source": "llm"
         }
       ]
