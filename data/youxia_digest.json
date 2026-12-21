@@ -1,28 +1,260 @@
 {
-  "generated_at": "2026-12-20T00:51:18.991077+00:00",
+  "generated_at": "2026-12-21T01:23:48.883533+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-18",
-      "article_count": 63,
-      "game_count": 50,
-      "untagged_count": 12,
-      "digest": "当日游侠网新闻总数63条，涉及游戏50款，未指向具体游戏12条。当日游戏动态呈现多品类活跃，包括《魔兽世界》模式定档、多款游戏发布或更新、电竞奖金榜出炉等，涉及游戏数量众多，内容覆盖发售、更新、策略调整、平台支持等方向。",
+      "date": "2026-12-20",
+      "article_count": 45,
+      "game_count": 33,
+      "untagged_count": 6,
+      "digest": "当日游侠网新闻总数45条，涉及游戏33款，其中6款未指向具体游戏。当日重点涉及巫师4的支线开发、新三部曲布局，007续作与联动动态，高奇幻策略RPG叙世沙首曝，1000xRESIST获Epic免费领取，2026中国游戏产业报告发布，DayZ新作上线，GTA3画面恳请本地化，LOL2试玩评价两极，P5X联动角色参战，刺客信条初代重制曝光，原子之心新作实机，咒术回战激斗角色参战，夜魔侠独立游戏传、如龙极3原声带登顶，孤岛危机4因新引擎开发放缓。",
       "digest_source": "llm",
-      "input_hash": "5805da50a5175a96",
+      "input_hash": "eb17a88117636128",
       "game_digests": [
         {
-          "name": "魔兽世界",
+          "name": "巫师4",
+          "count": 5,
+          "summary": "《巫师4》支线将成核心，开发团队将负责支线与主线并行，目标是从团队配置、开放世界探索到调查玩法全面超越《巫师3》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007",
           "count": 2,
-          "summary": "“无限”专家模式将定档2027年2月4日；骁龙手机跑《魔兽世界》35帧帧生成可开但体验堪忧",
+          "summary": "《007》续作剧情曝光，初代伏笔延续并与电影无关，独立推进故事；或与《古墓丽影》联动，IO CEO称不排除邦德与劳拉同款的可能性。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "叙世沙",
+          "count": 2,
+          "summary": "《叙世沙》首曝PV与实机，采用三人混抽牌库机制与双天赋分支构筑，玩家化身法师，在银鸥群岛加冕为王，2027年登陆PC与移动端。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "1000xRESIST",
+          "count": 1,
+          "summary": "Epic圣诞每日神秘喜加一送出该科幻叙事冒险游戏，限时24小时免费领取，截止12月21日0:00，领取后永久保留。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "2026中国游戏产业报告",
+          "count": 1,
+          "summary": "《2026中国游戏产业报告》发布，2026年市场实际销售收入3714.19亿元，同比增长5.88%，用户规模6.87亿人，创双创历史新高。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "DayZ",
+          "count": 1,
+          "summary": "《DayZ》之父的潜艇管理新作《Torpedia》开启早期访问，售价19.95美元，玩家需在漏水的潜艇管理船员、电量和船体。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA3",
+          "count": 1,
+          "summary": "三上真司曾录《GTA3》画面，恳请卡普空社长推动本地化。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "LOL2",
+          "count": 1,
+          "summary": "大师兄试玩《LOL2》，游戏改动巨大，老玩家可能难适应，上线后口碑恐两极分化。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "P5X",
+          "count": 1,
+          "summary": "《P5X》官方宣布《女神异闻录3 Reload（P3R）》伊丽莎白于12月24日作为联动角色参战。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "刺客信条",
+          "count": 1,
+          "summary": "曝初代《刺客信条》从零重制，20周年庆阿泰尔将回归，玩家重返大马士革与耶路撒冷。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "原子之心",
+          "count": 1,
+          "summary": "《原子之心：The CUBE》新作公开25分钟实机，展示其独特的世界设定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "咒术回战 激斗：幸存潮汐",
+          "count": 1,
+          "summary": "“熊猫”“东堂葵”确定作为可操作角色参战，于2027年发售时登场，分别具备砸地与瞬移换位能力。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "夜魔侠",
+          "count": 1,
+          "summary": "Insomniac Games考虑为PS5开发《夜魔侠(Daredevil)》独立游戏，传闻目标2028年发售，含开放世界地狱厨房与近战格斗系统。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "如龙：极3",
+          "count": 1,
+          "summary": "《如龙：极3》《如龙3外传 Dark Ties》原声带登顶PS游戏音乐大赏2026综合榜。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "孤岛危机4",
+          "count": 1,
+          "summary": "Crytek为支援《猎杀：对决1896》与CryEngine更新，暂时放缓《孤岛危机4》开发，项目未取消，灵山岛技术回归提供重启舞台。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "article_count": 47,
+      "game_count": 32,
+      "untagged_count": 9,
+      "digest": "当日游侠网共发布47条新闻，涉及32款游戏，未指向具体游戏9条。当天新闻聚焦多款游戏动态，包括《异于天堂》系列相关的试玩评分与内容规划、多款游戏发售或试玩及销量情况、《巫师4》的迭代与反派动向、众多魂系与游戏系列开发动态等，整体呈现游戏行业在试玩反馈、发售节奏、新品进展及玩家互动等方向的多元发展态势。",
+      "digest_source": "llm",
+      "input_hash": "b38d106ff002a765",
+      "game_digests": [
+        {
+          "name": "异于天堂",
+          "count": 3,
+          "summary": "PS试玩评分跌破4分，GOG喜加一，如龙工作室新作呈现难度与内容规划特点",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战神：劳菲",
+          "count": 3,
+          "summary": "预购额约2000万美元领跑2027PS5榜单，新作延期至5月20日，部分预购订单遭取消",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师4",
+          "count": 2,
+          "summary": "为4秒青草试炼镜头打磨近50版，实现近50次迭代，新反派设定引发热议",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黑暗之魂",
+          "count": 2,
+          "summary": "传三部曲将登陆Switch 2，先数字版后发实体，网传同步推出尚未官宣",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007",
+          "count": 1,
+          "summary": "IOI确认续作开发中，Epic喜加一，关联多款新游戏动态",
+          "summary_source": "llm"
+        },
+        {
+          "name": "007：初露锋芒",
+          "count": 1,
+          "summary": "IO Interactive与亚马逊米高梅确认续作进入开发阶段，由原团队打造",
           "summary_source": "llm"
         },
         {
           "name": "42中队",
           "count": 1,
-          "summary": "定档2027年6月30日，最低需16G内存和200G空间，发售支持完整VR",
+          "summary": "延期十余年《星际公民：42中队》定档2027年6月30日，通过Steam与RSI平台推出",
+          "summary_source": "llm"
+        },
+        {
+          "name": "FF7 重生",
+          "count": 1,
+          "summary": "成为“明知不好还在玩”的典范，与《刺客信条》等被点名探讨",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Fate",
+          "count": 1,
+          "summary": "索尼JRPG《Fate》重制试玩版免费上线，可玩至首轮圣杯战争结束并继承存档",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Vampire Party",
+          "count": 1,
+          "summary": "独立开发商上架新作并开启Steam首发48小时限时免费",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "网友伪造陶德负面评价引发玩家反向看好，同时吐槽等待时间长",
+          "summary_source": "llm"
+        },
+        {
+          "name": "古剑",
+          "count": 1,
+          "summary": "《古剑》入围TapTap年度大赏提名，官方致谢玩家并承诺打磨",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宇宙机器人",
+          "count": 1,
+          "summary": "TGA年度最佳入库PS Plus，二、三档会员可玩，官方安利新PS5玩家",
+          "summary_source": "llm"
+        },
+        {
+          "name": "幻兽帕鲁",
+          "count": 1,
+          "summary": "Epic商城操作失误下架该作及与《堡垒之夜》联动，活动遭叫停",
+          "summary_source": "llm"
+        },
+        {
+          "name": "幽游白书",
+          "count": 1,
+          "summary": "《幽游白书》新手游公布，主视觉同步亮相，聚焦热血战斗剧情",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "article_count": 112,
+      "game_count": 82,
+      "untagged_count": 25,
+      "digest": "2026年12月18日当天，行业整体围绕多款游戏的更新、特色发布与争议展开，涵盖游戏行业多个领域，各游戏在具体动态上各有亮点，同时部分项目存在口碑或体验争议，整体呈现动态多元、参与度较高的局面。",
+      "digest_source": "llm",
+      "input_hash": "900047314ef01197",
+      "game_digests": [
+        {
+          "name": "仁王3",
+          "count": 2,
+          "summary": "《仁王3》新补丁上线，夺旗动作调整并修复装备BUG，覆盖PS5与Steam平台，内容集中在第二弹DLC“天草大乱”",
+          "summary_source": "llm"
+        },
+        {
+          "name": "原子之心",
+          "count": 2,
+          "summary": "《原子之心》撤离新作主打60人不限时撤离，旋转立方体与动态天气是亮点，付费发售并规划长期更新；新作女角色臀部走姿引发海外玩家社区争议",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 2,
+          "summary": "2026年Steam大奖提名公布，入围年度游戏，评选第十届且奖项扩充至14个，“名作堂奖”首次设立，投票窗口与Steam冬季特卖同时开启",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想",
+          "count": 2,
+          "summary": "系列40周年纪念年开幕直播今晚日本时间19点、北京时间今晚18点播出，平台为YouTube官方频道，名为纪念直播 feat. 狩野英孝的暴击一击",
+          "summary_source": "llm"
+        },
+        {
+          "name": "魔兽世界",
+          "count": 2,
+          "summary": "“无限”专家模式定档2027年2月4日太平洋标准时间15:00上线，骁龙手机经项目可运行客户端达35帧但体验堪忧",
+          "summary_source": "llm"
+        },
+        {
+          "name": "1666：阿姆斯特丹",
+          "count": 1,
+          "summary": "首个大型更新上线，0.3.0版本新增旧教堂街区，可探索范围扩大两倍，同步优化战斗并追加伦勃朗相关剧情",
+          "summary_source": "llm"
+        },
+        {
+          "name": "42中队",
+          "count": 1,
+          "summary": "定档2027年6月30日，最低门槛需16G内存和200G空间，发售支持完整VR",
           "summary_source": "llm"
         },
         {
@@ -34,73 +266,43 @@
         {
           "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
           "count": 1,
-          "summary": "2027年3月25日发售，为华丽枪战动作游戏，全面进化的破坏美学",
+          "summary": "2027年3月25日正式发售，世嘉与IGGYMOB/Lithium-for-earth联合发行，负责本作在日本及其他亚洲市场销售，兼具全面进化的破坏美学",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Noita",
+          "count": 1,
+          "summary": "七年攻坚成陪跑，知名肉鸽《Noita》像素级物理模拟获大量玩家，像素眼睛纹样是萦绕社区七年的未解谜题",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫称《OD》进入打磨阶段，主打未知恐怖，合作阵容已公开",
+          "summary": "小岛秀夫称《OD》进入打磨阶段，主打未知恐怖，想让玩家玩后连敲门声都发怵，合作阵容已公开",
           "summary_source": "llm"
         },
         {
           "name": "X4：基石",
           "count": 1,
-          "summary": "本体一折平史低，10.00大版本已在路上，是越玩越长等的太空模拟作品",
+          "summary": "本体一折平史低，2018年发售至今走八个年头仍稳定扩张宇宙，适合太空模拟品类中“越玩越长”的作品",
           "summary_source": "llm"
         },
         {
           "name": "inZOI（云族裔）",
           "count": 1,
-          "summary": "推出全新DLC“迈向星途”及12月更新，新增城市、职业玩法，Mac版本支持游戏内模组",
+          "summary": "推出全新DLC“迈向星途”，新增全新城市及演员、艺人相关职业玩法，Mac版本加入游戏内模组支持，作为抢先体验限定福利免费获取",
           "summary_source": "llm"
         },
         {
           "name": "人类 2",
           "count": 1,
-          "summary": "发布《大自然》加长版实机预告片，呈现适应气候的文明新挑战",
+          "summary": "发布《大自然》加长版实机预告片，展现自然塑造世界、文明在适应中书写历史，应对气候变迁带来的新战略挑战",
           "summary_source": "llm"
         },
         {
           "name": "人类守护者",
           "count": 1,
-          "summary": "8.0更新“穿越计划”，为抢先体验第十次大型更新，上线一年Steam玩家累计游玩约2500万小时、人均超55小时",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "12月18日推送Ver.3.00.02更新，覆盖PS5与Steam，内容集中在第二弹DLC“天草大乱”动作调整与装备BUG修复",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "工作室负责人离职，初代元老回归救场，新作转交动视Methodical，莱托暂未受邀",
-          "summary_source": "llm"
-        },
-        {
-          "name": "兔兔秘密花园",
-          "count": 1,
-          "summary": "2027年支持中文，四人麻将新作可喝酒、出千，登陆Steam与Switch数字版",
-          "summary_source": "llm"
-        },
-        {
-          "name": "全面战争：战锤40000",
-          "count": 1,
-          "summary": "最新视频及《全面战争：中世纪3》新资讯公开，《全面战争》年末展示与分享直播回放上线",
-          "summary_source": "llm"
-        },
-        {
-          "name": "匹诺曹的谎言",
-          "count": 1,
-          "summary": "续作线索指向奥兹国，新商标曝光，已全面开发，或明年首曝",
-          "summary_source": "llm"
-        },
-        {
-          "name": "反恐精英2",
-          "count": 1,
-          "summary": "登顶2026电竞奖金榜，赛事总奖金超《英雄联盟》2.5倍，位居2026年所有电竞项目之首",
+          "summary": "推出8.0更新“穿越计划”，为抢先体验以来第十次大型更新，上线一年Steam玩家累计游玩约2500万小时、人均超55小时",
           "summary_source": "llm"
         }
       ]
@@ -707,107 +909,6 @@
           "name": "指环王",
           "count": 1,
           "summary": "水晶动力与中土世界企业合作的新作《指环王：莱戈拉斯》官网更新情报。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "article_count": 109,
-      "game_count": 67,
-      "untagged_count": 27,
-      "digest": "TGA 2026颁奖典礼于12月11日举行，多款重磅新作公布，GTA6斩获年度大奖与最佳叙事，国产武侠动作游戏《影之刃零》获最佳动作游戏，FromSoftware的《黄昏血族》公布NS2限定版，IO Interactive的《007 初露锋芒》公布首个DLC，Hazelight的《双人成行2》定档2028年，Turtle Rock的《喋血复仇2》公布，Mundfish的《原子之心：The CUBE》首曝实机，Playground Games的《地平线6》公布首个DLC，CDPR的《巫师4》公布最新预告，卡普空的《逆转裁判：下一章》压轴公布，史克威尔艾尼克斯公布《FF7：启示》PC配置。",
-      "digest_source": "llm",
-      "input_hash": "797bdc1d0ab6de87",
-      "game_digests": [
-        {
-          "name": "黄昏血族",
-          "count": 3,
-          "summary": "任天堂公布《黄昏血族》主题限定版NS 2，定于2027年3月18日在日本发售，含税定价62980日元，与游戏本体同日上市，但限定主机套装不附带游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "007 初露锋芒",
-          "count": 2,
-          "summary": "IO Interactive与亚马逊米高梅工作室公布《007 初露锋芒》首个零零委托「阿列夫之王」，Doja Cat与莱尼·克拉维茨加盟出演，2027年2月推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA6",
-          "count": 2,
-          "summary": "TGA 2026年度游戏奖项正式揭晓，《GTA6》拿下分量最重的年度游戏大奖，随后又摘得最佳叙事奖，击败《007：初露锋芒》《控制：共振》《生化危机：安魂曲》与《黎明行者之血》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 2,
-          "summary": "TGA2026现场官宣DC格斗新作《不义联盟3》，放出首支预告，定档2027年4月27日发售，故事发生在前作九年之后，深陷创伤的超人推行高压统治，蝙蝠侠集结反抗势力与之对抗。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心：The CUBE",
-          "count": 2,
-          "summary": "Mundfish于TGA 2026首曝《原子之心：The CUBE》实机演示，揭晓旋转世界，游戏定于2027年发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "双人成行2",
-          "count": 2,
-          "summary": "Hazelight Studios与EA联合揭晓《双人成行》续作《It Takes Another Two》，预计2028年发售，登陆Steam、PS5、Xbox Series X|S与Switch 2平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "古墓丽影：亚特兰蒂斯遗迹",
-          "count": 2,
-          "summary": "TGA 2026现场，《古墓丽影：亚特兰蒂斯遗迹》放出全新剧情预告，本作由Crystal Dynamics联合Flying Wild Hog开发、Amazon Game Studios发行，是对1996年初代开山之作的重新演绎。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "喋血复仇2",
-          "count": 2,
-          "summary": "由《求生之路》原班开发团队龟岩工作室打造的合作射击新作《喋血复仇2》在2026年TGA颁奖典礼上正式公布，首支预告片同步曝光，游戏定于2027年5月27日登陆PC、PS5及Xbox Series X|S平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "地平线6",
-          "count": 2,
-          "summary": "微软Xbox与Playground Games在TGA 2026上宣布，《极限竞速：地平线6》首个DLC扩展包“赛车手乐园”将于2027年1月21日正式上线，同时官宣底盘霓虹灯功能将于1月21日免费更新。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 2,
-          "summary": "CD Projekt RED公布了《巫师4》全新宣传片，随后官方释出多张4K级高清截图，希里与回归的“白狼”杰洛特均在其中，游戏登陆PC、PS5和XSX平台，发售时间定在2028年。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃",
-          "count": 2,
-          "summary": "TGA2026最佳动作游戏由《影之刃零》获得，国产大作《影之刃零》获得最佳动作游戏奖，制作人梁其伟特意用中文感谢了一直以来支持他的中国玩家，以及创意监制甄子丹先生。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "由灵游坊开发的3A武侠动作游戏《影之刃零》获得了今年的「最佳动作游戏」奖项，主播徐静雨在直播中高度肯定了拿下最佳动作游戏的《影之刃零》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "战神：劳菲",
-          "count": 2,
-          "summary": "TGA公布《战神：劳菲》预告，2027年5月PS5独占，死后世界存在真死，菲拥有多样战斗能力，随后公布故事预告片，进一步展示了这款系列新作的设定方向。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "逆转裁判",
-          "count": 2,
-          "summary": "卡普空带来压轴惊喜，《逆转裁判：下一章》正式公开，成步堂龙一回归登场，这也是该系列自2017年之后推出的全新原作，巧舟发文感慨，感谢玩家支持。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FF7：启示",
-          "count": 1,
-          "summary": "史克威尔艾尼克斯公布《FF7：启示》PC版存储要求，作为重制三部曲的收官之作，本作需要250GB固态硬盘空间。",
           "summary_source": "llm"
         }
       ]

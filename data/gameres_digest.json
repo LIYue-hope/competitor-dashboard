@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-20T00:55:03.140529+00:00",
+  "generated_at": "2026-12-21T01:32:04.025776+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-21",
+      "article_count": 4,
+      "game_count": 0,
+      "untagged_count": 4,
+      "digest": "12月21日 游资网 共 4 条新闻，涉及 0 款游戏。另有 4 条未指向具体游戏的行业或平台资讯。当天的内容包括「12月21日—12月27日共有27款游戏开测｜GameRes」。未指向具体游戏的内容占当天的 100%。",
+      "digest_source": "rules",
+      "input_hash": "9498e525cb69aa9e",
+      "game_digests": []
+    },
     {
       "date": "2026-12-18",
       "article_count": 11,
@@ -182,47 +192,6 @@
           "count": 1,
           "summary": "从《风云》到游戏政策落地，再到AI的起源游戏，呈现《风云》关联游戏政策落地及DeepMind AI起源相关话题动态。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-11",
-      "article_count": 8,
-      "game_count": 5,
-      "untagged_count": 3,
-      "digest": "当日游资网发布8条新闻，共涉及5款游戏，核心围绕游戏产品动态展开，其中3条为未指向具体游戏的总体信息，其余报道覆盖游戏上新、平台上线、机制创新、销量表现等方向，整体呈现产品动态活跃、市场信息更新及时的态势。",
-      "digest_source": "llm",
-      "input_hash": "7180a85c63f6ce67",
-      "game_digests": [
-        {
-          "name": "小骑士冲冲冲",
-          "count": 1,
-          "summary": "三线分屏+15人小队！《小骑士冲冲冲》的魔兽卡牌有点新意！。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "机动战士高达 激战任务 3",
-          "count": 1,
-          "summary": "《机动战士高达 激战任务 3》Fami 通试玩前瞻：大胆改变是一把双刃剑。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "装备大师",
-          "count": 1,
-          "summary": "《装备大师》12 月 12 日登陆 Steam ，一人一月、99% AI 制作的像素动作肉鸽。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "酒鬼女神的酒诡",
-          "count": 1,
-          "summary": "全球登顶，百万销量，《酒鬼女神的酒诡》有诡计！。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "镇魂街王者归来",
-          "count": 1,
-          "summary": "《镇魂街王者归来》今日全平台上线！热血再战，超能打的正版镇魂街IP动作手游来了！。",
-          "summary_source": "rules"
         }
       ]
     }

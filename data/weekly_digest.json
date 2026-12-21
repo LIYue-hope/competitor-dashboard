@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-14T10:29:10.009329+00:00",
-  "week_start": "2026-12-07",
-  "week_end": "2026-12-13",
-  "article_count": 2291,
-  "game_count": 291,
-  "digest": "上周游戏行业资讯总量达2291条，涉及291款游戏，其中《GTA6》以195条资讯领跑热度榜，顽皮狗前开发者称其叙事手法与团队过往做法相近，PC玩家用5060 8G显卡通关游戏引发热议，两位主演在TGA同框引发恋情猜测，Take-Two还就非官方PC移植向Cloudflare投诉。网易《无限大》以17条资讯位居次席，发布8分钟新预告展示女主角、两城玩法与武术流派，预约量突破3000万并冲刺3500万目标，PS5再获限时独占大作，实机演示惊艳全场引发玩家对比GTA6的讨论。国产虚幻5新作《白银之城》以5条资讯位列第三，PS5版开放预载容量低于65.8GB，联机模式加长预告公布，全球预约突破3500万，PS评分高达96%。《影之刃零》以72条资讯位列第四，斩获TGA 2026年度最佳动作游戏大奖，并发布支线攻略与战斗思路指南。《巫师4》以64条资讯位列第五，剧情宣传片全实机渲染，Lady Gaga加盟饰演原创怪物角色，官网确认伊欧菲斯回归，上架24小时获100万愿望单。此外，《芙娅之魂》、《三国志：王道天下》、《愤怒的小鸟：经典归来》、《星眠》及《漫画群星：大集结》也位列榜单前列。",
+  "generated_at": "2026-12-21T01:33:26.037000+00:00",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "article_count": 2037,
+  "game_count": 289,
+  "digest": "上周游戏行业资讯总量达2037条，涉及289款游戏，热度榜前三名分别为网易《无限大》、漫塔游戏《白银之城》和CDPR《巫师4》。网易《无限大》表现抢眼，凭借PS5全球愿望单排名第二及登顶日本预购榜首的佳绩，预约量突破429万；漫塔游戏《白银之城》首日下载破千万，全球营收逾七成来自PC端，官方随后致歉并公布优化路线；CDPR《巫师4》则因坚持扩展猎魔人学派、重制旧怪物及制作人谈及BioWare倒下等话题引发热议。国产游戏《影之刃零》热度持续走高，接连斩获外媒PCGamesN年度游戏、TGA获奖及Steam大奖年度最佳提名；《异于天堂》公布PC配置并上线免费序章试玩，但画面审美引发争议；《给他爱6》因直播受限及非官方PC移植版体验接近XSX引发关注。此外，《三国志：王道天下》、《愤怒的小鸟：经典归来》、《漫画群星：大集结》及《星眠》也位列热度榜前列。",
   "digest_source": "llm",
   "heat_formula": "热度 = 资讯量 30% + 跨源覆盖 15% + 预约量 18% + 社区（周内新增关注/评价/讨论）15% + TapTap 榜单名次 12% + 官方动态 7% + 评测讨论 3%；各项先对数归一（资讯满格 200 条），缺测的维度计 0、不倒扣，满分 100。",
-  "input_hash": "9576adeba097792e",
+  "input_hash": "5d09481b2ca70451",
   "hot_ranking": [
     {
       "rank": 1,
       "name": "无限大",
-      "heat_score": 80.1,
-      "media_count": 17,
-      "source_count": 5,
-      "reservation_label": "421万",
-      "follow_delta_label": "15万",
+      "heat_score": 56.3,
+      "media_count": 3,
+      "source_count": 1,
+      "reservation_label": "429万",
+      "follow_delta_label": "8万",
       "best_rank": 1,
       "rank_lists": [
         "reserve"
@@ -24,56 +24,82 @@
       "official_count": 0,
       "news": [
         {
-          "title": "网易《无限大》势头太猛！全网预约破3000万大关",
-          "url": "https://www.gamersky.com/news/202612/2266686.shtml",
+          "title": "网易《无限大》火爆了！PS5全球愿望单排第二",
+          "url": "https://www.gamersky.com/news/202612/2268583.shtml",
           "source": "游民星空",
-          "published_at": "2026-12-13"
+          "published_at": "2026-12-15"
         },
         {
-          "title": "预约3000万达成！《无限大》解锁奖励 冲刺3500万目标",
-          "url": "https://www.ali213.net/news/html/2026-12/1061565.html",
-          "source": "游侠网",
-          "published_at": "2026-12-13"
+          "title": "网易《无限大》登顶PS5预购榜首！日本玩家爱疯了",
+          "url": "https://www.gamersky.com/news/202612/2268575.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-15"
         }
       ]
     },
     {
       "rank": 2,
       "name": "白银之城",
-      "heat_score": 49.9,
-      "media_count": 5,
-      "source_count": 2,
+      "heat_score": 52.8,
+      "media_count": 23,
+      "source_count": 5,
       "reservation_label": null,
-      "follow_delta_label": "32万",
+      "follow_delta_label": null,
       "best_rank": 1,
       "rank_lists": [
         "hot",
         "new"
       ],
-      "official_count": 9,
+      "official_count": 5,
       "news": [
         {
-          "title": "《白银之城》PS5版开放完整预载，容量略低于65.8GB，12月14日发售",
-          "url": "https://www.3dmgame.com/news/202612/3963128.html",
-          "source": "3DMGame",
-          "published_at": "2026-12-13"
+          "title": "《白银之城》上线次日光速优化 移除地图、背包读条",
+          "url": "https://www.gamersky.com/news/202612/2269308.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-16"
         },
         {
-          "title": "《白银之城》全新预告片登陆TGA 2026，全球预约突破3500万!",
-          "url": "https://www.gamersky.com/news/202612/2265779.shtml",
+          "title": "国产美女新游《白银之城》公测！日本制作人都玩了",
+          "url": "https://www.gamersky.com/news/202612/2266966.shtml",
           "source": "游民星空",
-          "published_at": "2026-12-11"
+          "published_at": "2026-12-14"
         }
       ]
     },
     {
       "rank": 3,
-      "name": "芙娅之魂",
-      "heat_score": 41.2,
+      "name": "巫师4",
+      "heat_score": 40.6,
+      "media_count": 91,
+      "source_count": 4,
+      "reservation_label": null,
+      "follow_delta_label": null,
+      "best_rank": null,
+      "rank_lists": [],
+      "official_count": 0,
+      "news": [
+        {
+          "title": "原著作者都不认可！《巫师4》坚持改动引争议",
+          "url": "https://www.gamersky.com/news/202612/2275096.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-20"
+        },
+        {
+          "title": "《巫师4》有望登陆Switch 2！CDPR回应了",
+          "url": "https://www.gamersky.com/news/202612/2268897.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "name": "三国志：王道天下",
+      "heat_score": 39.1,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "47万",
-      "follow_delta_label": "3万",
+      "reservation_label": "29万",
+      "follow_delta_label": "1万",
       "best_rank": 3,
       "rank_lists": [
         "reserve"
@@ -82,40 +108,14 @@
       "news": []
     },
     {
-      "rank": 4,
-      "name": "GTA6",
-      "heat_score": 41.1,
-      "media_count": 195,
-      "source_count": 3,
-      "reservation_label": null,
-      "follow_delta_label": null,
-      "best_rank": null,
-      "rank_lists": [],
-      "official_count": 0,
-      "news": [
-        {
-          "title": "《GTA6》发售三周迎来三次大更新，最新补丁修复三处剧情卡关",
-          "url": "https://www.3dmgame.com/news/202612/3963124.html",
-          "source": "3DMGame",
-          "published_at": "2026-12-13"
-        },
-        {
-          "title": "《GTA6》横扫TGA争议不断！部分玩家不接受:有黑幕",
-          "url": "https://www.gamersky.com/news/202612/2266256.shtml",
-          "source": "游民星空",
-          "published_at": "2026-12-12"
-        }
-      ]
-    },
-    {
       "rank": 5,
-      "name": "三国志：王道天下",
-      "heat_score": 39.5,
+      "name": "愤怒的小鸟：经典归来",
+      "heat_score": 37.2,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "27万",
+      "reservation_label": "30万",
       "follow_delta_label": "2万",
-      "best_rank": 5,
+      "best_rank": 15,
       "rank_lists": [
         "reserve"
       ],
@@ -124,26 +124,11 @@
     },
     {
       "rank": 6,
-      "name": "愤怒的小鸟：经典归来",
-      "heat_score": 38.8,
+      "name": "漫画群星：大集结",
+      "heat_score": 36.6,
       "media_count": 0,
       "source_count": 0,
-      "reservation_label": "28万",
-      "follow_delta_label": "3万",
-      "best_rank": 10,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 7,
-      "name": "星眠",
-      "heat_score": 35.7,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "24万",
+      "reservation_label": "50万",
       "follow_delta_label": "2万",
       "best_rank": 20,
       "rank_lists": [
@@ -153,11 +138,11 @@
       "news": []
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "影之刃零",
-      "heat_score": 35.5,
-      "media_count": 72,
-      "source_count": 3,
+      "heat_score": 36.0,
+      "media_count": 40,
+      "source_count": 4,
       "reservation_label": null,
       "follow_delta_label": null,
       "best_rank": null,
@@ -165,40 +150,51 @@
       "official_count": 0,
       "news": [
         {
-          "title": "梁其伟确认：《影之刃零》发售10小时即回本！",
-          "url": "https://www.gamersky.com/news/202612/2266178.shtml",
+          "title": "《影之刃零》\"少主\"又更新了！丽江古城妆造太惊艳",
+          "url": "https://www.gamersky.com/news/202612/2269015.shtml",
           "source": "游民星空",
-          "published_at": "2026-12-12"
+          "published_at": "2026-12-16"
         },
         {
-          "title": "《影之刃零》4K材质mod更新：大影境又大又清晰！",
-          "url": "https://www.gamersky.com/news/202612/2263473.shtml",
+          "title": "梁其伟已不在乎《影之刃零》销量！只求青史留名 最怕爆暗雷",
+          "url": "https://www.gamersky.com/news/202612/2267062.shtml",
           "source": "游民星空",
-          "published_at": "2026-12-09"
+          "published_at": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "name": "异于天堂",
+      "heat_score": 35.0,
+      "media_count": 30,
+      "source_count": 4,
+      "reservation_label": null,
+      "follow_delta_label": null,
+      "best_rank": null,
+      "rank_lists": [],
+      "official_count": 0,
+      "news": [
+        {
+          "title": "《异于天堂》试玩版&主题曲均已上线 晒愿望单送CDK",
+          "url": "https://www.gamersky.com/news/202612/2273283.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-18"
+        },
+        {
+          "title": "《异于天堂》免费序章试玩登陆主机 通关并继承存档可解锁竹刀",
+          "url": "https://www.3dmgame.com/news/202612/3963541.html",
+          "source": "3DMGame",
+          "published_at": "2026-12-18"
         }
       ]
     },
     {
       "rank": 9,
-      "name": "漫画群星：大集结",
-      "heat_score": 35.0,
-      "media_count": 0,
-      "source_count": 0,
-      "reservation_label": "49万",
-      "follow_delta_label": "1万",
-      "best_rank": 23,
-      "rank_lists": [
-        "reserve"
-      ],
-      "official_count": 0,
-      "news": []
-    },
-    {
-      "rank": 10,
-      "name": "巫师4",
+      "name": "给他爱6",
       "heat_score": 34.9,
-      "media_count": 64,
-      "source_count": 3,
+      "media_count": 125,
+      "source_count": 2,
       "reservation_label": null,
       "follow_delta_label": null,
       "best_rank": null,
@@ -206,18 +202,33 @@
       "official_count": 0,
       "news": [
         {
-          "title": "《巫师4》希里感情线惹争议！接受双性恋设定？",
-          "url": "https://www.gamersky.com/news/202612/2266251.shtml",
+          "title": "《给他爱6》更新放缓！不再一周一更 没毛病了？",
+          "url": "https://www.gamersky.com/news/202612/2275237.shtml",
           "source": "游民星空",
-          "published_at": "2026-12-12"
+          "published_at": "2026-12-20"
         },
         {
-          "title": "谷歌上线《巫师4》猎狮鹫小游戏 击败数全球共享",
-          "url": "https://www.3dmgame.com/news/202612/3963041.html",
-          "source": "3DMGame",
-          "published_at": "2026-12-11"
+          "title": "《给他爱6》后劲太大 发售三周其他游戏没能抢回人气",
+          "url": "https://www.gamersky.com/news/202612/2275224.shtml",
+          "source": "游民星空",
+          "published_at": "2026-12-20"
         }
       ]
+    },
+    {
+      "rank": 10,
+      "name": "星眠",
+      "heat_score": 34.6,
+      "media_count": 0,
+      "source_count": 0,
+      "reservation_label": "25万",
+      "follow_delta_label": "1万",
+      "best_rank": 21,
+      "rank_lists": [
+        "reserve"
+      ],
+      "official_count": 0,
+      "news": []
     }
   ]
 }
