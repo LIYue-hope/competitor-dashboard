@@ -1,18 +1,77 @@
 {
-  "generated_at": "2026-12-21T01:32:04.025776+00:00",
+  "generated_at": "2026-12-22T03:39:34.267457+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-21",
-      "article_count": 4,
-      "game_count": 0,
+      "date": "2026-12-22",
+      "article_count": 6,
+      "game_count": 2,
       "untagged_count": 4,
-      "digest": "12月21日 游资网 共 4 条新闻，涉及 0 款游戏。另有 4 条未指向具体游戏的行业或平台资讯。当天的内容包括「12月21日—12月27日共有27款游戏开测｜GameRes」。未指向具体游戏的内容占当天的 100%。",
-      "digest_source": "rules",
-      "input_hash": "9498e525cb69aa9e",
-      "game_digests": []
+      "digest": "今日游戏行业资讯主要围绕两款手游展开，《盛世天下》与《花开时见你》均有重要动态。前者总制作人Demi在创造全球销量纪录后荣获“年度游戏制作人”称号，后者则于12月22日全平台公测，主打治愈种花与实物福利。",
+      "digest_source": "llm",
+      "input_hash": "893a8502e99f34e1",
+      "game_digests": [
+        {
+          "name": "盛世天下",
+          "count": 1,
+          "summary": "总制作人Demi在创造全球销量纪录后荣获“年度游戏制作人”称号。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "花开时见你",
+          "count": 1,
+          "summary": "《花开时见你》12月22日全平台公测，推出真花、黄金、奢品等实物及游戏内福利，邀人气创作者加盟，主打一花三态、花田经营等治愈玩法。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "article_count": 11,
+      "game_count": 3,
+      "untagged_count": 8,
+      "digest": "今日游戏资讯主要围绕三款新作展开，其中《我要去修行》上线即登顶微信小游戏畅销榜第3，网易《雾海之下》定于1月25日开启二测，而《原子之心：The CUBE》则因独特的变形地图与机械风结合受到关注。",
+      "digest_source": "llm",
+      "input_hash": "fad20e753bc1c8eb",
+      "game_digests": [
+        {
+          "name": "原子之心：The CUBE",
+          "count": 1,
+          "summary": "试玩版展现出意料之外的发展方向，其独具一格的变形地图与未来机械风碰撞出别致的火花。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "我要去修行",
+          "count": 1,
+          "summary": "上线即冲入微信小游戏畅销榜第3，玩法以单角色养成过渡到宗门整体育成为核心，融合文字Mud、开箱模式及多角色战斗。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "雾海之下",
+          "count": 1,
+          "summary": "网易雷火织屋开发的搜打撤游戏，走轻松萌系路线，凭绘本美术、料理核心战斗及家园等撤离后玩法区别于传统同类，将于1月25日开启二测。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "article_count": 1,
+      "game_count": 1,
+      "untagged_count": 0,
+      "digest": "当日游资网发布1条新闻，围绕《叙世沙》的实机玩法解析展开，该报道聚焦三人混抽、双天赋构筑等肉鸽卡牌构筑内容，揭示了该游戏在实际玩法中的具体设计特点与构筑方式，整体信息聚焦于游戏玩法解析层面，为读者提供了对《叙世沙》玩法细节的解读。",
+      "digest_source": "llm",
+      "input_hash": "5a18f721d746f775",
+      "game_digests": [
+        {
+          "name": "叙世沙",
+          "count": 1,
+          "summary": "《叙世沙》实机玩法解析 三人混抽与双天赋构筑揭秘。",
+          "summary_source": "rules"
+        }
+      ]
     },
     {
       "date": "2026-12-18",

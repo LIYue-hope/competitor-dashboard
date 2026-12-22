@@ -1,100 +1,19 @@
 {
-  "crawled_at": "2026-12-21T01:05:14.825104+00:00",
+  "crawled_at": "2026-12-22T03:16:50.493340+00:00",
   "days": [
     {
-      "date": "2026-12-21",
-      "date_label": "12月21日 今天",
-      "games": [
-        {
-          "game_name": "三国志：王道天下-12月24日上线",
-          "categories": [
-            "SLG",
-            "三国",
-            "战争"
-          ],
-          "score": "6.9",
-          "event_desc": "18:00 预下载，12月24日上线",
-          "status_tag": null,
-          "detail_url": "https://www.3839.com/a/195425.htm",
-          "publisher": null,
-          "reservation_count": "32888",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "花开时见你",
-          "categories": [
-            "模拟经营",
-            "温馨治愈",
-            "休闲"
-          ],
-          "score": "8.8",
-          "event_desc": "08:00 预下载，12月22日上线",
-          "status_tag": null,
-          "detail_url": "https://www.3839.com/a/204895.htm",
-          "publisher": null,
-          "reservation_count": null,
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "明日特攻队2-丧尸末日",
-          "categories": [
-            "射击",
-            "割草",
-            "末日"
-          ],
-          "score": null,
-          "event_desc": "10:00 预下载，12月22日上线",
-          "status_tag": null,
-          "detail_url": "https://www.3839.com/a/200660.htm",
-          "publisher": null,
-          "reservation_count": "29275",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "缠重山4须弥劫",
-          "categories": [
-            "解谜",
-            "脑洞",
-            "悬疑"
-          ],
-          "score": null,
-          "event_desc": "10:00 上线试玩",
-          "status_tag": null,
-          "detail_url": "https://www.3839.com/a/204734.htm",
-          "publisher": null,
-          "reservation_count": "888",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "私立爆狼学园",
-          "categories": [
-            "Roguelite",
-            "狼人杀",
-            "推理"
-          ],
-          "score": null,
-          "event_desc": "海外上线，具体几点待定",
-          "status_tag": null,
-          "detail_url": "https://www.3839.com/a/207087.htm",
-          "publisher": "ギガビットゲームラボ",
-          "reservation_count": "46",
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-22",
-      "date_label": "12月22日 明天",
+      "date_label": "12月22日 今天",
       "games": [
         {
-          "game_name": "花开时见你",
+          "game_name": "花开时见你-预下载",
           "categories": [
             "模拟经营",
             "温馨治愈",
             "休闲"
           ],
-          "score": "8.8",
-          "event_desc": "10:00 正式上线",
+          "score": "8.9",
+          "event_desc": "09:00 正式上线",
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/204895.htm",
           "publisher": null,
@@ -113,8 +32,38 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/200660.htm",
           "publisher": null,
-          "reservation_count": "29275",
+          "reservation_count": null,
           "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "西游奇妙冒险-预下载",
+          "categories": [
+            "策略",
+            "冒险",
+            "探索"
+          ],
+          "score": null,
+          "event_desc": "09:00 正式上线",
+          "status_tag": null,
+          "detail_url": "https://www.3839.com/a/202482.htm",
+          "publisher": null,
+          "reservation_count": null,
+          "has_afk_grinding_tag": true
+        },
+        {
+          "game_name": "字将三国",
+          "categories": [
+            "Roguelike",
+            "策略",
+            "三国"
+          ],
+          "score": null,
+          "event_desc": "08:00 上线试玩",
+          "status_tag": null,
+          "detail_url": "https://www.3839.com/a/207564.htm",
+          "publisher": "昇云游戏",
+          "reservation_count": null,
+          "has_afk_grinding_tag": true
         },
         {
           "game_name": "时空之镜",
@@ -128,7 +77,7 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/175681.htm",
           "publisher": "湖南快乐芒果互娱科技有限公司",
-          "reservation_count": "4233",
+          "reservation_count": null,
           "has_afk_grinding_tag": false
         },
         {
@@ -143,14 +92,14 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/201480.htm",
           "publisher": "上海逗视网络科技有限公司",
-          "reservation_count": "142",
+          "reservation_count": "150",
           "has_afk_grinding_tag": false
         }
       ]
     },
     {
       "date": "2026-12-23",
-      "date_label": "12月23日 后天",
+      "date_label": "12月23日 明天",
       "games": [
         {
           "game_name": "时空之镜",
@@ -164,7 +113,7 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/175681.htm",
           "publisher": "湖南快乐芒果互娱科技有限公司",
-          "reservation_count": "4233",
+          "reservation_count": null,
           "has_afk_grinding_tag": false
         },
         {
@@ -179,28 +128,28 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/201480.htm",
           "publisher": "上海逗视网络科技有限公司",
-          "reservation_count": "142",
+          "reservation_count": "150",
           "has_afk_grinding_tag": false
         }
       ]
     },
     {
       "date": "2026-12-24",
-      "date_label": "12月24日 周四",
+      "date_label": "12月24日 后天",
       "games": [
         {
-          "game_name": "三国志：王道天下-12月24日上线",
+          "game_name": "三国志：王道天下-预下载",
           "categories": [
             "SLG",
             "三国",
             "战争"
           ],
-          "score": "6.9",
+          "score": "7.1",
           "event_desc": "10:00 正式上线",
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/195425.htm",
           "publisher": null,
-          "reservation_count": "32888",
+          "reservation_count": null,
           "has_afk_grinding_tag": false
         },
         {
@@ -232,7 +181,7 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/208106.htm",
           "publisher": null,
-          "reservation_count": "17429",
+          "reservation_count": "18276",
           "has_afk_grinding_tag": false
         }
       ]
@@ -274,7 +223,43 @@
           "status_tag": null,
           "detail_url": "https://www.3839.com/a/207396.htm",
           "publisher": "Sunapie Games",
-          "reservation_count": "74",
+          "reservation_count": "80",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "date_label": "12月28日 下周一",
+      "games": [
+        {
+          "game_name": "甄嬛传",
+          "categories": [
+            "休闲",
+            "模拟经营",
+            "养成"
+          ],
+          "score": null,
+          "event_desc": "00:00 预下载，12月29日上线",
+          "status_tag": null,
+          "detail_url": "https://www.3839.com/a/202061.htm",
+          "publisher": "雷霆游戏",
+          "reservation_count": "836",
+          "has_afk_grinding_tag": false
+        },
+        {
+          "game_name": "雷霆战机：集结",
+          "categories": [
+            "策略",
+            "动作",
+            "竞技"
+          ],
+          "score": null,
+          "event_desc": "海外上线，具体几点待定",
+          "status_tag": null,
+          "detail_url": "https://www.3839.com/a/209208.htm",
+          "publisher": "Dream Game HK",
+          "reservation_count": "38",
           "has_afk_grinding_tag": false
         }
       ]
