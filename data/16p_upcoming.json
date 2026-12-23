@@ -1,59 +1,34 @@
 {
-  "crawled_at": "2026-12-22T03:17:46.323071+00:00",
+  "crawled_at": "2026-12-23T02:12:12.410099+00:00",
   "days": [
     {
-      "date": "2026-12-22",
-      "date_label": "12月22日 今天",
+      "date": "2026-12-23",
+      "date_label": "12月23日 今天",
       "games": [
         {
-          "game_name": "花开时见你",
+          "game_name": "开个洗浴城",
           "categories": [
-            "模拟经营",
-            "种田",
-            "收集",
-            "放置",
-            "治愈"
+            "模拟",
+            "TapTap制造"
           ],
-          "score": "8.4",
-          "release_date": "2026-12-22",
+          "score": "8.8",
+          "release_date": "2026-12-23",
           "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1960529.html",
-          "publisher": "Guangzhou Mengqu Information Technology Co., Ltd.",
-          "is_major_publisher": false,
-          "has_afk_grinding_tag": true
-        },
-        {
-          "game_name": "明日特攻队2",
-          "categories": [
-            "射击",
-            "割草",
-            "末日",
-            "Roguelike"
-          ],
-          "score": "7.8",
-          "release_date": "2026-12-22",
-          "status_tag": "上线",
-          "detail_url": "https://www.16p.com/1959928.html",
-          "publisher": "广州真格互娱网络科技有限公司",
+          "detail_url": "https://www.16p.com/1967833.html",
+          "publisher": "头号玩咖工作室",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "date_label": "12月23日 明天",
-      "games": [
+        },
         {
           "game_name": "斗阵序列",
           "categories": [
             "策略",
+            "塔防",
             "Q版",
             "合成",
-            "三国",
-            "塔防"
+            "三国"
           ],
-          "score": "8.2",
+          "score": "7.7",
           "release_date": "2026-12-23",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1965217.html",
@@ -85,7 +60,7 @@
             "像素",
             "角色扮演"
           ],
-          "score": "8.2",
+          "score": "8.1",
           "release_date": "2026-12-23",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1956337.html",
@@ -115,8 +90,26 @@
     },
     {
       "date": "2026-12-24",
-      "date_label": "12月24日 后天",
+      "date_label": "12月24日 明天",
       "games": [
+        {
+          "game_name": "连连特工队",
+          "categories": [
+            "益智",
+            "消除",
+            "休闲",
+            "二次元",
+            "都市",
+            "回合制"
+          ],
+          "score": null,
+          "release_date": "2026-12-24",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1967844.html",
+          "publisher": "时迹网络",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
+        },
         {
           "game_name": "三国志:王道天下",
           "categories": [
@@ -132,7 +125,7 @@
           "release_date": "2026-12-24",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1946038.html",
-          "publisher": "哔哩哔哩游戏",
+          "publisher": "Shanghai Hode Information Technology Co.,Ltd.",
           "is_major_publisher": false,
           "has_afk_grinding_tag": false
         },
@@ -154,8 +147,27 @@
     },
     {
       "date": "2026-12-25",
-      "date_label": "12月25日 周五",
+      "date_label": "12月25日 后天",
       "games": [
+        {
+          "game_name": "深渊怪奇谭",
+          "categories": [
+            "二次元",
+            "Roguelike",
+            "刷宝",
+            "奇幻",
+            "TapTap制造",
+            "冒险",
+            "角色扮演"
+          ],
+          "score": null,
+          "release_date": "2026-12-25",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1967831.html",
+          "publisher": "星尾座",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": true
+        },
         {
           "game_name": "Tap Tap Fish",
           "categories": [
@@ -179,7 +191,7 @@
             "像素",
             "弹幕"
           ],
-          "score": "7.0",
+          "score": "7.2",
           "release_date": "2026-12-25",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1965020.html",
@@ -245,8 +257,29 @@
       ]
     },
     {
-      "date": "2026-12-28",
-      "date_label": "12月28日 下周一",
+      "date": "2026-12-27",
+      "date_label": "12月27日 周日",
+      "games": [
+        {
+          "game_name": "魔法星座",
+          "categories": [
+            "卡牌",
+            "收集",
+            "局外养成"
+          ],
+          "score": "7.1",
+          "release_date": "2026-12-27",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1957589.html",
+          "publisher": "游灵网络",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": true
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "date_label": "12月29日 下周二",
       "games": [
         {
           "game_name": "甄嬛传",
@@ -258,13 +291,47 @@
             "换装",
             "放置"
           ],
-          "score": "7.7",
-          "release_date": "2026-12-28",
+          "score": "7.6",
+          "release_date": "2026-12-29",
           "status_tag": "上线",
           "detail_url": "https://www.16p.com/1952908.html",
           "publisher": "雷霆游戏",
           "is_major_publisher": false,
           "has_afk_grinding_tag": true
+        },
+        {
+          "game_name": "英雄别乱走",
+          "categories": [
+            "角色扮演",
+            "放置",
+            "魔幻",
+            "自走棋",
+            "策略"
+          ],
+          "score": "7.6",
+          "release_date": "2026-12-29",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1958258.html",
+          "publisher": "慕恩凯克工作室",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": true
+        },
+        {
+          "game_name": "深色黎明:无垠",
+          "categories": [
+            "策略",
+            "角色扮演",
+            "探索",
+            "太空",
+            "战争"
+          ],
+          "score": "8.8",
+          "release_date": "2026-12-29",
+          "status_tag": "上线",
+          "detail_url": "https://www.16p.com/1954369.html",
+          "publisher": "星幻游戏",
+          "is_major_publisher": false,
+          "has_afk_grinding_tag": false
         }
       ]
     }
