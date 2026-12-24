@@ -1,18 +1,41 @@
 {
-  "generated_at": "2026-12-23T02:38:22.673393+00:00",
+  "generated_at": "2026-12-24T02:53:13.996647+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-23",
-      "article_count": 3,
+      "date": "2026-12-24",
+      "article_count": 6,
       "game_count": 1,
-      "untagged_count": 2,
-      "digest": "当天游资网发布3条新闻，共涉及1款游戏，主要围绕字节朝夕光年《不问凡尘》的AI游戏相关动态展开，重点阐述了该游戏在AI游戏论坛分享中展现的高销量与高好评情况，验证其商业化价值，整体信息聚焦于AI原生游戏的发展与成效。",
+      "untagged_count": 5,
+      "digest": "2026年12月24日，游资网当日发布6条新闻，涉及游戏仅1款，即三七互娱的《我在古代有座城》相关报道，该游戏成为当日焦点，产品表现突出，为国内SLG新游爆款，产品分析显示其冲进微信畅销榜前6，整体呈现游戏产品热度高、引流效应明显的态势。",
       "digest_source": "llm",
-      "input_hash": "8eaebc95ed3c85ef",
+      "input_hash": "327a8525b3a161bb",
       "game_digests": [
+        {
+          "name": "我在古代有座城",
+          "count": 1,
+          "summary": "三七互娱的SLG新游爆款：双平台小游戏畅销榜前列，《我在古代有座城》产品分析。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "article_count": 5,
+      "game_count": 2,
+      "untagged_count": 3,
+      "digest": "12月23日，游资网当天发布5条新闻，共涉及2款游戏，其中未指向具体游戏3条。其中《雨之城》相关报道提及米哈游与HoYoverse联合开发，聚焦角色纱雪中文配音Vlog上线；另一款游戏报道提及字节《不问凡尘》制作人分享AI游戏相关内容，重点讲述其AI生成的修仙RPG定价、销量与好评情况。整体围绕游戏动态与AI游戏商业化展开，聚焦多款游戏在具体场景下的运营与表现。",
+      "digest_source": "llm",
+      "input_hash": "acc500ce54d35f62",
+      "game_digests": [
+        {
+          "name": "Varsapura",
+          "count": 1,
+          "summary": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线。",
+          "summary_source": "rules"
+        },
         {
           "name": "不问凡尘",
           "count": 1,
@@ -232,47 +255,6 @@
           "name": "蔚蓝档案",
           "count": 1,
           "summary": "《蔚蓝档案》前主创和老东家彻底撕破脸，相关报道引发公众对相关人员过往创作取向的关注与讨论。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "article_count": 13,
-      "game_count": 5,
-      "untagged_count": 8,
-      "digest": "2026年12月14日游资网发布13条新闻，涉及游戏5款，涵盖Warframe、地渊珠宝匠、增量放置、深渊传奇：重响、风云，整体呈现不同游戏在内容、策略、机制等方向的动态，部分游戏聚焦新内容、深度玩法，部分涉及游戏政策与AI起源相关话题，市场资讯覆盖多元游戏方向。",
-      "digest_source": "llm",
-      "input_hash": "e2776589d83832ba",
-      "game_digests": [
-        {
-          "name": "Warframe",
-          "count": 1,
-          "summary": "《Warframe》Tau星系登顶Steam全球畅销榜TOP1，2026年12月9日推出陶星系年度版本，全平台免费上线并推出新剧情、新战甲、新玩法等内容，获TGA最佳社区支持提名。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "地渊珠宝匠",
-          "count": 1,
-          "summary": "在地下深处“一刀穷一刀富”，围绕赌石、手作与地下秘闻，呈现独立开发者宝石生意相关动态。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "增量放置",
-          "count": 1,
-          "summary": "爆米花“噼里啪啦”炸满屏，爽飞了《甜记爆米花》，主打一口热锅赚得盆满钵满的爆米花创业体验。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "深渊传奇：重响",
-          "count": 1,
-          "summary": "万代南梦宫在TGA颁奖典礼公布《深渊传奇：重响》，系原作时隔20多年的真正重制，画面升级，战斗、流程等有调整，接近新作规模。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "风云",
-          "count": 1,
-          "summary": "从《风云》到游戏政策落地，再到AI的起源游戏，呈现《风云》关联游戏政策落地及DeepMind AI起源相关话题动态。",
           "summary_source": "llm"
         }
       ]

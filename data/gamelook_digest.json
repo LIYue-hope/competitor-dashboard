@@ -1,23 +1,46 @@
 {
-  "generated_at": "2026-12-23T02:36:08.521324+00:00",
+  "generated_at": "2026-12-24T02:50:55.547214+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-23",
-      "article_count": 5,
+      "date": "2026-12-24",
+      "article_count": 3,
       "game_count": 1,
-      "untagged_count": 4,
-      "digest": "2026年12月23日共有5条 GameLook 新闻，其中涉及游戏1款，未指向具体游戏4条。当日核心围绕《太古绘卷》展开，内容聚焦其制作人茄子围绕AI协作的创作思路探讨，同时背景为2026年度中国游戏产业年会在上海徐汇区西岸国际会展中心举办，AI议题占比大幅提升且讨论深入，整体呈现游戏产业对AI应用与创作技术的关注升温态势。",
+      "untagged_count": 2,
+      "digest": "米哈游正式公布其UE5都市开放世界新作《雨之城》，该作被官方定义为旗舰级“压轴之作”。此外，今日GameLook共收录3条新闻，其中2条未指向具体游戏，仅1条涉及《雨之城》的定名动态。",
       "digest_source": "llm",
-      "input_hash": "ad84ba14f68b51c0",
+      "input_hash": "8644128c762275df",
       "game_digests": [
         {
-          "name": "太古绘卷",
+          "name": "雨之城",
           "count": 1,
-          "summary": "《太古绘卷》制作人茄子：如何用制作人思维与AI协作。",
-          "summary_source": "rules"
+          "summary": "米哈游UE5旗舰定名《雨之城》，官方将其定义为都市开放世界“压轴之作”。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "article_count": 7,
+      "game_count": 2,
+      "untagged_count": 5,
+      "digest": "2026年12月23日，游戏行业资讯主要聚焦于网易旗下PVE射击手游《命运：群星》宣布停运，该游戏国服上线仅十四个月便宣告终止运营。此外，在2026年度中国游戏产业年会上，《太吾绘卷》制作人茄子分享了如何利用制作人思维与AI协作进行游戏创作的观点。",
+      "digest_source": "llm",
+      "input_hash": "69c2fa70a8bd0117",
+      "game_digests": [
+        {
+          "name": "命运：群星",
+          "count": 1,
+          "summary": "网易旗下PVE射击手游《命运：群星》宣布停运，距离去年10月国服开服，运营时长刚刚十四个月。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "太吾绘卷",
+          "count": 1,
+          "summary": "《太吾绘卷》制作人茄子在2026年度中国游戏产业年会上分享了如何利用制作人思维与AI协作进行游戏创作的观点。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -192,53 +215,6 @@
           "count": 1,
           "summary": "《酒鬼女神的酒诡》一周Steam爆卖200万套！主题曲播放量3000万次。",
           "summary_source": "rules"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "article_count": 8,
-      "game_count": 6,
-      "untagged_count": 2,
-      "digest": "TGA 2026颁奖礼落幕，《影之刃零》与《燕云》武侠双喜临门，《穿越火线：潜伏》公布“异种Xeno”实机，拳头将《英雄联盟》与《云顶之弈》登陆Roblox，Sensor Tower数据显示《怪物猎人：旅人》11月出海收入跻身全球TOP5，Nexon回应《蔚蓝档案》前主创团队Dynamis One争议。",
-      "digest_source": "llm",
-      "input_hash": "565a2b1c4466d603",
-      "game_digests": [
-        {
-          "name": "Dressmaker",
-          "count": 1,
-          "summary": "数据分析指出女性向手游数量骤减，《Dressmaker》的出现为行业提供了新的希望与参考。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 1,
-          "summary": "TGA 2026颁奖礼上，《影之刃零》与《燕云》一同斩获大奖，被形容为武侠题材的双喜临门。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "怪物猎人：旅人",
-          "count": 1,
-          "summary": "Sensor Tower数据显示，该作在2026年11月成功出海，首次跻身全球手游收入榜TOP5。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "穿越火线：潜伏",
-          "count": 1,
-          "summary": "主创团队在TGA舞台发布“异种危机，死亡潜伏”预告，展示了游戏内“Xenon”敌人的实机画面。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "英雄联盟",
-          "count": 1,
-          "summary": "拳头公司宣布将《英雄联盟》与《云顶之弈》的定制版登陆Roblox平台，引发行业关注。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "蔚蓝档案",
-          "count": 1,
-          "summary": "制作人金用河针对前主创团队Dynamis One的争议事件回应称，对团队感到失望和被背叛。",
-          "summary_source": "llm"
         }
       ]
     }
