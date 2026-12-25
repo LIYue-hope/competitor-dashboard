@@ -1,17 +1,27 @@
 {
-  "generated_at": "2026-12-24T02:53:13.996647+00:00",
+  "generated_at": "2026-12-25T02:45:53.519703+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
+      "date": "2026-12-25",
+      "article_count": 7,
+      "game_count": 0,
+      "untagged_count": 7,
+      "digest": "12月25日 游资网 共 7 条新闻，涉及 0 款游戏。另有 7 条未指向具体游戏的行业或平台资讯。当天的内容包括「1750粉的日本Vtuber跨界做游戏：在过家家里藏了座黑童话棋盘」。未指向具体游戏的内容占当天的 100%。",
+      "digest_source": "rules",
+      "input_hash": "302a41a1fdddc9bc",
+      "game_digests": []
+    },
+    {
       "date": "2026-12-24",
-      "article_count": 6,
+      "article_count": 8,
       "game_count": 1,
-      "untagged_count": 5,
-      "digest": "2026年12月24日，游资网当日发布6条新闻，涉及游戏仅1款，即三七互娱的《我在古代有座城》相关报道，该游戏成为当日焦点，产品表现突出，为国内SLG新游爆款，产品分析显示其冲进微信畅销榜前6，整体呈现游戏产品热度高、引流效应明显的态势。",
-      "digest_source": "llm",
-      "input_hash": "327a8525b3a161bb",
+      "untagged_count": 7,
+      "digest": "12月24日 游资网 共 8 条新闻，涉及 1 款游戏。报道最集中的是《我在古代有座城》（1 条）。另有 7 条未指向具体游戏的行业或平台资讯。《我在古代有座城》方面的报道有「三七互娱的SLG新游爆款：双平台小游戏畅销榜前列，《我在古代有座城》产品分析」。",
+      "digest_source": "rules",
+      "input_hash": "2aa33a6c4859cbec",
       "game_digests": [
         {
           "name": "我在古代有座城",
@@ -214,47 +224,6 @@
           "name": "龙胤立志传",
           "count": 1,
           "summary": "TPP STUDIO制作人朱晨在2026 CiGA开发者大会上，分享开发《归家异途》系列、《龙胤立志传》三款作品的经验教训及独立游戏开发方法论。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "article_count": 8,
-      "game_count": 5,
-      "untagged_count": 3,
-      "digest": "2026-12-15当天游资网发布8条新闻，涉及游戏5款，其中未指向具体游戏的3条。围绕各类游戏动态展开，涵盖各类题材的玩法解析、主创专访、宣发与产品剖析，以及涉及争议内容的新闻，整体呈现各游戏在内容、玩法、商业与争议等方面各有展开的情况。",
-      "digest_source": "llm",
-      "input_hash": "363e8108340e09e7",
-      "game_digests": [
-        {
-          "name": "MONOMOON：幻月迷踪",
-          "count": 1,
-          "summary": "《MONOMOON：幻月迷踪》：众星捧月。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "喋血复仇2",
-          "count": 1,
-          "summary": "《喋血复仇2》由龟岩彻底想通，曾为《求生之路》初代缔造者，首次自主研发并独立发行此作品。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 1,
-          "summary": "TGA2026上《巫师4》发布全新预告，Lady Gaga跨界加盟引发全球玩家讨论，IGN专访其主创辟谣吸血鬼饰演猜测，揭秘合作幕后、希里战斗体系及杰洛特新作定位。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "篮球少女：飞跃巅峰",
-          "count": 1,
-          "summary": "拆解二次元女子篮球题材养成游戏《篮球少女：飞跃巅峰》的宣发、产品结构与商业化设计，分析其在二次元+体育赛道的产品特点。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "蔚蓝档案",
-          "count": 1,
-          "summary": "《蔚蓝档案》前主创和老东家彻底撕破脸，相关报道引发公众对相关人员过往创作取向的关注与讨论。",
           "summary_source": "llm"
         }
       ]

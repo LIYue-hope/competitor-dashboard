@@ -1,107 +1,196 @@
 {
-  "generated_at": "2026-12-24T02:49:27.472353+00:00",
+  "generated_at": "2026-12-25T02:42:37.299890+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-24",
-      "article_count": 25,
-      "game_count": 16,
+      "date": "2026-12-25",
+      "article_count": 21,
+      "game_count": 13,
       "untagged_count": 6,
-      "digest": "Epic商城今日免费赠送神秘游戏《Fortune Seller》，世嘉公布《女神异闻录4RE》将于2027年2月18日发售，Switch 2版定档5月20日。民间PC版《给他爱6》更新支持PS5手柄，育碧疑似泄露《刺客信条黑旗RE》Switch版信息。索尼公布《战神：劳菲》将于2027年5月20日发售，Playground Games展示《神鬼寓言》婚恋系统细节。此外，《塞尔达》真人电影预告播放量近4700万，《最终幻想7RE》销量破900万，《流放之路2》上线大更新，两款《海绵宝宝》游戏将登陆Switch 2。",
+      "digest": "12月25日游戏资讯聚焦于Epic商城《星之海》限时免费领取、《给他爱6》民间多人模式开测及专辑播放量破10亿，同时《赛博朋克2077》被曝将成Epic第十款免费游戏，此外《影之刃零》斩获GGA大奖，《昭和米国物语》制作完成，以及《超人》新作据传借鉴《声名狼藉》玩法。",
       "digest_source": "llm",
-      "input_hash": "a4d28006c17812d9",
+      "input_hash": "aa27d64359900c99",
       "game_digests": [
         {
-          "name": "Fortune Seller",
+          "name": "星之海",
           "count": 2,
-          "summary": "Epic游戏商城今日免费赠送神秘游戏《Fortune Seller》，领取时间仅限当天，下一款神秘游戏将于12月25日00:00开放领取。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女神异闻录4RE",
-          "count": 2,
-          "summary": "世嘉官方宣布《女神异闻录4重制版》将于2027年2月18日发售，全球心愿单数量突破200万，Switch 2版将于5月20日推出。",
+          "summary": "Epic游戏商城已开放领取《星之海》免费领，领取时间仅限今日一天，下一款神秘游戏将于12月26日00:00开放领取。",
           "summary_source": "llm"
         },
         {
           "name": "给他爱6",
           "count": 2,
-          "summary": "一名海外玩家称预购的《GTA6》快递信封被撕破，游戏盒破碎，盒内游戏兑换码已被使用。",
+          "summary": "《给他爱6》民间多人模式开测，单服最多512人，该模式受前作FiveM平台启发；专辑播放量突破10亿，位列游戏史第五。",
           "summary_source": "llm"
         },
         {
-          "name": "侏罗纪公园",
+          "name": "2077",
           "count": 1,
-          "summary": "Saber Interactive首席执行官马特·卡奇表示，团队对《侏罗纪公园：生存》的开发方向非常满意，部分演员名单将很快公布，但尚未公布发售时间。",
+          "summary": "玩家在《2077》赛博打工一周，全程未安装任何MOD，仅靠原版游戏体验普通人的日常生活。",
           "summary_source": "llm"
         },
         {
-          "name": "刺客信条黑旗RE",
+          "name": "GT",
           "count": 1,
-          "summary": "育碧巴西官方账号将任天堂eShop列入《刺客信条：黑旗 记忆重置》冬季促销名单，但游戏尚未在该商店上架，疑似文案失误。",
+          "summary": "《GT》制作人山内一典疑似用AI被喷，此次重新制作的是为纪念《GT赛车》系列诞生29周年而发布的贺图。",
           "summary_source": "llm"
         },
         {
           "name": "塞尔达",
           "count": 1,
-          "summary": "《塞尔达传说》真人电影首支正式预告片公布24个多小时后，YouTube上347个相关视频累计播放量接近4700万次。",
+          "summary": "《塞尔达》电影林克演员本杰明·安斯沃思表示，拍摄《塞尔达传说》真人电影是一次非常美妙的经历。",
           "summary_source": "llm"
         },
         {
-          "name": "巫师4",
+          "name": "影之刃零",
           "count": 1,
-          "summary": "《巫师4》游戏总监透露，团队将大幅升级怪物狩猎系统，重做水鬼等经典怪物外观，玩家可通过环境、声音和气味等线索追踪怪物。",
+          "summary": "《影之刃零》斩获GGA两项大奖，分别是最佳游戏设计和最佳动作游戏，颁奖方再发文祝贺。",
           "summary_source": "llm"
         },
         {
-          "name": "战神：劳菲",
+          "name": "昭和米国物语",
           "count": 1,
-          "summary": "索尼圣莫妮卡打造的《战神》系列新作《战神：劳菲》将于2027年5月20日独占登陆PS5平台。",
+          "summary": "《昭和米国物语》主要内容制作完成，进入细节优化阶段，跳过全部过场动画、只推进主线的游戏流程约为25小时。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想",
           "count": 1,
-          "summary": "《最终幻想：共鸣》制作人Keisuke Nakashima坦言，3D动作RPG门槛太高，团队选择了2D画面和回合制战斗，通过破防和幻影系统增加策略深度。",
+          "summary": "《最终幻想》制作人年度最佳竟是《给他爱6》小游戏，《极限竞速：地平线6》位居第二，攀岩游戏《孤山独影》排名第三。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想7RE",
           "count": 1,
-          "summary": "据海外网友分享的《Game Informer》杂志截图，《最终幻想7：重制版》累计销量已突破900万份，并被该杂志称为系列销售速度最快的作品。",
+          "summary": "《最终幻想7RE》制作人年度五佳公布！给他爱6第一，《塞尔达传说：时之笛》位居第三，独立游戏《喵喵的结合》也成功入选。",
           "summary_source": "llm"
         },
         {
-          "name": "流放之路2",
+          "name": "神鬼寓言4",
           "count": 1,
-          "summary": "《流放之路2》1.0.1版本补丁上线，新增两颗辅助宝石，开放三件暗金装备掉落，旋风斩基础伤害提高约28%。",
+          "summary": "《神鬼寓言4》鼓励玩家搞破坏，玩家可以花钱雇佣城镇传令官改变自身形象，重置当地居民对自己的评价。",
           "summary_source": "llm"
         },
         {
-          "name": "海绵宝宝",
+          "name": "赛博朋克2077",
           "count": 1,
-          "summary": "据零售商上架信息，《海绵宝宝：争霸比基尼海滩 再注水》预计于2027年3月左右登陆Switch 2，《海绵宝宝：宇宙摇摆》预计于同年6月推出，实体版均采用游戏钥匙卡。",
+          "summary": "曝Epic第10款游戏线索，有人推测或将送出《赛博朋克2077》，Epic Games Store圣诞免费游戏活动即将迎来第10款神秘作品。",
           "summary_source": "llm"
         },
         {
-          "name": "生化9",
+          "name": "超人",
           "count": 1,
-          "summary": "《生化危机：安魂曲》制作人透露，剧情DLC《斯宾塞的回响》将采用单主角设计，聚焦猎狼小队成员Canine的故事，将于2027年3月19日发售。",
+          "summary": "网传《超人》将推出游戏新作，剧情纳入DCU正史，据爆料游戏玩法借鉴了PS3时代的初代《声名狼藉》。",
           "summary_source": "llm"
         },
         {
-          "name": "碧之轨迹",
+          "name": "魂斗罗 铁血兵团",
           "count": 1,
-          "summary": "Falcom社长近藤季洋透露，《零之轨迹》重制版已进入开发初期，《空之轨迹 the 3rd》重制版可能调整部分剧情并增加小游戏，但《碧之轨迹》重制尚未正式公布。",
+          "summary": "《魂斗罗 铁血兵团》PC民间移植版来了，玩家只需共享四位数房间码，即可通过两台电脑远程合作闯关。",
           "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "article_count": 139,
+      "game_count": 50,
+      "untagged_count": 50,
+      "digest": "12月24日 游民星空 共 139 条新闻，涉及 50 款游戏。报道最集中的是《给他爱6》（20 条）、《塞尔达》（4 条）、《神鬼寓言》（4 条）。另有 50 条未指向具体游戏的行业或平台资讯。另外还有《Fortune Seller》（3 条）、《女神异闻录4RE》（3 条）、《巫师4》（3 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "fb8a2bdbbe4a397a",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 20,
+          "summary": "《给他爱6》女主真人出镜！原声歌曲官方MV发布；《给他爱6》民间PC版再更新！画质帧率再进化；最强《给他爱6》PC版凉了！作者直接清空社媒（当天共 20 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "塞尔达",
+          "count": 4,
+          "summary": "玩家唱衰《塞尔达》真人电影：大概率要扑 情怀救不了；《塞尔达》电影神级选角获玩家狂赞！公主美得惊艳；NS2已有21款《塞尔达》可玩！现在入手太值？（当天共 4 条）",
+          "summary_source": "rules"
         },
         {
           "name": "神鬼寓言",
+          "count": 4,
+          "summary": "《神鬼寓言》离婚还得付分手费！官方放手让玩家玩坏；《神鬼寓言》出轨玩法引热议：这么丑有出轨风险吗？；《神鬼寓言》可杀光一城成年人！空城后迁新人（当天共 4 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "Fortune Seller",
+          "count": 3,
+          "summary": "Epic喜加一马上过期！《Fortune Seller》只剩两小时；Epic神秘游戏喜加一！《Fortune Seller》免费领；Epic神秘游戏喜加一！《Fortune Seller》免费领。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "女神异闻录4RE",
+          "count": 3,
+          "summary": "《女神异闻录4RE》新片！大量实机画面 游戏支持中配；《女神异闻录4RE》新片来了！官宣愿望单破200万；Atlus新作势头太猛!《女神异闻录4RE》愿望单破200万。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "巫师4",
+          "count": 3,
+          "summary": "《巫师4》首发绝对不是\"半成品\"！CDPR力求不翻车；《巫师4》希里会迷失自我 游戏中确认有浴缸；《巫师4》怪物将更加恐怖逼真！经典怪物彻底重做。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "最终幻想",
+          "count": 3,
+          "summary": "《最终幻想》新作IGN试玩前瞻：开放世界让人担忧；《最终幻想》史低腰斩好价！游民今日冬促史低推荐；《最终幻想》制作人吐槽：现在动作RPG门槛太高！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "生化危机9",
+          "count": 3,
+          "summary": "《生化危机9》移除D加密实测！卡顿变少 低帧暴涨；《生化危机9》移除D加密 网友直呼这波明智！；《生化危机9》正式移除D加密！发售至今不过十个月。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "红色沙漠",
+          "count": 3,
+          "summary": "《红色沙漠》已疯狂更新65次！官方承认是有点急了；《红色沙漠》已疯狂更新65次！开发商有点后悔了；《红色沙漠》NS2版目标明年上半年！性能表现仍是谜。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "巫师",
+          "count": 2,
+          "summary": "《巫师》官方圣诞贺图来了！杰洛特、希里温馨同框；曝《巫师》经典衍生作新版本要来了！还是免费提升。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "流放之路2",
+          "count": 2,
+          "summary": "刷刷刷必备！《流放之路2》图鉴与市场行情工具上线；《流放之路2》大更新上线！多项技能加强。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "OD",
           "count": 1,
-          "summary": "Playground Games公布了《神鬼寓言》重启版的婚恋系统，玩家可以同时与多名NPC结婚，但出轨可能导致离婚并损失一半金币，游戏将于2027年2月23日发售。",
-          "summary_source": "llm"
+          "summary": "小岛秀夫手持Xbox手柄玩游戏！《OD》或已可以游玩。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "不在天上 不在地上",
+          "count": 1,
+          "summary": "国产历史奇幻新作首曝！《不在天上 不在地上》。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "丝之歌",
+          "count": 1,
+          "summary": "《丝之歌》两个DLC全免费太良心！玩家求着要付款。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "游民专访《仁王3》团队：感谢玩家们十年以来的支持。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -909,107 +998,6 @@
           "name": "复联5",
           "count": 1,
           "summary": "《漫威争锋》宣布美国队长最新联动制服将于12月18日正式上线，致敬漫威电影《复仇者联盟5：毁灭之日》。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "article_count": 134,
-      "game_count": 62,
-      "untagged_count": 48,
-      "digest": "今日游戏资讯聚焦《给他爱6》删减载具、万代CEO盛赞R星营销策略，以及《巫师4》中配确认与Lady Gaga加盟引发的争议。此外，《神界》公布90分钟实机演示，《仁王3》最终DLC定档，国产游戏《卫青传》Steam上线，《影之刃零》登顶PS5愿望单榜首，而《生化危机》重制版爆料维罗妮卡地图规模超新作。",
-      "digest_source": "llm",
-      "input_hash": "8b1cf191d278b6e0",
-      "game_digests": [
-        {
-          "name": "给他爱6",
-          "count": 9,
-          "summary": "玩家因露西亚是否毁了杰森人生展开激烈争论，双方各执一词。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 6,
-          "summary": "CDPR联席首席执行官Michał Nowakowski表示从《巫师3》到《巫师4》的飞跃程度堪比《给他爱6》从5到6的跨度。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 3,
-          "summary": "拉瑞安工作室确认本作将回到Rivellon的黑暗奇幻世界，演示将全程不剪辑，关键选择由现场观众决定。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 2,
-          "summary": "最终DLC将于12月17日推出，包含超过10小时剧情和100层终局挑战，每层探索战斗约需45至60分钟。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "卫青传",
-          "count": 2,
-          "summary": "《卫青传》今日曝光实机演示视频，展示朝堂权衡与江湖白刃玩法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堕落之主2",
-          "count": 2,
-          "summary": "开发商CI Games通过持续倾听玩家意见、改善游戏体验及重视社区交流，赢得了玩家信任，被玩家视为3A级游戏开发商与玩家沟通的典范。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "黑人老外当面盛赞《影之刃零》，制作人梁其伟对此表示害羞。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "无限大",
-          "count": 2,
-          "summary": "《无限大》是网易旗下Naked Rain工作室开发的游戏，将于2027年1月15日正式推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化",
-          "count": 2,
-          "summary": "爆料称两款《生化危机》重制版中，维罗妮卡的地图规模将超过《生化危机9》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "白银之城",
-          "count": 2,
-          "summary": "《白银之城》公测主题曲MV公开，由甜妹献唱。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "真三国无双：起源",
-          "count": 2,
-          "summary": "游戏刚入库时仅包含日语、韩语与英语三种语言，简体中文、繁体中文选项尚未收录。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "装甲核心：囚徒守夜",
-          "count": 2,
-          "summary": "海外博主汇总了FromSoftware新作《装甲核心：囚徒守夜》的最新采访内容与截图信息，确认体量巨大且高难战斗。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "Tech4Gamers报道《上古卷轴6》采用的Creation Engine 3引擎有望改进画面渲染、着色器和AI，实现更流畅的场景切换。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丝之歌",
-          "count": 1,
-          "summary": "外网玩家在挖掘《空洞骑士：丝之歌》本地化项目设置时，发现一个名为“STEEL”的神秘字段，疑似曝光了下一个DLC内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仙剑4重制",
-          "count": 1,
-          "summary": "IGN专访《仙剑奇侠传四：重制版》团队，制作人表示该作作为2007年经典国产RPG的完全重制作品，将注重情怀也注重体验。",
           "summary_source": "llm"
         }
       ]

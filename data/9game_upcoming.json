@@ -1,48 +1,9 @@
 {
-  "crawled_at": "2026-12-24T02:27:30.856603+00:00",
+  "crawled_at": "2026-12-25T02:25:10.858373+00:00",
   "days": [
     {
-      "date": "2026-12-24",
-      "date_label": "12月24日 今天",
-      "games": [
-        {
-          "game_name": "荣耀奇迹",
-          "categories": [
-            "卡牌"
-          ],
-          "score": null,
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/ryqj/",
-          "has_afk_grinding_tag": true
-        },
-        {
-          "game_name": "大当家之路",
-          "categories": [
-            "策略"
-          ],
-          "score": null,
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/dadangjiazhilu/",
-          "has_afk_grinding_tag": false
-        },
-        {
-          "game_name": "绝世烈火",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": null,
-          "event_desc": "打金送千万充值卡",
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/jueshiliehuo/",
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-25",
-      "date_label": "12月25日 明天",
+      "date_label": "12月25日 今天",
       "games": [
         {
           "game_name": "猛犸崛起",
@@ -168,7 +129,7 @@
             "角色扮演"
           ],
           "score": null,
-          "event_desc": "NS移植肉鸽",
+          "event_desc": "虚幻引擎肉鸽",
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/dhmw1/",
           "has_afk_grinding_tag": false
@@ -244,6 +205,74 @@
           "event_desc": "自由交易",
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/zgcj/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-13",
+      "date_label": "01月13日",
+      "games": [
+        {
+          "game_name": "魔法无敌",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "烈火传奇",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/mofawudi/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "date_label": "01月21日",
+      "games": [
+        {
+          "game_name": "英雄决战",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/atmyxjz/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "date_label": "01月22日",
+      "games": [
+        {
+          "game_name": "霸王",
+          "categories": [
+            "策略"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/sgzbwjq/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-29",
+      "date_label": "01月29日",
+      "games": [
+        {
+          "game_name": "仙逆：破境",
+          "categories": [
+            "卡牌"
+          ],
+          "score": null,
+          "event_desc": "仙逆正版手游",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/xnpj/",
           "has_afk_grinding_tag": false
         }
       ]

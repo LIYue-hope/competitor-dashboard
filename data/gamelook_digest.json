@@ -1,22 +1,57 @@
 {
-  "generated_at": "2026-12-24T02:50:55.547214+00:00",
+  "generated_at": "2026-12-25T02:43:29.384056+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-24",
-      "article_count": 3,
-      "game_count": 1,
-      "untagged_count": 2,
-      "digest": "米哈游正式公布其UE5都市开放世界新作《雨之城》，该作被官方定义为旗舰级“压轴之作”。此外，今日GameLook共收录3条新闻，其中2条未指向具体游戏，仅1条涉及《雨之城》的定名动态。",
+      "date": "2026-12-25",
+      "article_count": 5,
+      "game_count": 2,
+      "untagged_count": 3,
+      "digest": "2026年岁末国产游戏与动画领域动静颇大，盛趣游戏《传奇世界重制版》于12月24日正式上线新区“启元”，世纪华通旗下原班人马打造；与此同时，国产科幻动画《三体短篇集：平行之境》在流媒体平台发布，引发网友热议，被赞有《爱死机》那味儿。",
       "digest_source": "llm",
-      "input_hash": "8644128c762275df",
+      "input_hash": "00df8d5d85e4aa06",
       "game_digests": [
+        {
+          "name": "三体短篇集：平行之境",
+          "count": 1,
+          "summary": "《三体短篇集：平行之境》动画剧集发布，引发网友热议，被赞有《爱死机》那味儿。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "传奇世界重制版",
+          "count": 1,
+          "summary": "与玩家一年共筑之后《传奇世界重制版》今日正式上线，新区“启元”同步开启，游戏将于近期开放全新跨服世界“昊州”。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "article_count": 7,
+      "game_count": 3,
+      "untagged_count": 4,
+      "digest": "今日游戏行业资讯聚焦于米哈游新作定名、Cygames服务器维护及《塞尔达传说》电影预告片发布。米哈游宣布其UE5都市开放世界游戏定名为《雨之城》，Cygames在停服半个月后宣布《赛马娘》与《碧蓝幻想》恢复服务器，任天堂《塞尔达传说》电影首支预告片发布，实景质感获赞但加侬多夫选角引发争议。",
+      "digest_source": "llm",
+      "input_hash": "6cecaaafc470a9af",
+      "game_digests": [
+        {
+          "name": "塞尔达传说",
+          "count": 1,
+          "summary": "任天堂《塞尔达传说》电影首支预告片发布，实景质感获玩家赞誉，但加侬多夫选角引发争议。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "赛马娘",
+          "count": 1,
+          "summary": "Cygames在停服半个月后宣布《赛马娘》与《碧蓝幻想》恢复服务器。",
+          "summary_source": "llm"
+        },
         {
           "name": "雨之城",
           "count": 1,
-          "summary": "米哈游UE5旗舰定名《雨之城》，官方将其定义为都市开放世界“压轴之作”。",
+          "summary": "米哈游宣布其UE5都市开放世界游戏新作定名《雨之城》，被称作都市开放世界“压轴之作”。",
           "summary_source": "llm"
         }
       ]
@@ -192,29 +227,6 @@
           "count": 1,
           "summary": "OpenAI发布GPT-6.3 Astra后，有人仅用12小时便通过AI手搓出《赛博朋克2077》Demo。",
           "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "article_count": 7,
-      "game_count": 2,
-      "untagged_count": 5,
-      "digest": "2026-12-15当天GameLook发布7条新闻，涉及2款游戏，其中1款为《GTA6》重点报道，该作在TGA中斩获多项大奖且获得业内高度认可；另一款为《酒鬼女神的酒诡》，其一周Steam销量突破200万套，主题曲播放量达3000万次，相关数据亮眼且口碑良好。",
-      "digest_source": "llm",
-      "input_hash": "a74d29dcf1242548",
-      "game_digests": [
-        {
-          "name": "GTA6",
-          "count": 1,
-          "summary": "《GTA6》狂揽八项大奖，但今年TGA不止一个主角。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "酒鬼女神的酒诡",
-          "count": 1,
-          "summary": "《酒鬼女神的酒诡》一周Steam爆卖200万套！主题曲播放量3000万次。",
-          "summary_source": "rules"
         }
       ]
     }

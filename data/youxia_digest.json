@@ -1,189 +1,308 @@
 {
-  "generated_at": "2026-12-24T02:45:42.158176+00:00",
+  "generated_at": "2026-12-25T02:39:57.765462+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-24",
-      "article_count": 18,
-      "game_count": 12,
-      "untagged_count": 5,
-      "digest": "灵游坊宣布《影之刃零》音乐会将于2027年1月8日在广州开启，门票12月25日开售，并计划推出实体盘；卡普空公布《大神》20周年AR联动活动；Atlus宣布《女神异闻录4重制版》愿望单突破200万；国产侦探RPG《白银之城》在日韩市场表现亮眼；Epic开启《Fortune Seller》免费领取；北濑佳范确认《FF7重制版》终章将于2027年4月发售；卡普空《生化危机 安魂曲》Steam版遭破解，资源76GB已流出。",
+      "date": "2026-12-25",
+      "article_count": 20,
+      "game_count": 16,
+      "untagged_count": 4,
+      "digest": "2026年12月25日游戏行业资讯丰富，既有《上古世纪编年史》销量未达预期导致架构重组，也有《孤胆车神：幻影之城》宣布停服。新作方面，《堕落之主2》迎来新音频总监，Epic开启免费送《星之海》，Steam收入榜《极限竞速：地平线6》登顶。此外，《王者荣耀》重回全球手游收入榜首，《穿越火线》3A新作公开新图，《英雄联盟电竞经理》宣布停运。",
       "digest_source": "llm",
-      "input_hash": "a4864a71434c27ed",
+      "input_hash": "11aa7a5c18bd4d26",
+      "game_digests": [
+        {
+          "name": "上古世纪编年史",
+          "count": 1,
+          "summary": "《上古世纪编年史》抢先体验销量远低于预期，XLGAMES宣布重组架构，承诺继续打磨并保障运营，后续将登陆多平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "亡魂计划",
+          "count": 1,
+          "summary": "《亡魂计划》PS5免费试玩版上线，主打精密瞄准与一击倒地，包含场景互动，游戏仍在开发中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堕落之主2",
+          "count": 1,
+          "summary": "前索尼音效负责人杰雷米·武约出任《堕落之主2》音频总监，将负责最终混音，游戏定于2027年4月发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "孤胆车神：幻影之城",
+          "count": 1,
+          "summary": "Level Infinite与Gameloft宣布，开放世界犯罪题材手游《孤胆车神：幻影之城》将于2027年2月22日停止运营。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师",
+          "count": 1,
+          "summary": "《巫师》官方发布圣诞贺图，杰洛特与希里围炉同框，温馨画面中暗藏怪物剪影，节日氛围与危机并存。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "心灵杀手2",
+          "count": 1,
+          "summary": "Epic游戏商城将在12月26日揭晓假日活动第10款神秘免费游戏，泄露元数据显示该游戏不向俄罗斯和白俄罗斯开放。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星之海",
+          "count": 1,
+          "summary": "Epic限时免费送出回合制RPG《星之海》，仅今日可领，下一款神秘游戏将于12月26日公布。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "杀戮地带2",
+          "count": 1,
+          "summary": "开发者 dodoflump 发布非官方原生移植项目 K2XPC，将 PS3 独占射击游戏《杀戮地带 2》带到 Windows、macOS 和 Linux。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "极限竞速：地平线6",
+          "count": 1,
+          "summary": "2026年Steam收入榜出炉，《极限竞速：地平线6》强势登顶，《红色沙漠》《生化危机9》分列二三。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "王者荣耀",
+          "count": 1,
+          "summary": "《王者荣耀》拿下2026手游收入榜首，逾12亿美元重回第一，中国厂商占前十六席。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "穿越火线",
+          "count": 1,
+          "summary": "《穿越火线》IP首款3A买断制单机新作《穿越火线：潜伏》公开双主角新图：雇佣兵莱拉与保卫者特工克罗斯从敌对立场被迫结盟。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "红色沙漠",
+          "count": 1,
+          "summary": "《红色沙漠》官方承认推进过急，发售以来更新65次，后续将聚焦核心改动，并总结经验用于新项目。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "英雄联盟电竞经理",
+          "count": 1,
+          "summary": "腾讯宣布手游《英雄联盟电竞经理》将于2027年1月26日11时正式停止运营，停服原因是游戏开发及运营策略调整。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "风潮归处1940",
+          "count": 1,
+          "summary": "Steam页面公开，这是一款以民国澳门为背景的横版本格推理游戏，双主角调查离奇命案。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黄昏血族",
+          "count": 1,
+          "summary": "FromSoftware开发的Switch 2独占多人动作游戏《黄昏血族》定档2027年3月18日，外媒发文探讨其能否重现魂系魅力。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "article_count": 81,
+      "game_count": 61,
+      "untagged_count": 17,
+      "digest": "今日游戏资讯聚焦于《影之刃零》音乐会开票及实体盘发售计划，同时《最终幻想7：启示》试玩版与总监通关51次的新闻引发关注。此外，《三国志：王道天下》公测、《命运方舟》Part2定档以及《GT 赛车》因AI贺图争议重制等动态也占据重要版面。",
+      "digest_source": "llm",
+      "input_hash": "dc8c3692e93f4a56",
       "game_digests": [
         {
           "name": "影之刃零",
           "count": 2,
-          "summary": "灵游坊携手保利演艺官宣「爱恨纵横·听音寻心」音乐会，首站广州定档2027年1月8日，门票将于12月25日12:15开售，官方同步开启实体盘计划。",
+          "summary": "官方宣布将于2027年开启广州、上海、北京三城巡演，首站定档明年1月8日，门票将于12月25日开售，同时确认明年将发售实体盘。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想7：启示",
+          "count": 2,
+          "summary": "IGN试玩版评测指出新角色希德与文森特表现出彩，但支线提示打乱节奏；总监滨口直树透露已通关51次，全流程耗时超100小时。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "界之轨迹2",
+          "count": 2,
+          "summary": "Falcom公开主线进度90%的情报，本作将创系列新纪录；社长近藤季洋透露莉夏S技实为《零之轨迹》重制版的视觉概念图。",
           "summary_source": "llm"
         },
         {
           "name": "FF7 重制版",
           "count": 1,
-          "summary": "北濑佳范确认FF7重制版立项即规划为三部曲，终章将于2027年4月多平台发售。",
+          "summary": "北濑佳范确认该作立项之初即规划为原生三部曲，受写实画面影响体量庞大，终章定于2027年4月多平台发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "FF7RE",
+          "count": 1,
+          "summary": "Game Informer杂志称该作全球累计销量已超900万份，被定义为系列史上“卖得最快”的作品。",
           "summary_source": "llm"
         },
         {
           "name": "Fortune Seller",
           "count": 1,
-          "summary": "Epic游戏商城开启第八弹喜加一，哥特风古董经营游戏《Fortune Seller》即日起可免费领取，限时24小时。",
+          "summary": "Epic游戏商城开启第八弹免费领取活动，哥特风古董经营游戏《Fortune Seller》即日起可免费领取，支持中文，限时24小时。",
           "summary_source": "llm"
         },
         {
-          "name": "RE4 重制版",
+          "name": "GT赛车",
           "count": 1,
-          "summary": "《生化危机4重制版》新MOD修复引擎隐藏路径追踪，优化光影并支持DLSS功能。",
+          "summary": "系列制作人山内一典因29周年纪念贺图存在AI生成痕迹引发争议，随后紧急撤下并放出重新制作的版本。",
           "summary_source": "llm"
         },
         {
-          "name": "塞尔达传说：黄昏公主",
+          "name": "三国志：王道天下",
           "count": 1,
-          "summary": "外媒Nintendo Life发文表示，在《时之笛》重制版带动下，《黄昏公主》是下一部最值得重制的作品。",
+          "summary": "由光荣特库摩正版授权、哔哩哔哩游戏发行的策略旗舰SLG《三国志：王道天下》今日正式开启全平台公测。",
           "summary_source": "llm"
         },
         {
-          "name": "大神",
+          "name": "侏罗纪公园：生存",
           "count": 1,
-          "summary": "卡普空推出《大神》20周年昼神温泉AR联动活动，设有笔神AR、集章打卡与限定周边，活动将于明年1月开启。",
+          "summary": "Saber Interactive首席执行官马特·卡奇表示团队耗费很长时间才找到满意方向，目前对现状“非常、非常满意”。",
           "summary_source": "llm"
         },
         {
-          "name": "女神异闻录4重制版",
+          "name": "刺客信条：黑旗RE",
           "count": 1,
-          "summary": "Atlus官方宣布《女神异闻录4 Revival》全平台愿望单登记量已突破200万。",
+          "summary": "育碧巴西官方社交账号在宣传促销时提到任天堂eShop，引发玩家猜测该重制版将登陆Switch 2，但官方从未官宣。",
           "summary_source": "llm"
         },
         {
-          "name": "异于天堂",
+          "name": "古墓丽影",
           "count": 1,
-          "summary": "《异于天堂》登顶PS港服预购榜，日服标准版与豪华版包揽前两名，美服位列第八。",
+          "summary": "外媒Game Informer放出《古墓丽影：亚特兰蒂斯遗迹》PS5版实机片段，评价画面尚可，但敌人AI呆滞、动作僵硬。",
           "summary_source": "llm"
         },
         {
-          "name": "最终幻想7：启示",
+          "name": "古墓丽影：亚特兰蒂斯遗迹",
           "count": 1,
-          "summary": "IGN试玩版评测表示，新角色希德和文森特表现出彩，但五台后的支线提示打乱了主线节奏。",
+          "summary": "开发商Flying Wild Hog确认将于2027年3月2日GDC期间举办开发专题讲座。",
           "summary_source": "llm"
         },
         {
-          "name": "独自游戏",
+          "name": "只狼：永不言败",
           "count": 1,
-          "summary": "《独自游戏》Steam试玩上线，新增剧情与新手模式，声优小见川千明加盟，预计2027年发售。",
+          "summary": "改编自《只狼：影逝二度》的动画电影公布了全新主宣传片，定档明年1月6日开播。",
           "summary_source": "llm"
         },
         {
-          "name": "生化危机 安魂曲",
+          "name": "命运方舟",
           "count": 1,
-          "summary": "卡普空生存恐怖大作《生化危机：安魂曲》Steam版遭C-S组发布破解，资源大小76GB。",
+          "summary": "Smilegate宣布Part2将于2027年1月20日上线，带来玩法重构、新职业、同伴系统及活动，官方同步开放通讯订阅。",
           "summary_source": "llm"
         },
         {
-          "name": "白银之城",
+          "name": "土豆兄弟",
           "count": 1,
-          "summary": "国产侦探RPG《白银之城》全球热销，日韩成绩亮眼，官方称开发并未刻意瞄准特定海外市场。",
+          "summary": "开发商Evil Empire宣布暂停Steam创意工坊接收新内容，原因是AI恶意MOD激增，团队担心玩家安全，每日新增恶意MOD已达临界点。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-23",
-      "article_count": 38,
-      "game_count": 25,
-      "untagged_count": 12,
-      "digest": "当日整体情况为游侠网发布38条新闻，覆盖25款游戏，其中未指向具体游戏的12条，涉及巫师4、Project G.G.、人中之龙、伊苏、十字军之王3、堕落之主、塞尔达传说、巫师、影之刃零、抓抓地牢、方舟：生存飞升、星球大战：旧共和国武士重制版、星空、森林守望、水之纪元等，多款游戏动态涵盖开发、销量、限制及更新等，整体围绕游戏动态展开。",
+      "article_count": 70,
+      "game_count": 43,
+      "untagged_count": 23,
+      "digest": "2026-12-23当日游侠网发布新闻总数70条，涉及游戏43款，其中23条未指向具体游戏。当日围绕Project G.G.暂停开发、塞尔达传说系列销量突破、巫师4叙事与结局调整、神鬼寓言新机制与重启版情报、OW玩家争议、Varsapura发布角色Vlog、不义联盟3皮肤泄露、人中之龙负责人道歉、伊苏新作开发、十字军之王3抗AI、堕落之主销量、堡垒之夜AI条款更新、宇宙机器人销量与营收、巫师新三部曲计划、异于天堂试玩演示等多方面展开，呈现游戏产业多类动态。",
       "digest_source": "llm",
-      "input_hash": "8351ad581068958d",
+      "input_hash": "4f1150f0b4b61cb5",
       "game_digests": [
         {
-          "name": "巫师4",
+          "name": "Project G.G.",
           "count": 2,
-          "summary": "外媒猜测借助天球交汇兼顾前作不同结局，CDPR称已有办法承接巫师3多结局，希里无法阻止灾难，重在找寻自我；游戏确认非线性叙事，希里两大区域顺序随便玩，核心为选择与后果，大部分内容不必按固定顺序推进。",
+          "summary": "游侠晚报：《Project G.G.》暂停开发 PS5新破解工具；白金工作室因基础太脆弱暂停《Project G.G.》开发！。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "塞尔达传说",
+          "count": 2,
+          "summary": "《塞尔达传说》电影预告中多处景色酷似《指环王》中土，系列游戏全球销量已突破1.63亿份",
           "summary_source": "llm"
         },
         {
-          "name": "Project G.G.",
+          "name": "巫师4",
+          "count": 2,
+          "summary": "外媒猜测借助天球交汇兼顾前作不同结局，游戏确认希里两大区域顺序随便玩，核心为非线性、选择与后果",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神鬼寓言",
+          "count": 2,
+          "summary": "外媒汇总重启版情报，新恋爱机制曝光且不会设置硬性限制，同时伴随败露沉重风险",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OW",
           "count": 1,
-          "summary": "游侠晚报显示白金工作室暂停《Project G.G.》开发，PS5新破解工具即将登场，知名主播xQc复刻独立游戏惹怒开发者。",
+          "summary": "玩家投入2000小时仍给差评，前《OW》总监发文谈争议",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Varsapura",
+          "count": 1,
+          "summary": "米哈游与HoYoverse联合开发《雨之城》发布角色纱雪Vlog视频",
+          "summary_source": "llm"
+        },
+        {
+          "name": "不义联盟3",
+          "count": 1,
+          "summary": "《不义联盟3》绿灯侠皮肤泄露，哈尔·乔丹确认参战",
           "summary_source": "llm"
         },
         {
           "name": "人中之龙",
           "count": 1,
-          "summary": "曾说过女粉全离开也无所谓！《人中之龙》负责人道歉，其开发方横山昌义12月9日发文祝贺《人中之龙 极3/人中之龙3外传 Dark Ties》原声带获PSG大赏2026第1名。",
+          "summary": "RGG工作室制作总指挥发文祝贺《人中之龙3外传 Dark Ties》原声带获PlayStation Game Music大赏2026第1名",
           "summary_source": "llm"
         },
         {
           "name": "伊苏",
           "count": 1,
-          "summary": "40周年献礼？《伊苏》新作确认开发，屠龙剑、京都迷城及原创新作在推进，五年开发计划排满。",
+          "summary": "Falcom社长访谈透露伊苏新作启动，屠龙剑、京都迷城及原创新作推进，五年开发计划排满",
           "summary_source": "llm"
         },
         {
           "name": "十字军之王3",
           "count": 1,
-          "summary": "《十字军之王3》三大模组团队集体抗议AI，坚持纯人工，相关模组方表示将继续开发但拒绝使用AI。",
+          "summary": "三大模组团队集体抗议Paradox使用AI生成内容，相关团队坚持纯人工",
           "summary_source": "llm"
         },
         {
           "name": "堕落之主",
           "count": 1,
-          "summary": "《堕落之主》全球销量破300万，玩家超900万，续作《堕落之主2》发售还有4个多月；今年3月公布250万份，大半年又卖出50万份。",
+          "summary": "Hexworks与CI Games宣布《堕落之主》全球销量破300万份，玩家超900万，续作4月见",
           "summary_source": "llm"
         },
         {
-          "name": "塞尔达传说",
+          "name": "堡垒之夜",
           "count": 1,
-          "summary": "电影预告中多处景色酷似《指环王》中土，影迷逐帧对比发现片中多处风景与彼得·杰克逊的三部曲高度相似。",
+          "summary": "Epic更新服务条款禁止用《堡垒之夜》训练AI，明年1月生效",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宇宙机器人",
+          "count": 1,
+          "summary": "《宇宙机器人》总销量破490万份，营收达3.02亿美元，估算为PS5平台累计销量",
           "summary_source": "llm"
         },
         {
           "name": "巫师",
           "count": 1,
-          "summary": "据外媒Jeuxvideo报道，CDPR计划从《巫师4》发售算起六年内推出《巫师》新三部曲，平均每两年一部。",
+          "summary": "CDPR计划从《巫师4》发售算起六年内推出新三部曲，平均每两年一部",
           "summary_source": "llm"
         },
         {
-          "name": "影之刃零",
+          "name": "异于天堂",
           "count": 1,
-          "summary": "灵游坊联合保利演艺公布「爱恨纵横・听音寻心」《影之刃零》音乐会，2027年将在广州、上海、北京三地开启巡演，呈现功夫朋克气质原声现场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "抓抓地牢",
-          "count": 1,
-          "summary": "Epic游戏商城最新神秘游戏喜加一为《抓抓地牢》，本次免费领取活动仅限今日，下一款神秘游戏12月24日00:00上线。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "方舟：生存飞升",
-          "count": 1,
-          "summary": "「冬季仙境」圣诞活动开启，欢乐石之战舰、圣诞迅猛龙与满地姜饼好物同步登场，全新DLC《龙之国度》完整版正式落地，收获全球玩家广泛好评。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星球大战：旧共和国武士重制版",
-          "count": 1,
-          "summary": "Saber Interactive CEO Matt Karch澄清该重制版发售当天不会加入XGP。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星空",
-          "count": 1,
-          "summary": "Bethesda旗下六款游戏的DLC已正式加入XGP，涵盖《星空》《毁灭战士：永恒》《德军总部2》《掠食》《恶灵附身》及《狂怒》，含两款游戏季票。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "森林守望",
-          "count": 1,
-          "summary": "Steam短篇恐怖游戏《森林守望》已于12月21日在Steam转为免费游玩。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "水之纪元",
-          "count": 1,
-          "summary": "RUNE组发布《水之纪元》Steam破解版，容量15386MB约15GB，已更新至v1.0.229.3919，包含新离线模式且未采用Denuvo等强加密。",
+          "summary": "世嘉人中之龙工作室打造《异于天堂》试玩版38分钟实机演示，明年1月15日发售",
           "summary_source": "llm"
         }
       ]
@@ -294,8 +413,8 @@
       "article_count": 91,
       "game_count": 70,
       "untagged_count": 15,
-      "digest": "12月21日 游侠网 共 91 条新闻，涉及 70 款游戏。报道最集中的是《FF10》（2 条）、《天下》（2 条）、《天剑》（2 条）。另有 15 条未指向具体游戏的行业或平台资讯。另外还有《皇牌空战8》（2 条）、《霍格沃茨之遗2》（2 条）、《黑神话：悟空》（2 条）也有报道。",
-      "digest_source": "rules",
+      "digest": "今日游戏资讯聚焦于《最终幻想10》25周年纪念与《天下》20周年重制计划，同时《皇牌空战8》斩获多项音乐大奖。此外，《天剑》原生移植版上线，《黑神话：悟空》DLC构想曝光，以及《007：初露锋芒》确认未使用AI开发等动态也引发关注。",
+      "digest_source": "llm",
       "input_hash": "9c95e419e095e17e",
       "game_digests": [
         {
@@ -307,50 +426,50 @@
         {
           "name": "天下",
           "count": 2,
-          "summary": "《天下》20周年重制计划今日开启！做我们这代人的最后一款MMO；《天下》20周年重制计划官宣！网易押注MMO收官之作。",
-          "summary_source": "rules"
+          "summary": "网易公布20周年重制计划《天下：无限》，投入超3亿元算力重做美术，设置两套赛季服务器，2028年正式上线。",
+          "summary_source": "llm"
         },
         {
           "name": "天剑",
           "count": 2,
-          "summary": "游侠晚报:《天剑》PC原生移植 女神异闻录4RE 实机PV；时隔19年!《天剑》原生重编译版出炉 PC PS5均可运行。",
-          "summary_source": "rules"
+          "summary": "时隔19年，爱好者打造的静态重编译版上线，无需传统模拟器，可在Windows、Linux和开启自制环境的PS5上原生运行。",
+          "summary_source": "llm"
         },
         {
           "name": "皇牌空战8",
           "count": 2,
-          "summary": "voices38发布《皇牌空战8》最新破解 质量大于数量！；不止年度最佳原声！《皇牌空战8》狂揽三项游戏音乐大奖。",
-          "summary_source": "rules"
+          "summary": "voices38发布Denuvo破解版，Steam版容量高达121GB；同时该作狂揽电子游戏音乐大奖年度最佳原声等三项大奖。",
+          "summary_source": "llm"
         },
         {
           "name": "霍格沃茨之遗2",
           "count": 2,
-          "summary": "《霍格沃茨之遗2》被曝加入黑巫师剧情线与道德系统；曝《霍格沃茨之遗2》玩法大改！玩家可走黑巫师路线。",
-          "summary_source": "rules"
+          "summary": "据爆料将引入真正影响叙事的道德系统，玩家有机会走出不同于前作的黑巫师路线，开放世界范围也将大幅扩张。",
+          "summary_source": "llm"
         },
         {
           "name": "黑神话：悟空",
           "count": 2,
-          "summary": "游侠早报：《黑神话悟空》DLC爆料!《守墓人》喜加一；《黑神话：悟空》DLC设想曝光：攻入天庭、水下宫殿！。",
-          "summary_source": "rules"
+          "summary": "据Headline Central爆料，DLC构想可能包含攻入天庭与水下宫殿两个规模庞大的故事篇章，目前仍处早期构想层面。",
+          "summary_source": "llm"
         },
         {
           "name": "007：初露锋芒",
           "count": 1,
-          "summary": "《007：初露锋芒》未使用AI开发！但未来或引入AI提效。",
-          "summary_source": "rules"
+          "summary": "开发商IO Interactive CEO确认，本作全程“零AI”开发，是完全没有借助AI完成的作品，但未来或引入AI提效。",
+          "summary_source": "llm"
         },
         {
           "name": "42中队",
           "count": 1,
-          "summary": "罗伯茨：《42中队》主体内容已经完成 目前在收尾阶段。",
-          "summary_source": "rules"
+          "summary": "Cloud Imperium Games创始人罗伯茨坦言项目现已进入收尾阶段，团队正在优化修BUG，同期还在伦敦录制管弦配乐。",
+          "summary_source": "llm"
         },
         {
           "name": "CS2",
           "count": 1,
-          "summary": "《CS2》顶级赛事杀回中国：裂变天地5定档2027年10月。",
-          "summary_source": "rules"
+          "summary": "FISSURE北京时间官宣“裂变天地”5《CS2》赛事将回归中国，比赛定于2027年10月21日至31日举行。",
+          "summary_source": "llm"
         },
         {
           "name": "FF10完全重制",
@@ -367,26 +486,26 @@
         {
           "name": "Noita",
           "count": 1,
-          "summary": "《Noita》六年未解密码被AI攻克！玩家反应两极分化。",
-          "summary_source": "rules"
+          "summary": "2D魔法肉鸽动作游戏《Noita》里存在了六年的隐藏谜题「Eye Messages」被AI攻克，玩家反应两极分化。",
+          "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "《OD》主角雕像公开!足部写实 细节拉满 小岛真的恋足?。",
-          "summary_source": "rules"
+          "summary": "小岛工作室十周年展展出主角雕像，原型为索菲娅・莉莉丝饰演的角色，雕像完整还原人体造型，脚部细节刻画细致。",
+          "summary_source": "llm"
         },
         {
           "name": "STRANGER THAN HEAVEN",
           "count": 1,
-          "summary": "《STRANGER THAN HEAVEN》体验版上线，存档可继承至正式版；主题曲《STRANGER THAN HEAVEN》音源也已发布。",
-          "summary_source": "rules"
+          "summary": "体验版已于12月17日上线，存档可继承至正式版，主题曲音源也已发布，预计2027年1月15日发售。",
+          "summary_source": "llm"
         },
         {
           "name": "Ufouria",
           "count": 1,
-          "summary": "Sunsoft前副社长万页资料公开！含《Ufouria》内幕。",
-          "summary_source": "rules"
+          "summary": "美国游戏史基金会免费公开Sunsoft前副社长Rita Zimmerer资料集，约1万页，记录了1989年至1994年的销售与授权内幕。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -891,107 +1010,6 @@
           "name": "分喵必争",
           "count": 1,
           "summary": "双人合作平台游戏《分喵必争》将于2027年2月18日在PC与主机平台推出。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
-      "article_count": 94,
-      "game_count": 63,
-      "untagged_count": 20,
-      "digest": "今日游戏资讯聚焦多款重磅新作与DLC，CDPR新作《巫师4》因取消俄语配音引发争议，Lady Gaga确认参演并透露项目保密程度极高；拉瑞安新作《神界》公布首段实机演示，观众可决定玩法；《方舟：生存飞升》推出新DLC并开启本体限时免费；《最终幻想7：启示》公布250GB容量需求；《仁王3》最终DLC上线，难度极高；Hazelight新作《双人成行2》公布角色配音人选。",
-      "digest_source": "llm",
-      "input_hash": "f63165deae33f1b8",
-      "game_digests": [
-        {
-          "name": "巫师4",
-          "count": 5,
-          "summary": "Lady Gaga确认参演并透露项目极度保密，知情者不足百人，CDPR取消俄语配音引发俄玩家不满。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "神界",
-          "count": 3,
-          "summary": "拉瑞安新作《神界》首段实机演示将于2027年4月22日亮相，现场观众可投票决定玩法，并公布神秘角色引发玩家热议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 2,
-          "summary": "最终DLC“天草大乱”上线，追加100层“修罗战场”挑战，制作人称难度高于第四周目，制作人柴田刚平表示是强行要求年内发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "双人成行2",
-          "count": 2,
-          "summary": "Hazelight工作室公布罗丝的配音人选为英国演员阿米莉娅·盖辛，并发布制作人与男女主演员叠罗汉的片场照。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "方舟：生存飞升",
-          "count": 2,
-          "summary": "“龙之国度”DLC完整上线，含五大区域与神话巨龙，同时“龙之托邦”DLC上线，本体开启限时免费。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最终幻想7：启示",
-          "count": 2,
-          "summary": "PC版公布250GB存储空间需求引发玩家吐槽，GA 2026颁奖典礼公布第四支预告片及高清截图。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "维罗妮卡RE",
-          "count": 2,
-          "summary": "爆料称重制版将改为半开放式探索，洛克福特岛规模或超《生化危机：安魂曲》，前克莱尔配音演员批评新版演绎缺乏锋芒。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "007 初露锋芒",
-          "count": 1,
-          "summary": "《007：初露锋芒》登陆亚马逊云游戏平台，Prime会员无需下载即可免费游玩。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Aftershock",
-          "count": 1,
-          "summary": "开发者利用AI辅助编程开发浏览器游戏《Aftershock》，支持大规模环境破坏，玩家可使用火箭筒攻击城市。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "FF7：启示",
-          "count": 1,
-          "summary": "公布存档福利，拥有前作存档可领取奖励，Switch2版将于2027年4月8日推出。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "P4格斗版",
-          "count": 1,
-          "summary": "《P4格斗版》遭破解，同时报道《巫师4》不做无缝大地图。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Roblox",
-          "count": 1,
-          "summary": "宣布向移动端免费游戏用户推送贴片广告，付费游戏及订阅用户不受影响。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "世界之战：西伯利亚",
-          "count": 1,
-          "summary": "发布剧情预告，讲述1896年架空俄罗斯帝国遭火星人入侵，主角乘火车向东逃亡的故事。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丝之歌",
-          "count": 1,
-          "summary": "解包挖出新线索，暗示首个免费大型DLC可能与“钢铁之城”与“刺客”有关。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3完全版",
-          "count": 1,
-          "summary": "将于2027年1月28日发售，首次登陆Xbox平台，收官DLC《天草之乱》已于12月先行上线。",
           "summary_source": "llm"
         }
       ]
