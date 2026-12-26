@@ -1,27 +1,38 @@
 {
-  "crawled_at": "2026-12-25T02:25:10.858373+00:00",
+  "crawled_at": "2026-12-26T02:14:06.442479+00:00",
   "days": [
     {
-      "date": "2026-12-25",
-      "date_label": "12月25日 今天",
+      "date": "2026-12-26",
+      "date_label": "12月26日 今天",
       "games": [
         {
-          "game_name": "猛犸崛起",
+          "game_name": "三国策略卡牌",
           "categories": [
-            "角色扮演"
+            "策略"
           ],
           "score": null,
-          "event_desc": "复古打金传奇",
+          "event_desc": null,
           "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/mengmajueqi/",
-          "has_afk_grinding_tag": false
+          "detail_url": "https://www.9game.cn/snsgzl1/",
+          "has_afk_grinding_tag": true
         }
       ]
     },
     {
       "date": "2026-12-28",
-      "date_label": "12月28日 下周一",
+      "date_label": "12月28日 后天",
       "games": [
+        {
+          "game_name": "斗罗大陆",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "放置成神",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/dldldshh/",
+          "has_afk_grinding_tag": false
+        },
         {
           "game_name": "超神之刃",
           "categories": [
@@ -120,6 +131,23 @@
       ]
     },
     {
+      "date": "2027-01-02",
+      "date_label": "01月02日 下周六",
+      "games": [
+        {
+          "game_name": "王者之战",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/wangzhezhizhan3/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
       "date": "2027-01-05",
       "date_label": "01月05日",
       "games": [
@@ -182,6 +210,23 @@
       ]
     },
     {
+      "date": "2027-01-09",
+      "date_label": "01月09日",
+      "games": [
+        {
+          "game_name": "破晓之前",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "平行时空沉浸恋爱",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/pxzq/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
       "date": "2027-01-12",
       "date_label": "01月12日",
       "games": [
@@ -222,6 +267,23 @@
           "event_desc": "烈火传奇",
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/mofawudi/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-18",
+      "date_label": "01月18日",
+      "games": [
+        {
+          "game_name": "戮天之剑",
+          "categories": [
+            "角色扮演"
+          ],
+          "score": null,
+          "event_desc": "神宠传奇",
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/zszmycs/",
           "has_afk_grinding_tag": false
         }
       ]

@@ -1,28 +1,34 @@
 {
-  "generated_at": "2026-12-25T02:43:29.384056+00:00",
+  "generated_at": "2026-12-26T02:26:58.762004+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-25",
-      "article_count": 5,
-      "game_count": 2,
-      "untagged_count": 3,
-      "digest": "2026年岁末国产游戏与动画领域动静颇大，盛趣游戏《传奇世界重制版》于12月24日正式上线新区“启元”，世纪华通旗下原班人马打造；与此同时，国产科幻动画《三体短篇集：平行之境》在流媒体平台发布，引发网友热议，被赞有《爱死机》那味儿。",
+      "article_count": 7,
+      "game_count": 3,
+      "untagged_count": 4,
+      "digest": "2026年岁末国产游戏行业动静频频，科幻动画与经典网游迎来重要节点，同时电竞领域因AI作弊问题引发关注。世纪华通旗下盛趣游戏重制版上线，Cygames为应对AI威胁强制选手直播手部操作，而《三体短篇集：平行之境》动画剧集发布后引发网友热议。",
       "digest_source": "llm",
-      "input_hash": "00df8d5d85e4aa06",
+      "input_hash": "8c4f72d5ebc3a765",
       "game_digests": [
         {
           "name": "三体短篇集：平行之境",
           "count": 1,
-          "summary": "《三体短篇集：平行之境》动画剧集发布，引发网友热议，被赞有《爱死机》那味儿。",
+          "summary": "《三体短篇集：平行之境》动画剧集发布，网友热议“有爱死机那味儿”。",
           "summary_source": "llm"
         },
         {
           "name": "传奇世界重制版",
           "count": 1,
-          "summary": "与玩家一年共筑之后《传奇世界重制版》今日正式上线，新区“启元”同步开启，游戏将于近期开放全新跨服世界“昊州”。",
+          "summary": "《传奇世界重制版》由世纪华通旗下盛趣游戏上线，新区“启元”同步开启。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之诗",
+          "count": 1,
+          "summary": "Cygames为应对AI作弊与服务器入侵，强制选手“直播身体手部操作”。",
           "summary_source": "llm"
         }
       ]
@@ -197,35 +203,6 @@
           "name": "星之低语",
           "count": 1,
           "summary": "12月15日，蔡浩宇首款AI游戏《星之低语》在 Steam 上停服，同时米哈游的 AI 探索动作并未停歇，相关玩法与后续进展仍持续推进。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "article_count": 7,
-      "game_count": 3,
-      "untagged_count": 4,
-      "digest": "2026年12月16日，游戏行业聚焦于AI技术对游戏开发流程的颠覆性影响。腾讯推出AI工具《吐司》以实现“一句话造游戏”，二游《白银之城》在日韩台及PS主机市场表现亮眼，而《赛博朋克2077》则因AI在12小时内生成的Demo引发开发者热议。",
-      "digest_source": "llm",
-      "input_hash": "1690e078f3918bb9",
-      "game_digests": [
-        {
-          "name": "吐司",
-          "count": 1,
-          "summary": "腾讯推出AI神器《吐司》，旨在让普通玩家通过“一句话”生成小游戏或应用。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "白银之城",
-          "count": 1,
-          "summary": "二游《白银之城》开门红，成功跻身日韩台畅销榜TOP10及PS主机日韩23国TOP10。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "赛博朋克2077",
-          "count": 1,
-          "summary": "OpenAI发布GPT-6.3 Astra后，有人仅用12小时便通过AI手搓出《赛博朋克2077》Demo。",
           "summary_source": "llm"
         }
       ]

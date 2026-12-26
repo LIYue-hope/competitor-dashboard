@@ -1,26 +1,33 @@
 {
-  "generated_at": "2026-12-25T02:45:53.519703+00:00",
+  "generated_at": "2026-12-26T02:28:55.476304+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-25",
-      "article_count": 7,
-      "game_count": 0,
-      "untagged_count": 7,
-      "digest": "12月25日 游资网 共 7 条新闻，涉及 0 款游戏。另有 7 条未指向具体游戏的行业或平台资讯。当天的内容包括「1750粉的日本Vtuber跨界做游戏：在过家家里藏了座黑童话棋盘」。未指向具体游戏的内容占当天的 100%。",
-      "digest_source": "rules",
-      "input_hash": "302a41a1fdddc9bc",
-      "game_digests": []
+      "article_count": 12,
+      "game_count": 1,
+      "untagged_count": 11,
+      "digest": "12月25日游戏行业资讯共12条，其中1条指向具体游戏，其余为行业宏观动态。字节跳动旗下江南工作室的派对游戏《托托比亚》于12月中旬开启海外测试，含PC端，主打PvE与生活模拟差异化玩法，引发市场对其是否为《蛋仔派对》竞品的关注。",
+      "digest_source": "llm",
+      "input_hash": "1775e28f81f0f7fb",
+      "game_digests": [
+        {
+          "name": "蛋仔派对",
+          "count": 1,
+          "summary": "字节的派对游戏海外开测，对手还是《蛋仔派对》吗？。",
+          "summary_source": "rules"
+        }
+      ]
     },
     {
       "date": "2026-12-24",
       "article_count": 8,
       "game_count": 1,
       "untagged_count": 7,
-      "digest": "12月24日 游资网 共 8 条新闻，涉及 1 款游戏。报道最集中的是《我在古代有座城》（1 条）。另有 7 条未指向具体游戏的行业或平台资讯。《我在古代有座城》方面的报道有「三七互娱的SLG新游爆款：双平台小游戏畅销榜前列，《我在古代有座城》产品分析」。",
-      "digest_source": "rules",
+      "digest": "2026年12月24日，游资网当天发布8条新闻，涉及游戏1款，其中未指向具体游戏7条，整体呈现多数新闻为未明确指向游戏，仅1条聚焦三七互娱的SLG新游《我在古代有座城》，该产品凭借双平台小游戏畅销榜前列的表现受到关注。",
+      "digest_source": "llm",
       "input_hash": "2aa33a6c4859cbec",
       "game_digests": [
         {
@@ -189,41 +196,6 @@
           "name": "白银之城",
           "count": 1,
           "summary": "《白银之城》于12月14日公测，虽初期引发争议，但凭借全球多地亮眼榜单成绩及因地制宜的发行布局，目前已实现回本，后续表现取决于长期运营。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-16",
-      "article_count": 9,
-      "game_count": 4,
-      "untagged_count": 5,
-      "digest": "今日游戏行业资讯聚焦于多款新作上线与厂商动态。腾讯投资前《梦幻西游》主策团队研发奇幻题材2D卡牌策略对战游戏，独立游戏开发者大会中《龙胤立志传》制作人分享十年开发经验。此外，《以闪亮之名》推出圣诞与国风双五星时装，悬疑推理互动影游《惊悚乐园：平田的世界》登陆Steam并享首周8.3折优惠。",
-      "digest_source": "llm",
-      "input_hash": "f8fb1ddad870bc49",
-      "game_digests": [
-        {
-          "name": "以闪亮之名",
-          "count": 1,
-          "summary": "12月15日上线冬日新版本，推出圣诞主题“糖霜颂歌”、国风主题“鹤仙渡”两套五星时装，同步开启双节福利活动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "惊悚乐园：平田的世界",
-          "count": 1,
-          "summary": "改编自《惊悚乐园》小说经典副本的悬疑推理互动影游登陆Steam，融合互动叙事与像素RPG，首周享8.3折优惠。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "梦幻西游",
-          "count": 1,
-          "summary": "前《梦幻西游》端游主策戴彦祺创办的肥啾科技获腾讯、莉莉丝投资，或在研基于Unity的奇幻题材2D卡牌策略对战游戏，探索AI技术应用。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "龙胤立志传",
-          "count": 1,
-          "summary": "TPP STUDIO制作人朱晨在2026 CiGA开发者大会上，分享开发《归家异途》系列、《龙胤立志传》三款作品的经验教训及独立游戏开发方法论。",
           "summary_source": "llm"
         }
       ]
