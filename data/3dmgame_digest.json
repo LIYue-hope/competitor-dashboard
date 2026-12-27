@@ -1,52 +1,147 @@
 {
-  "generated_at": "2026-12-26T02:23:23.793912+00:00",
+  "generated_at": "2026-12-27T01:30:36.833173+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "article_count": 6,
-      "game_count": 6,
-      "untagged_count": 0,
-      "digest": "2026年12月26日，当天3DMGame发布6条新闻，涉及6款游戏，涵盖漫威电影蜘蛛侠相关话题、好莱坞演员去世、新射击游戏公布、游戏评选与免费游戏领取等，整体围绕游戏行业热点与资讯展开，各类游戏动态各具特色。",
+      "game_count": 5,
+      "untagged_count": 1,
+      "digest": "Epic平台开启第十一弹免费领取活动，向玩家提供节奏冒险游戏《UNBEATABLE》；《最终幻想7：重生》MOD制作者通过Shader Injector 3.0大幅提升画面效果，并新增20个战斗快捷键；《毁灭战士：黑暗时代》MOD制作者利用AI工具DoomPascal让GTX 1080 Ti显卡在1080p分辨率下实现约64 FPS运行；生存恐怖游戏《火星隔离》公布9分钟实机演示，定于1月7日开启Steam测试；TGA 2026公布《生化奇兵》重制版，官方表示将加强打击感并重做Boss战。",
       "digest_source": "llm",
-      "input_hash": "c1bc2eba28c3f0ed",
+      "input_hash": "50cf052e0f69b59c",
       "game_digests": [
+        {
+          "name": "UNBEATABLE",
+          "count": 1,
+          "summary": "Epic喜加一第十一弹开启，限时24小时免费领取节奏冒险游戏《UNBEATABLE》，支持中文。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想7：重生",
+          "count": 1,
+          "summary": "MOD制作者利用Shader Injector 3.0大幅提升游戏画面效果，并新增20个战斗快捷键。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "毁灭战士：黑暗时代",
+          "count": 1,
+          "summary": "MOD制作者开发DoomPascal工具，让GTX 1080 Ti显卡在1080p分辨率下实现约64 FPS运行。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "火星隔离",
+          "count": 1,
+          "summary": "官方公布9分钟实机演示，定于1月7日开启Steam测试，这是一款融入心理恐怖元素的第一人称单人生存游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化奇兵 重制版",
+          "count": 1,
+          "summary": "TGA 2026公布重制版消息，官方表示将加强打击感并重做Boss战，画面将得到提升。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "article_count": 28,
+      "game_count": 21,
+      "untagged_count": 5,
+      "digest": "2026年12月26日游戏行业资讯聚焦于多款大作的最新动态与发售计划。史克威尔艾尼克斯确认《王国之心4》将于2027年登陆多平台，体量跻身系列之最；Rockstar Games通过数据挖掘曝光了《给他爱6》的282款载具阵容；此外，《上古卷轴5：天际》RTX模组在RTX 5080上表现优异，Epic商城开启《死亡循环》免费领取，CDPR公布《巫师3》DLC将重做NPC行为逻辑。",
+      "digest_source": "llm",
+      "input_hash": "54059792d86c3b00",
+      "game_digests": [
+        {
+          "name": "王国之心4",
+          "count": 2,
+          "summary": "副总监安江泰在2027年新年寄语中定下“金母版完成”关键词，确认本作将于2027年登陆PS5、Xbox Series X|S、Switch 2与PC，体量将跻身系列最庞大作品之列。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "给他爱6",
+          "count": 2,
+          "summary": "数据挖掘显示测试版包含282款载具，涵盖跑车、飞行器及军用车辆，阵容为系列最庞大，且包含适配场景的水上载具。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴5：天际",
+          "count": 1,
+          "summary": "MOD作者Kim2091发布RTX图形MOD首个版本，在RTX 5080开启DLSS质量模式后，城市和室内场景最高帧率可达90帧。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "乐高赛车",
+          "count": 1,
+          "summary": "高电压工作室为发售近三十年的经典作品追加了四条全新赛道，丰富了乐高乐园的积木世界体验。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仁王3",
+          "count": 1,
+          "summary": "光荣特库摩发布3.01.01版本更新，修复了《天草大乱》DLC流程中的战斗装备BUG、敌人行为异常及魂核收集故障等问题。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "以撒的结合：重生",
+          "count": 1,
+          "summary": "游戏推出圣诞更新，优化了道具协同效果、每日跑联机同步问题及BOSS战异常行为，并修复了可能覆盖本地存档的故障。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "侏罗纪公园：生存",
+          "count": 1,
+          "summary": "萨博CEO马特·卡奇透露开发已提速，演员阵容即将公布，团队正致力于打造一款精心打磨的第一人称单人动作冒险游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "哈利·波特",
+          "count": 1,
+          "summary": "HBO剧版《哈利·波特与魔法石》烂番茄观众好评率达77%，豆瓣开分8.8分，多米尼克·麦克劳克林饰演的哈利受到好评。",
+          "summary_source": "llm"
+        },
         {
           "name": "复仇者联盟5：毁灭之日",
           "count": 1,
-          "summary": "《复仇者联盟5：毁灭之日》提及导演罗素兄弟称从未考虑让加菲版蜘蛛侠登场，集结漫威电影角色，存在蜘蛛侠登场差异及角色出场情况，还涉及多位蜘蛛侠扮演者参与表现。",
+          "summary": "罗素兄弟在采访中表示，从未考虑过让安德鲁·加菲尔德版蜘蛛侠登场，托比·马奎尔版蜘蛛侠在片中首位丧命。",
           "summary_source": "llm"
         },
         {
           "name": "大白鲨",
           "count": 1,
-          "summary": "《大白鲨》特技演员泰德·格罗斯曼去世享年95岁，其曾参与该片及《夺宝奇兵》等拍摄，是最早参与该系列相关影片的知名特技演员之一。",
+          "summary": "好莱坞资深特技演员泰德·格罗斯曼于10月去世，享年95岁，他曾参与《大白鲨》和《夺宝奇兵》等经典影片的拍摄。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宇宙机器人",
+          "count": 1,
+          "summary": "开发者djaye在AMD BC-250矿板上成功安装PS5系统固件，据称可启动《宇宙机器人》，该板卡使用的是索尼筛掉的PS5芯片。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师3：狂猎—旧时曲",
+          "count": 1,
+          "summary": "CDPR公布DLC开发细节，将大幅重做NPC行为逻辑，居民作息将提供调查线索，让莱滕区域更真实可信。",
           "summary_source": "llm"
         },
         {
           "name": "我的世界",
           "count": 1,
-          "summary": "搜打撤版《我的世界》？PvE新作《死亡像素：撤离》公布，该游戏将登陆Steam，支持最多5人组队进行PvE撤离任务，首支预告展示战斗、场景与角色造型，发售与售价尚未公布。",
+          "summary": "独立开发者公布合作丧尸射击游戏《死亡像素：撤离》，采用半体素美术风格，支持最多5人组队进行PvE撤离任务。",
           "summary_source": "llm"
         },
         {
           "name": "死亡循环",
           "count": 1,
-          "summary": "Epic喜加一第十弹公布现可免费领取《死亡循环》，支持中文，领取后永久入库限时24小时，该游戏为次世代第一人称射击游戏，由Arkane开发，曾打造《Dishonored》系列。",
+          "summary": "Epic商城开启第十弹免费领取活动，玩家可永久入库这款由Arkane里昂开发的次世代第一人称射击游戏。",
           "summary_source": "llm"
         },
         {
-          "name": "王国之心4",
+          "name": "漫威争锋",
           "count": 1,
-          "summary": "TheGamer评选2027年十大最受期待PC游戏，《王国之心4》位居榜首，预计于2027年末推出，其系列看点包含联动与快节奏战斗，新玩家需先补习前作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "黑暗之眼2：记忆",
-          "count": 1,
-          "summary": "GOG喜加一免费领取点击冒险解谜游戏《黑暗之眼2：记忆》，玩家穿越不同时间段跟随两个不同主角，将点击游戏与独特魔法技能结合，包含萨贾与杰隆两条故事线。",
+          "summary": "任天堂Switch 2配件套装现身零售渠道，包含便携收纳包、屏幕保护膜及定制Joy-Con贴皮，引发玩家对发售日期的猜测。",
           "summary_source": "llm"
         }
       ]
@@ -843,107 +938,6 @@
           "name": "乡野奇运",
           "count": 1,
           "summary": "推出迄今最大规模更新第二弹，Steam评测升至“特别好评”，并开启75折限时优惠。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "article_count": 67,
-      "game_count": 53,
-      "untagged_count": 11,
-      "digest": "2026年12月17日游戏行业资讯丰富，涵盖新作发售、配置公布及DLC更新。动视宣布CJ·考恩出任《光环》叙事设计总监，CDPR透露《巫师4》角色塑造受Lady Gaga影响，42中队公布最低配置与VR支持，仁王3发布新DLC预告，多款游戏如《人格解体》《厨房清洁大师》推出联机或节日更新。",
-      "digest_source": "llm",
-      "input_hash": "882db1ecc0e87d9b",
-      "game_digests": [
-        {
-          "name": "42中队",
-          "count": 2,
-          "summary": "Cloud Imperium Games公布《42中队》PC最低配置，需16G内存、200G硬盘及RTX 2060 Super等显卡，并确认发售时提供完整VR支持。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 2,
-          "summary": "动视宣布CJ·考恩出任Methodical Games叙事设计总监，协助打造下一部《光环》，考恩曾参与多部早期《光环》作品。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 2,
-          "summary": "《巫师4》导演称奥蕾莉娅按Lady Gaga特质塑造，若她拒演需重写角色，奥蕾莉亚是CDPR首次引入的原创角色。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "13Z：生肖试炼",
-          "count": 1,
-          "summary": "《13Z：生肖试炼》PS5试玩版12月17日上线，支持分屏双人离线合作，正式版计划2027年1月14日登陆PS5和Switch 2。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "DJMAX RESPECT V",
-          "count": 1,
-          "summary": "NEOWIZ发布全新DLC「V STAGE」，收录20首曲目、剧情及任务，El Clear与El Fail重聚，MARINE加盟。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
-          "count": 1,
-          "summary": "世嘉宣布该作将于2027年3月25日发售，登陆PS5和PC，使用虚幻5引擎重构视觉与战斗系统。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "东京女武神",
-          "count": 1,
-          "summary": "亚克系统宣布《东京女武神》Switch中文版将于2027年1月14日发售，含实体盒装版及“邪剑解放”3D立体图卡特典。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人格解体",
-          "count": 1,
-          "summary": "喵法自然工作室推出联机模组「雾都之心」，支持PC与移动端跨端联机，游戏开启全平台7折限时特惠。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "《仁王3》第二款DLC《天草大乱》登陆PS5和PC，公开威廉之子约瑟夫角色介绍，他是一名有异国血统的碧眼武士。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "借光",
-          "count": 1,
-          "summary": "独立游戏《借光》将于12月28日在Steam推出，玩家需用手摇提灯穿梭旧楼，在明暗交替中拼凑二十年前的往事。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原神",
-          "count": 1,
-          "summary": "报道分析了螃蟹账号、交易猫、氪金兽、盼之代售四家原神账号交易平台的服务能力与差异。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "厨房清洁大师",
-          "count": 1,
-          "summary": "Anshar Publishing宣布《厨房清洁大师》将于12月17日上线圣诞免费更新，带来新地图、收集品及装饰物。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堡垒之夜",
-          "count": 1,
-          "summary": "HypeX称Epic可能在开发《堡垒之夜》浏览器版，支持免装客户端直接运行，利用WebGPU和WebAssembly技术。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说",
-          "count": 1,
-          "summary": "《塞尔达传说》真人电影首支预告片可能随《Jumanji: Open World》放映，也有记者预计将在单独的Nintendo Direct直面会首发。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "复仇3",
-          "count": 1,
-          "summary": "Apex Designs推出《复仇3》，玩法向《GTA》靠拢，取消剧情模式，地图面积达1000平方公里，警察追捕更为激进。",
           "summary_source": "llm"
         }
       ]

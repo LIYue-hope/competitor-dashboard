@@ -1,106 +1,236 @@
 {
-  "generated_at": "2026-12-26T02:24:36.879258+00:00",
+  "generated_at": "2026-12-27T01:33:31.614613+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-25",
-      "article_count": 52,
-      "game_count": 36,
-      "untagged_count": 13,
-      "digest": "今日游侠网资讯涵盖多款游戏动态，CDPR发布《巫师》圣诞贺图并确认NS2版《昆特牌》升级计划；S-Game《影之刃零》音乐会门票售罄并斩获GGA两项大奖；小岛工作室晒出《OD》圣诞树彩蛋；Facepunch移除《s&box》争议角色；XLGAMES宣布重组《上古世纪编年史》；Level Infinite宣布《孤胆车神：幻影之城》将于2027年2月停服。",
+      "date": "2026-12-27",
+      "article_count": 9,
+      "game_count": 5,
+      "untagged_count": 4,
+      "digest": "12月27日游戏资讯聚焦于《巫师3》街道命名引发的当地居民抗议、《最终幻想7：重生》MOD迎来光影与材质升级、针对《生化奇兵》重制版战斗与Boss战的设计建议、新作《超级弹丸论破2×2》发售前泄密及官方维权，以及《霍格沃茨之遗》新增千人同服联机功能。",
       "digest_source": "llm",
-      "input_hash": "8e8c1c33629bdc43",
+      "input_hash": "2cf7823e59ea3465",
       "game_digests": [
         {
-          "name": "巫师",
-          "count": 3,
-          "summary": "官方发布圣诞贺图，杰洛特与希里温馨相聚，画面暗藏怪物剪影；据爆料人透露《巫师之昆特牌：王权的陨落》正筹备NS2升级版，或向老玩家免费提供。",
+          "name": "巫师3",
+          "count": 1,
+          "summary": "华沙拟将道路命名为“杰洛特街”，但超1500名居民需更新地址并承担费用，且事前未征求意见，当地百姓对此表示抗议，折中方案是改命名广场。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想7：重生",
+          "count": 1,
+          "summary": "《最终幻想7：重生》MOD迎来大升级，新增20个战斗快捷键，并通过ShaderInjector3.0改善光影、材质和昼夜效果，硬件要求相对友好。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化奇兵",
+          "count": 1,
+          "summary": "文章建议《生化奇兵》重制版应强化战斗反馈、改进敌人AI、扩充武器质体、丰富探索与道德选择，并重新设计更有挑战性的Boss战。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "超级弹丸论破2×2",
+          "count": 1,
+          "summary": "由小高和刚领衔、Spike Chunsoft打造的《超级弹丸论破2×2》将于明年1月13日正式发售，发售前遭泄密，官方已采取法律措施。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "霍格沃茨之遗",
+          "count": 1,
+          "summary": "《霍格沃茨之遗》2023年发售时大获成功，但缺少多人模式一直是玩家的遗憾，如今玩家可在游戏中与1000多名玩家同服联机。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "article_count": 17,
+      "game_count": 13,
+      "untagged_count": 4,
+      "digest": "12月26日游戏资讯聚焦于多款经典与新作，包括《上古卷轴5》MOD帧率数据、《上古卷轴6》发售时间推迟至2029年、以及《剑星》发布圣诞贺图。此外，《女神异闻录》总监新作确认开发、《影之刃零》获外媒推荐、Epic免费送出《死亡循环》、《流放之路2》获8.75分好评，同时《生化危机：维罗妮卡》与《露芙娜：隐光夜曲》均公布了2027年的发售计划。",
+      "digest_source": "llm",
+      "input_hash": "23b29a26fe16e459",
+      "game_digests": [
+        {
+          "name": "上古卷轴5",
+          "count": 1,
+          "summary": "作者发布路径追踪MOD，RTX5080配合DLSS可达到45至90帧，目前仅付费测试且与多款画面MOD不兼容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "有消息称Xbox希望于2028年发售，但记者暗示这只是理想情况，外媒推测或要等到2029年，官方尚未确认。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "剑星",
+          "count": 1,
+          "summary": "官方发布圣诞贺图，伊芙与亚当节日造型亮相；系列新作《剑星：血雨》仍在开发，发售日未定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女神异闻录",
+          "count": 1,
+          "summary": "总监桥野桂正在开发全新RPG，希望从结构与表现上革新JRPG，打造“JRPG3.0”，具体玩法尚未公布。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
+          "count": 1,
+          "summary": "入选外媒评选的“遗珠”类游戏推荐，与《生灵重塑》等九款游戏一同获得关注。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战神",
+          "count": 1,
+          "summary": "玩家讨论圣莫尼卡是否会跳出《战神》开发新IP，受高成本、项目排期和过往失败经历影响，短期或仍以系列作品为主。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "死亡循环",
+          "count": 1,
+          "summary": "Epic限时免费送出《死亡循环》，玩家需在今日领取，游戏主打时间循环、潜行射击与多路线刺杀。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "流放之路2",
+          "count": 1,
+          "summary": "获GameInformer 8.75分，被玩家誉为顶级ARPG，战斗与角色构筑表现突出，但存在地图重复、叙事陈旧及性能问题。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化危机：维罗妮卡",
+          "count": 1,
+          "summary": "制作人平林良章称团队2027年继续筹备发售，未确认秋季窗口；《生化危机9》相关内容也将于3月推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "白雪公主",
+          "count": 1,
+          "summary": "动作游戏《Swords&Slippers》公布新敌人女食人魔，其夸张身材与藤蔓造型吸睛，战斗机制和登场关卡暂未公开。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "砖景物语",
+          "count": 1,
+          "summary": "Steam正式发售并获特别好评，国区首发4元，玩家可给砖头浇水培育植物，还能布置水族景观、体验多种小游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "进击的巨人3",
+          "count": 1,
+          "summary": "将于2027年1月更新，优化操作设置与难度，但未提及玩家最不满的加载时间问题，各平台均受影响。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "露芙娜：隐光夜曲",
+          "count": 1,
+          "summary": "三上真司确认将于2027年发售，游戏融合潜行、解谜与时间循环，登陆多平台；Unbound另有两款新作开发中。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "article_count": 65,
+      "game_count": 41,
+      "untagged_count": 19,
+      "digest": "12月25日游戏资讯聚焦于《巫师》系列圣诞活动与NS2版传闻，CDPR保证新作质量；国产动作游戏《影之刃零》音乐会售罄并斩获GGA大奖；FromSoft新作《黄昏血族》定档2027年3月；此外《s&box》移除争议角色，多款新作如《寄生种》、《Mortal Crown》及《堕落之主2》公布发售或阵容信息。",
+      "digest_source": "llm",
+      "input_hash": "4b94d892871d084e",
+      "game_digests": [
+        {
+          "name": "巫师",
+          "count": 3,
+          "summary": "官方发布圣诞贺图，杰洛特与希里温馨相聚，CDPR保证《巫师4》首发绝非半成品。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 3,
+          "summary": "“爱恨纵横·听音寻心”音乐会广州站开票即售罄，GGA再获最佳游戏设计与最佳动作大奖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黄昏血族",
           "count": 2,
-          "summary": "“爱恨纵横·听音寻心”音乐会广州站开票即售罄，两场门票迅速告罄；GGA官方发文祝贺其斩获2026年最佳游戏设计与最佳动作游戏两项大奖。",
+          "summary": "FromSoft开发的Switch 2独占多人动作游戏定档2027年3月18日，FS社开启新年抽奖活动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Mortal Crown",
+          "count": 1,
+          "summary": "Steam页面上线，采用PS2复古画风，融合《国王密令》地牢探索与黑魂式高难战斗，预定2027年Q2发售。",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛工作室晒出内部圣诞树实拍，树上布置了多处恐怖新作《OD》的主题挂件，并向玩家发起提问邀请大家找出隐藏彩蛋。",
+          "summary": "小岛工作室晒圣诞树，树上布置了多处恐怖新作《OD》的主题挂件。",
           "summary_source": "llm"
         },
         {
           "name": "s&box",
           "count": 1,
-          "summary": "Facepunch团队为扭转口碑，在免费更新中彻底移除了首发时争议不断的香肠人角色。",
+          "summary": "Facepunch团队移除首发时争议不断的香肠人角色，彻底更换默认角色以扭转口碑。",
           "summary_source": "llm"
         },
         {
           "name": "上古世纪编年史",
           "count": 1,
-          "summary": "抢先体验销量远低于预期，XLGAMES宣布重组架构，但承诺继续打磨并保障运营，后续将登陆多平台。",
+          "summary": "抢先体验销量远低于预期，XLGAMES宣布重组架构，但承诺继续打磨并保障运营。",
           "summary_source": "llm"
         },
         {
           "name": "亡魂计划",
           "count": 1,
-          "summary": "PS5免费试玩版上线，主打精密瞄准与一击倒地，包含场景互动，游戏仍在开发中。",
+          "summary": "PS5免费试玩版上线，主打精密瞄准与一击倒地，游戏仍在开发中。",
           "summary_source": "llm"
         },
         {
           "name": "堕落之主2",
           "count": 1,
-          "summary": "前索尼音效负责人杰雷米·武约出任音频总监，将负责最终混音，游戏定于2027年4月发售。",
+          "summary": "前索尼音效负责人杰雷米·武约出任音频总监，游戏定于2027年4月发售。",
           "summary_source": "llm"
         },
         {
           "name": "女神异闻录：夜幕魅影",
           "count": 1,
-          "summary": "于12月24日开启与《女神异闻录3：Reload》的全球联动，5.6.1版本“月夜起舞的群青”同步上线。",
+          "summary": "开启与《P3：Reload》的全球联动，5.6.1版本“月夜起舞的群青”同步上线。",
           "summary_source": "llm"
         },
         {
           "name": "孤胆车神：幻影之城",
           "count": 1,
-          "summary": "Level Infinite与Gameloft宣布，该手游将于2027年2月22日停止运营，上线还不到一年。",
+          "summary": "Level Infinite与Gameloft宣布游戏将于2027年2月22日停止运营。",
           "summary_source": "llm"
         },
         {
           "name": "寄生种",
           "count": 1,
-          "summary": "致敬《寄生前夜》的恐怖RPG已通过Steam和索尼审核，发售日近期公布，登陆PS5与PC，搭载复古ATB连锁战斗与CRT滤镜。",
+          "summary": "已通过Steam和索尼审核，登陆PS5与PC，近期公布发售日。",
           "summary_source": "llm"
         },
         {
           "name": "尼尔：机械纪元",
           "count": 1,
-          "summary": "SHIBUYA SCRAMBLE FIGURE推出的2B/9S双人手办现已开放预订，含税售价37400日元，预计2027年8月起依次发货。",
+          "summary": "2B/9S双人手办现已开放预订，含税售价37400日元，预计2027年8月起发货。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "废弃神谭",
+          "count": 1,
+          "summary": "Steam页面上线，主角只能承伤无法攻击，需保护队友作战，预计2027年发售。",
           "summary_source": "llm"
         },
         {
           "name": "影之诗：超凡世界",
           "count": 1,
-          "summary": "FuRyu官宣奥琪丝泡面压景品手办，预计2027年6月陆续推出，还原坐于岩石的姿态及人偶标志性的肩部关节接缝。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "心灵杀手2",
-          "count": 1,
-          "summary": "Epic游戏商城将在12月26日揭晓假日活动第10款神秘免费游戏，泄露元数据显示该游戏不向俄罗斯和白俄罗斯开放，玩家推测候选包括《心灵杀手2》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "恶魔之魂",
-          "count": 1,
-          "summary": "PS Vita非官方移植版已发布首个公开Demo，在未超频的标准PS Vita Slim上稳定运行30FPS，BOSS战也未明显掉帧，完整版移植计划明年启动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星之海",
-          "count": 1,
-          "summary": "Epic限时免费送出回合制RPG《星之海》，仅今日可领，下一款神秘游戏将于12月26日公布。",
+          "summary": "奥琪丝泡面压景品手办官宣明年6月推出，还原坐于岩石的姿态。",
           "summary_source": "llm"
         }
       ]
@@ -808,107 +938,6 @@
           "name": "人类守护者",
           "count": 1,
           "summary": "推出8.0更新“穿越计划”，为抢先体验以来第十次大型更新，上线一年Steam玩家累计游玩约2500万小时、人均超55小时",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "article_count": 93,
-      "game_count": 67,
-      "untagged_count": 14,
-      "digest": "今日游戏资讯聚焦于《巫师4》的剧情争议与角色设定、国产3A《影之刃零》斩获年度大奖及PS试玩福利，以及《生化危机：安魂曲》与《光环》工作室的人事变动。此外，《洛克人：双重超载》开启预购，小岛新作《OD》透露开发新进展，多款游戏公布发售档期或开启试玩。",
-      "digest_source": "llm",
-      "input_hash": "8784a539f6da7789",
-      "game_digests": [
-        {
-          "name": "巫师4",
-          "count": 4,
-          "summary": "无视原著作者反对，CDPR确认将深挖猎魔人学派设定，游戏总监表示学派决定战斗风格与出身，新角色奥蕾莉亚设计深受Lady Gaga特质影响，若其不演角色需重写，且前作所有结局都将被衔接。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 4,
-          "summary": "PCGamesN评选其为2026年度最佳PC游戏，PS Plus高级会员限时开放3小时试玩，其脸模尹馨然挑战《只狼》赤鬼关卡。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "STRANGER THAN HEAVEN",
-          "count": 2,
-          "summary": "世嘉发布第二期演员访谈视频，Ado演唱插曲《Love of our life》MV同步公开，游戏定档2027年1月15日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 2,
-          "summary": "Bungie老兵CJ Cowan加入动视Methodical Games担任叙事设计总监，Halo Studios负责人皮埃尔·欣策因争议缠身正式离职。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "安魂曲",
-          "count": 2,
-          "summary": "玩家破解涂黑文件发现收件人为白宫首席幕僚长Jeff Wallace，PC Gamer将其评为年度最佳恐怖游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "洛克人：双重超载",
-          "count": 2,
-          "summary": "卡普空开启预购，Steam国区标准版198元，定档2027年4月23日发售，恰逢系列诞生40周年。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "海岛大亨7",
-          "count": 2,
-          "summary": "策略模拟新作《海岛大亨7》预购在Nintendo Switch 2开启，此前已举办线上前瞻活动。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "英雄传说：界之轨迹2",
-          "count": 2,
-          "summary": "Falcom正式公布该作副标题为\"-Welcome to NO WORLD-\"，定档2027年登陆PS5、Switch 2与Steam。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "2077",
-          "count": 1,
-          "summary": "海外主播“甲亢哥”在重庆街头COS大卫与“露西”重逢，问出“Do you miss me?”，引发《2077》主创感慨。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "42中队",
-          "count": 1,
-          "summary": "CloudImperium Games宣布该作将于2027年6月30日全球发售，登陆PC平台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Courier of the Dead",
-          "count": 1,
-          "summary": "Epic Games Store限时免费发放心理恐怖游戏《Courier of the Dead》，领取后永久入库。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "DJMAX RESPECT V",
-          "count": 1,
-          "summary": "全新DLC「V STAGE」上架，让玩家化身偶像，首周享10%折扣。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Defilade",
-          "count": 1,
-          "summary": "一人开发RTS游戏《Defilade》在Steam爆火，上线后一度登畅销榜第1名，在线峰值超1.6万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "LOL",
-          "count": 1,
-          "summary": "测试玩家使用AI语音操控击败真人，随后被拳头官方封禁。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 1,
-          "summary": "小岛秀夫透露《OD: KNOCK》开发进入新阶段，游戏既可怕又好笑。",
           "summary_source": "llm"
         }
       ]

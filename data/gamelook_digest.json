@@ -1,9 +1,26 @@
 {
-  "generated_at": "2026-12-26T02:26:58.762004+00:00",
+  "generated_at": "2026-12-27T01:40:08.614029+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-26",
+      "article_count": 1,
+      "game_count": 1,
+      "untagged_count": 0,
+      "digest": "今日游戏行业资讯聚焦于游戏开发工具领域，腾讯推出的 Hy3D+ Astra 6.3 引发关注。该工具发布后，凭借其影视级渲染能力在网络上广泛传播，吸引了众多开发者尝试。有开发者利用该工具制作了模仿《怪物猎人》玩法的 Demo，展示了其在游戏开发领域的应用潜力。",
+      "digest_source": "llm",
+      "input_hash": "575dd8be96c9b71b",
+      "game_digests": [
+        {
+          "name": "附3个玩法",
+          "count": 1,
+          "summary": "腾讯 Hy3D+ Astra 6.3，我找到了性价比最高的 3D 游戏开发组合【附3个玩法】。",
+          "summary_source": "rules"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "article_count": 7,
@@ -180,29 +197,6 @@
           "name": "河洛群侠传2",
           "count": 1,
           "summary": "河洛工作室正式宣布暂停《河洛群侠传2》的开发，制作组坦言经过评估认为游戏品质未达预期。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "article_count": 7,
-      "game_count": 2,
-      "untagged_count": 5,
-      "digest": "2026-12-17当日 GameLook 共发布 7 条新闻，涉及游戏 2 款，其中原神、星之低语两条具体报道已展开，围绕年末新神推进、玩家对《原神》的长期困扰及 AI 探索进展等内容进行描述，整体呈现游戏市场对年末内容热度与玩法持续关注的情况。",
-      "digest_source": "llm",
-      "input_hash": "8447b5106bb255c6",
-      "game_digests": [
-        {
-          "name": "原神",
-          "count": 1,
-          "summary": "《原神》7.3版本上线，原本困扰全球旅行者的长期问题得以解决，这场变革标志着其进度推进，全球旅行者有望获得更明确的提瓦特相关进展支持。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星之低语",
-          "count": 1,
-          "summary": "12月15日，蔡浩宇首款AI游戏《星之低语》在 Steam 上停服，同时米哈游的 AI 探索动作并未停歇，相关玩法与后续进展仍持续推进。",
           "summary_source": "llm"
         }
       ]
