@@ -1,111 +1,248 @@
 {
-  "generated_at": "2026-12-27T01:33:31.614613+00:00",
+  "generated_at": "2026-12-28T02:16:34.442244+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-27",
-      "article_count": 9,
-      "game_count": 5,
-      "untagged_count": 4,
-      "digest": "12月27日游戏资讯聚焦于《巫师3》街道命名引发的当地居民抗议、《最终幻想7：重生》MOD迎来光影与材质升级、针对《生化奇兵》重制版战斗与Boss战的设计建议、新作《超级弹丸论破2×2》发售前泄密及官方维权，以及《霍格沃茨之遗》新增千人同服联机功能。",
+      "date": "2026-12-28",
+      "article_count": 11,
+      "game_count": 10,
+      "untagged_count": 1,
+      "digest": "白金工作室宣布《Project G.G.》停止开发，育碧巴西因《刺客信条：黑旗RE》促销动态被删引发Switch 2移植猜测，光荣《卧龙2》怪物登上圣诞贺图引发审美争议，Epic免费发放《纪念碑谷3》，民间开发者发布《羊蹄山之魂》PC移植版及《黑客帝国：尼奥之路》重制版，B站UP主制作的《鳌太线模拟器》因山顶卖烤肠玩法爆火。",
       "digest_source": "llm",
-      "input_hash": "2cf7823e59ea3465",
+      "input_hash": "bf147e845b10699b",
       "game_digests": [
+        {
+          "name": "Project G.G.",
+          "count": 1,
+          "summary": "白金工作室宣布《Project G.G.》停止开发，称底层短板与资源调整是主因，暂不排除重启可能。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "刺客：黑旗RE",
+          "count": 1,
+          "summary": "Switch 2明年第三方阵容曝光，育碧巴西“秒删”《刺客信条：黑旗RE》eShop促销动态引发移植猜测。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "卧龙2",
+          "count": 1,
+          "summary": "光荣圣诞贺图选用《卧龙2》怪物无支祁，狰狞画风与节日氛围反差强烈，引发玩家关于审美翻车还是反向整活的争议。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 1,
+          "summary": "上海CP33漫展出现《影之刃零》主题Cosplay名场面，一名扮演主角“魂大人”的Coser径直蹲下凑近端详扮演幻鬼Coser的玉足。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化危机 安魂曲",
+          "count": 1,
+          "summary": "《生化危机 安魂曲》追加故事「史班瑟的回响」将于2027年3月18日推出，售价280新台币，本体正参与Steam冬季特卖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "纪念碑谷3",
+          "count": 1,
+          "summary": "Epic游戏商城开启新一轮喜加一，《纪念碑谷3》现可免费领取，支持中文，领取窗口仅24小时。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "羊蹄山之魂",
+          "count": 1,
+          "summary": "民间开发者alielmorsy在GitHub发布了《羊蹄山之魂》非官方PC移植版首个公开版本0.3.0，支持DLSS及光追。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "魔法门之英雄无敌：上古纪元",
+          "count": 1,
+          "summary": "Unfrozen公布《魔法门之英雄无敌：上古纪元》2026年度数据，全年多人对局1362469场，剧情战役累计通关162318次。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "鳌太线模拟器",
+          "count": 1,
+          "summary": "B站UP主用GPT6.3制作的《鳌太线模拟器》爆火，玩家可登山、救人、山顶卖烤肠，文章提醒现实徒步危险。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黑客帝国：尼奥之路",
+          "count": 1,
+          "summary": "技术爱好者Afsan发布了《黑客帝国：尼奥之路》民间重制版1.0，把2005年经典电影改编动作游戏做了大规模翻新。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "article_count": 44,
+      "game_count": 24,
+      "untagged_count": 17,
+      "digest": "灵游坊《影之刃零》音乐会门票售罄，引发玩家热议；玩家自制《大镖客3》概念图及失眠组新作传闻流出；GTA：圣安地列斯成功移植至New 3DS；Faker透露《LOL》AI最快明年上线；盛趣就《彩虹岛》侵权坐骑致歉并下架调整。",
+      "digest_source": "llm",
+      "input_hash": "1d016e800166edae",
+      "game_digests": [
+        {
+          "name": "影之刃零",
+          "count": 3,
+          "summary": "灵游坊宣布将于2027年开启广州、上海、北京三城巡演音乐会，开票即售罄，玩家还分享了高还原度的“三面傀儡”COS照。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "大镖客3",
+          "count": 2,
+          "summary": "玩家自制了一组《大镖客3》黑暗风概念图，网传新作已开工，同时失眠组下一款游戏被曝为《漫威毒液》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA：圣安地列斯",
+          "count": 1,
+          "summary": "开发者haritos90成功将PC版移植到任天堂New 3DS系列掌机，支持裸眼3D，最高帧率可达30 FPS。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "LOL",
+          "count": 1,
+          "summary": "Faker透露《英雄联盟》AI最快将于明年上线，并回顾了与Karina合作的广告经历。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "丧尸围城",
+          "count": 1,
+          "summary": "玩家制作的“Dead Rising Splitscreen Co-Op Mod”引发关注，允许第二名玩家插上手柄进行分屏合作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "使命召唤8",
+          "count": 1,
+          "summary": "玩家Frostbite为《使命召唤8》制作画质重制MOD，加入光追全局光照、电影镜头效果及DLSS5。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光与影：33号远征队",
+          "count": 1,
+          "summary": "Switch2版仍在计划中，但因虚幻引擎5功能适配问题尚未公布，具体发售时间未定。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "刺客信条",
+          "count": 1,
+          "summary": "育碧分享《刺客信条》二十年发展历程，称其已从游戏品牌进化为全球流行文化符号，并持续布局中国市场。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "塞尔达",
+          "count": 1,
+          "summary": "任天堂欧洲晒出相隔28年的两份圣诞礼物：《塞尔达传说：时之笛》N64版与Switch 2重制版。",
+          "summary_source": "llm"
+        },
         {
           "name": "巫师3",
           "count": 1,
-          "summary": "华沙拟将道路命名为“杰洛特街”，但超1500名居民需更新地址并承担费用，且事前未征求意见，当地百姓对此表示抗议，折中方案是改命名广场。",
+          "summary": "华沙拟将道路命名为“杰洛特街”引发抗议，超1500名居民需承担费用更新地址，最终折中方案是改命名广场。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师3旧时曲",
+          "count": 1,
+          "summary": "CD Projekt Red对《巫师3：狂猎》新资料片《旧时曲》信心十足，已放出近一小时实机演示。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "彩虹岛",
+          "count": 1,
+          "summary": "盛趣就坐骑“灵山赤狐”涉嫌抄袭《阴阳师》一事公开道歉，已下架调整并捐赠10万元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想10",
+          "count": 1,
+          "summary": "民间团队推出非官方PC移植版，支持高清纹理、AI增强过场和60帧，但需自备欧版游戏文件。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想7：重生",
           "count": 1,
-          "summary": "《最终幻想7：重生》MOD迎来大升级，新增20个战斗快捷键，并通过ShaderInjector3.0改善光影、材质和昼夜效果，硬件要求相对友好。",
+          "summary": "MOD迎来大升级，新增20个战斗快捷键，并通过ShaderInjector3.0改善光影和材质效果。",
           "summary_source": "llm"
         },
         {
-          "name": "生化奇兵",
+          "name": "毁灭战士",
           "count": 1,
-          "summary": "文章建议《生化奇兵》重制版应强化战斗反馈、改进敌人AI、扩充武器质体、丰富探索与道德选择，并重新设计更有挑战性的Boss战。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "超级弹丸论破2×2",
-          "count": 1,
-          "summary": "由小高和刚领衔、Spike Chunsoft打造的《超级弹丸论破2×2》将于明年1月13日正式发售，发售前遭泄密，官方已采取法律措施。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "霍格沃茨之遗",
-          "count": 1,
-          "summary": "《霍格沃茨之遗》2023年发售时大获成功，但缺少多人模式一直是玩家的遗憾，如今玩家可在游戏中与1000多名玩家同服联机。",
+          "summary": "MOD制作者开发DoomPascal工具，据称可让《毁灭战士：黑暗时代》在GTX1080 Ti等老显卡上运行。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-26",
-      "article_count": 17,
-      "game_count": 13,
-      "untagged_count": 4,
-      "digest": "12月26日游戏资讯聚焦于多款经典与新作，包括《上古卷轴5》MOD帧率数据、《上古卷轴6》发售时间推迟至2029年、以及《剑星》发布圣诞贺图。此外，《女神异闻录》总监新作确认开发、《影之刃零》获外媒推荐、Epic免费送出《死亡循环》、《流放之路2》获8.75分好评，同时《生化危机：维罗妮卡》与《露芙娜：隐光夜曲》均公布了2027年的发售计划。",
+      "article_count": 20,
+      "game_count": 14,
+      "untagged_count": 6,
+      "digest": "当日游侠网共发布20条新闻，涉及14款游戏，涵盖上古卷轴系列、剑星、女神异闻录、影之刃零等游戏动态，同时涉及多款游戏发售进展、玩法更新及市场反馈等，整体呈现各类游戏在开发、更新、发售及市场表现方面积极动态，相关游戏动态信息较为丰富。",
       "digest_source": "llm",
-      "input_hash": "23b29a26fe16e459",
+      "input_hash": "bc71c35d8bb8bb12",
       "game_digests": [
         {
           "name": "上古卷轴5",
           "count": 1,
-          "summary": "作者发布路径追踪MOD，RTX5080配合DLSS可达到45至90帧，目前仅付费测试且与多款画面MOD不兼容。",
+          "summary": "作者发布《上古卷轴5》路径追踪MOD，RTX5080配合DLSS可达到45至90帧；目前仅付费测试，且与多款画面MOD不兼容。",
           "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "有消息称Xbox希望于2028年发售，但记者暗示这只是理想情况，外媒推测或要等到2029年，官方尚未确认。",
+          "summary": "有消息称Xbox希望《上古卷轴6》于2028年发售，但记者暗示这只是理想情况，外媒推测或要等到2029年，官方尚未确认。",
           "summary_source": "llm"
         },
         {
           "name": "剑星",
           "count": 1,
-          "summary": "官方发布圣诞贺图，伊芙与亚当节日造型亮相；系列新作《剑星：血雨》仍在开发，发售日未定。",
+          "summary": "《剑星》官方发布圣诞贺图，伊芙与亚当节日造型亮相；系列新作《剑星：血雨》仍在开发，发售日未定。",
           "summary_source": "llm"
         },
         {
           "name": "女神异闻录",
           "count": 1,
-          "summary": "总监桥野桂正在开发全新RPG，希望从结构与表现上革新JRPG，打造“JRPG3.0”，具体玩法尚未公布。",
+          "summary": "《女神异闻录》总监桥野桂正在开发全新RPG，希望从结构与表现上革新JRPG，打造“JRPG3.0”，具体玩法尚未公布。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 1,
-          "summary": "入选外媒评选的“遗珠”类游戏推荐，与《生灵重塑》等九款游戏一同获得关注。",
+          "summary": "《影之刃零》获得外媒关注！入选“遗珠”类游戏推荐，外媒九名评委选出未进年度前十的个人佳作，该作与《生灵重塑》等九款游戏入选。",
           "summary_source": "llm"
         },
         {
           "name": "战神",
           "count": 1,
-          "summary": "玩家讨论圣莫尼卡是否会跳出《战神》开发新IP，受高成本、项目排期和过往失败经历影响，短期或仍以系列作品为主。",
+          "summary": "《战神》会一直做下去吗？圣莫尼卡新IP前景受关注，玩家讨论其是否会跳出《战神》开发新IP，受高成本、项目排期和过往失败经历影响，短期或仍以系列作品为主。",
           "summary_source": "llm"
         },
         {
           "name": "死亡循环",
           "count": 1,
-          "summary": "Epic限时免费送出《死亡循环》，玩家需在今日领取，游戏主打时间循环、潜行射击与多路线刺杀。",
+          "summary": "Epic本周神秘游戏揭晓！《死亡循环》现可免费领取，游戏主打时间循环、潜行射击与多路线刺杀，玩家需在今日领取。",
           "summary_source": "llm"
         },
         {
           "name": "流放之路2",
           "count": 1,
-          "summary": "获GameInformer 8.75分，被玩家誉为顶级ARPG，战斗与角色构筑表现突出，但存在地图重复、叙事陈旧及性能问题。",
+          "summary": "《流放之路2》为何收获大量好评？被玩家誉为顶级ARPG，该作获GameInformer8.75分，战斗与角色构筑表现突出，但存在地图重复、叙事陈旧及性能问题，被视为ARPG标杆。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "现代战争4",
+          "count": 1,
+          "summary": "《现代战争4》实现口碑销量双反弹？动视给出最新数据，该作口碑与销量较前作明显提升，或因未加入GamePass及促销带动，但玩家活跃度下降，后续将更新第二赛季。",
           "summary_source": "llm"
         },
         {
           "name": "生化危机：维罗妮卡",
           "count": 1,
-          "summary": "制作人平林良章称团队2027年继续筹备发售，未确认秋季窗口；《生化危机9》相关内容也将于3月推出。",
+          "summary": "制作人平林良章称《生化危机：维罗妮卡》团队2027年继续筹备发售，未确认秋季窗口，《生化危机9》相关内容也将于3月推出。",
           "summary_source": "llm"
         },
         {
@@ -117,19 +254,19 @@
         {
           "name": "砖景物语",
           "count": 1,
-          "summary": "Steam正式发售并获特别好评，国区首发4元，玩家可给砖头浇水培育植物，还能布置水族景观、体验多种小游戏。",
+          "summary": "《砖景物语》收获Steam特别好评，该作Steam正式发售并获特别好评，国区首发4元，玩家可给砖头浇水培育植物，还能布置水族景观、体验多种小游戏。",
           "summary_source": "llm"
         },
         {
           "name": "进击的巨人3",
           "count": 1,
-          "summary": "将于2027年1月更新，优化操作设置与难度，但未提及玩家最不满的加载时间问题，各平台均受影响。",
+          "summary": "《进击的巨人3》官宣多项更新，将于2027年1月更新，优化操作设置与难度，但未提及玩家最不满的加载时间问题，各平台均受影响。",
           "summary_source": "llm"
         },
         {
           "name": "露芙娜：隐光夜曲",
           "count": 1,
-          "summary": "三上真司确认将于2027年发售，游戏融合潜行、解谜与时间循环，登陆多平台；Unbound另有两款新作开发中。",
+          "summary": "三上真司确认《露芙娜：隐光夜曲》2027年发售，游戏融合潜行、解谜与时间循环，登陆多平台；Unbound另有两款新作开发中。",
           "summary_source": "llm"
         }
       ]
@@ -837,107 +974,6 @@
           "name": "幽游白书",
           "count": 1,
           "summary": "《幽游白书》新手游公布，主视觉同步亮相，聚焦热血战斗剧情",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "article_count": 112,
-      "game_count": 82,
-      "untagged_count": 25,
-      "digest": "2026年12月18日当天，行业整体围绕多款游戏的更新、特色发布与争议展开，涵盖游戏行业多个领域，各游戏在具体动态上各有亮点，同时部分项目存在口碑或体验争议，整体呈现动态多元、参与度较高的局面。",
-      "digest_source": "llm",
-      "input_hash": "900047314ef01197",
-      "game_digests": [
-        {
-          "name": "仁王3",
-          "count": 2,
-          "summary": "《仁王3》新补丁上线，夺旗动作调整并修复装备BUG，覆盖PS5与Steam平台，内容集中在第二弹DLC“天草大乱”",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心",
-          "count": 2,
-          "summary": "《原子之心》撤离新作主打60人不限时撤离，旋转立方体与动态天气是亮点，付费发售并规划长期更新；新作女角色臀部走姿引发海外玩家社区争议",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "2026年Steam大奖提名公布，入围年度游戏，评选第十届且奖项扩充至14个，“名作堂奖”首次设立，投票窗口与Steam冬季特卖同时开启",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最终幻想",
-          "count": 2,
-          "summary": "系列40周年纪念年开幕直播今晚日本时间19点、北京时间今晚18点播出，平台为YouTube官方频道，名为纪念直播 feat. 狩野英孝的暴击一击",
-          "summary_source": "llm"
-        },
-        {
-          "name": "魔兽世界",
-          "count": 2,
-          "summary": "“无限”专家模式定档2027年2月4日太平洋标准时间15:00上线，骁龙手机经项目可运行客户端达35帧但体验堪忧",
-          "summary_source": "llm"
-        },
-        {
-          "name": "1666：阿姆斯特丹",
-          "count": 1,
-          "summary": "首个大型更新上线，0.3.0版本新增旧教堂街区，可探索范围扩大两倍，同步优化战斗并追加伦勃朗相关剧情",
-          "summary_source": "llm"
-        },
-        {
-          "name": "42中队",
-          "count": 1,
-          "summary": "定档2027年6月30日，最低门槛需16G内存和200G空间，发售支持完整VR",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Fate",
-          "count": 1,
-          "summary": "《Fate/EXTRA Record》从游戏开头直至第一轮结束 全部尽情畅玩！体验版现已发布！～存档数据可继承至1月28日(周四)发售的正式版！～。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "GUNGRAVE G.O.R.E: BLOOD HEAT",
-          "count": 1,
-          "summary": "2027年3月25日正式发售，世嘉与IGGYMOB/Lithium-for-earth联合发行，负责本作在日本及其他亚洲市场销售，兼具全面进化的破坏美学",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Noita",
-          "count": 1,
-          "summary": "七年攻坚成陪跑，知名肉鸽《Noita》像素级物理模拟获大量玩家，像素眼睛纹样是萦绕社区七年的未解谜题",
-          "summary_source": "llm"
-        },
-        {
-          "name": "OD",
-          "count": 1,
-          "summary": "小岛秀夫称《OD》进入打磨阶段，主打未知恐怖，想让玩家玩后连敲门声都发怵，合作阵容已公开",
-          "summary_source": "llm"
-        },
-        {
-          "name": "X4：基石",
-          "count": 1,
-          "summary": "本体一折平史低，2018年发售至今走八个年头仍稳定扩张宇宙，适合太空模拟品类中“越玩越长”的作品",
-          "summary_source": "llm"
-        },
-        {
-          "name": "inZOI（云族裔）",
-          "count": 1,
-          "summary": "推出全新DLC“迈向星途”，新增全新城市及演员、艺人相关职业玩法，Mac版本加入游戏内模组支持，作为抢先体验限定福利免费获取",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人类 2",
-          "count": 1,
-          "summary": "发布《大自然》加长版实机预告片，展现自然塑造世界、文明在适应中书写历史，应对气候变迁带来的新战略挑战",
-          "summary_source": "llm"
-        },
-        {
-          "name": "人类守护者",
-          "count": 1,
-          "summary": "推出8.0更新“穿越计划”，为抢先体验以来第十次大型更新，上线一年Steam玩家累计游玩约2500万小时、人均超55小时",
           "summary_source": "llm"
         }
       ]

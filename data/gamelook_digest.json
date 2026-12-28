@@ -1,9 +1,38 @@
 {
-  "generated_at": "2026-12-27T01:40:08.614029+00:00",
+  "generated_at": "2026-12-28T02:27:18.235554+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
+    {
+      "date": "2026-12-28",
+      "article_count": 4,
+      "game_count": 3,
+      "untagged_count": 1,
+      "digest": "GameLook今日共报道4条资讯，涉及库洛游戏新作、Steam UGC生态及腾讯《欢乐麻将》适老化改造。库洛公布第四款自研产品《不完全燃烧》，引发业界对其动作玩法野心的关注；Steam《土豆兄弟》因工坊MOD“投毒”风险紧急封禁相关内容；腾讯《欢乐麻将》李宇曦透露32%玩家超50岁，正致力于解决长辈“看得清、玩得懂”的适老化难题。",
+      "digest_source": "llm",
+      "input_hash": "60b6f7af285fe58f",
+      "game_digests": [
+        {
+          "name": "不完全燃烧",
+          "count": 1,
+          "summary": "库洛游戏正式公布了继《战场双马尾》《战双帕弥什》《鸣潮》之后的第四款自研产品，多人动作新游《不完全燃烧》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "土豆兄弟",
+          "count": 1,
+          "summary": "Steam UGC迎来“大投毒”时代，《土豆兄弟》因工坊MOD存在“投毒”风险，紧急封禁相关内容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "欢乐麻将",
+          "count": 1,
+          "summary": "腾讯《欢乐麻将》李宇曦透露32%玩家超50岁，正致力于解决长辈“看得清、玩得懂”的适老化难题。",
+          "summary_source": "llm"
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "article_count": 1,
@@ -162,41 +191,6 @@
           "name": "异人之下",
           "count": 1,
           "summary": "魔方工作室《异人之下》勇夺畅销榜第4，漫画最新剧情揭开黑管真实身份正是失踪许久的张予德这一超级伏笔，粉丝圈子反响热烈。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "article_count": 10,
-      "game_count": 4,
-      "untagged_count": 6,
-      "digest": "V社《Deadlock》在线人数飙升至30万，引发行业对“伪赛道”玩法长线潜力的热议；鹰角《明日方舟：终末地》在2026年中国游戏产业年会上展示科技赋能国风美学的实践；腾讯与莉莉丝入股前《梦幻西游》主策划戴彦祺创立的肥啾科技；河洛工作室宣布《河洛群侠传2》暂停开发，制作组称品质未达预期。",
-      "digest_source": "llm",
-      "input_hash": "d81483c7df6e4ca6",
-      "game_digests": [
-        {
-          "name": "Deadlock",
-          "count": 1,
-          "summary": "V社《Deadlock》在线人数从1万飙升至30万，被业界视为“伪赛道”玩法成功逆袭的典型案例。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "明日方舟：终末地",
-          "count": 1,
-          "summary": "鹰角在2026年中国游戏产业年会上分享《明日方舟：终末地》如何利用科技赋能国风美学的创新表达。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "梦幻西游",
-          "count": 1,
-          "summary": "腾讯与莉莉丝相继入股前《梦幻西游》主策划戴彦祺创立的广州肥啾科技有限公司，分别持有6%和4%股份。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "河洛群侠传2",
-          "count": 1,
-          "summary": "河洛工作室正式宣布暂停《河洛群侠传2》的开发，制作组坦言经过评估认为游戏品质未达预期。",
           "summary_source": "llm"
         }
       ]
