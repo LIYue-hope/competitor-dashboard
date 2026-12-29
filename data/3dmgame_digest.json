@@ -1,107 +1,208 @@
 {
-  "generated_at": "2026-12-28T02:12:47.781500+00:00",
+  "generated_at": "2026-12-29T04:24:19.312161+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-28",
-      "article_count": 31,
-      "game_count": 20,
+      "date": "2026-12-29",
+      "article_count": 38,
+      "game_count": 25,
       "untagged_count": 8,
-      "digest": "12月28日 3DMGame 共 31 条新闻，涉及 20 款游戏。报道最集中的是《给他爱6》（3 条）、《神鬼寓言4》（2 条）、《上古卷轴5》（1 条）。另有 8 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
-      "input_hash": "77f77e170eb2bd02",
+      "digest": "2026年12月29日游戏行业资讯聚焦于《给他爱6》的刷钱漏洞争议、多款新游PV及发售信息公布，以及《塞尔达：时之笛 重制版》对Switch 2潜力的探讨。当天共报道25款游戏，其中《给他爱6》相关新闻最多，其余多为新作预告、发售定档或媒体评选。",
+      "digest_source": "llm",
+      "input_hash": "955006974aca580f",
       "game_digests": [
         {
           "name": "给他爱6",
-          "count": 3,
-          "summary": "《给他爱6》日本PS5实体版大涨价 最高已经是首发价的两倍；《给他爱6》演员称玩游戏对自己而言是浪费时间 引发部分玩家不满；《给他爱6》杰森被部分玩家嫌无趣 寡言背后或藏着冷幽默。",
-          "summary_source": "rules"
+          "count": 6,
+          "summary": "玩家OLL在X上展示了《给他爱6》中利用梯子复制藏物袋赚1000万美元的漏洞，最快不到5分钟可完成操作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "NOIA-伊始之梦与终焉之境",
+          "count": 1,
+          "summary": "二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店页已上线，玩家将以女主角夏伊身份进入悬疑故事。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Zero Hour",
+          "count": 1,
+          "summary": "第一人称战术射击游戏《Zero Hour》正式登陆PS5和Xbox Series X|S，由孟加拉国工作室开发，强调缓慢节奏与团队配合。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴6",
+          "count": 1,
+          "summary": "B社公布《上古卷轴6：哨兵》副标题，故事舞台指向落锤省，采用Creation Engine 3开发，Xbox高管马特·布希确认该作将是Xbox独占。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "世界大战：西伯利亚",
+          "count": 1,
+          "summary": "《世界大战：西伯利亚》公开测试首周吸引10万名Steam玩家，同时在线人数最高达1250人，约20万玩家加入愿望单。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "剑隐侠踪录",
+          "count": 1,
+          "summary": "武侠RPG《剑隐侠踪录》繁体中文版公布，预计登陆iOS、Android和PC平台，由快哉风工作室开发，吕颂贤担任代言人。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "原子之心：The CUBE",
+          "count": 1,
+          "summary": "《原子之心：The CUBE》主打合作PvE，灵感来自《星际战甲》和《命运》，开发商Mundfish透露游戏重心将放在PvE体验上。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "叫魂",
+          "count": 1,
+          "summary": "第一人称心理恐怖游戏《叫魂》公开Demo现已上线Steam，玩家可免费体验「兴荣」篇，预计于2027年内正式发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "史莱姆牧场2",
+          "count": 1,
+          "summary": "《史莱姆牧场2》NS2版定于2027年1月12日发售，开发商Monomi Park宣布了具体发售日期。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "圣剑传说2：重制版",
+          "count": 1,
+          "summary": "《圣剑传说2：重制版》民间HD-2D重制项目公开，计划在2027年3月推出，采用重新编译方式制作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "地底要塞",
+          "count": 1,
+          "summary": "《地底要塞》开发商计划近期着手制作大型扩展，并洽谈主机移植事宜，目前游戏售价为2893日元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "塞尔达：时之笛 重制版",
+          "count": 1,
+          "summary": "任天堂制作人青沼英二称《塞尔达：时之笛 重制版》尚未充分发挥Switch 2潜力，系列下一作仍有很大提升空间。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "天国：拯救2",
+          "count": 1,
+          "summary": "外媒评选2027年值得玩的10款PS Plus二档游戏，《天国：拯救2》位列其中，该作以15世纪波希米亚为舞台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师4",
+          "count": 1,
+          "summary": "《巫师4》注重狩猎前的炼金与锻剑，玩家可凭树皮抓痕追踪怪物，开发团队表示战前准备是玩法设计重点。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异形：隔离",
+          "count": 1,
+          "summary": "Epic喜加一第十三弹公布《异形：隔离》，该游戏原价40美元，限时24小时可领取永久入库。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "article_count": 92,
+      "game_count": 63,
+      "untagged_count": 17,
+      "digest": "今日游戏行业资讯聚焦于《给他爱6》MOD作者因Take-Two法律函被迫停止开发、Marvelous公开《胧村正怪奇谭》限定特装版，以及《巫师3：狂猎》斩获TGA最佳持续运营游戏奖等热点事件，同时涉及《神鬼寓言4》发售计划、粉丝自制《辐射4》地图等动态。",
+      "digest_source": "llm",
+      "input_hash": "53f5592161edf306",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 5,
+          "summary": "MOD作者fxceless因Take-Two Interactive的法律压力停止了VISF和BBC Mods的开发，这两个项目的代码仓库已从GitHub消失。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "胧村正怪奇谭",
+          "count": 5,
+          "summary": "Marvelous Inc.公开了绚烂绘卷和风动作RPG《胧村正怪奇谭》的限定特装版详细情报，该作预计将于2027年2月4日发售。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "巫师3：狂猎",
+          "count": 2,
+          "summary": "《巫师3：狂猎》在发售逾11年后，于TGA颁奖典礼上击败多款热门多人服务型游戏，荣获“最佳持续运营游戏”奖。",
+          "summary_source": "llm"
         },
         {
           "name": "神鬼寓言4",
           "count": 2,
-          "summary": "Xbox 2027年前瞻：《神鬼寓言4》2月发售 微软掌机或年内推出；外媒评选2027年十大最受期待游戏 《神鬼寓言4》入选。",
-          "summary_source": "rules"
+          "summary": "微软确认《神鬼寓言4》将于2027年2月23日发售，同步登陆PS5，同时透露微软计划在2027年底前推出自研掌机。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "辐射4",
+          "count": 2,
+          "summary": "粉丝RockReborn制作了基于原版模型的《辐射4》联邦3D地图，玩家现在可以通过浏览器免费探索波士顿的废墟与房屋。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "进击的巨人3",
+          "count": 2,
+          "summary": "台湾光荣特库摩宣布《进击的巨人3》体验版现已开放下载，玩家可体验角色创建及与纯洁巨人、野兽巨人的战斗。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "1999常夜大厦",
+          "count": 1,
+          "summary": "开发团队常夜不动产在采访中介绍了如何利用Live2D技术表现约10个角色模型的情绪变化，该作已登陆Steam。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "ARIA BLUE I. 夏音",
+          "count": 1,
+          "summary": "RICOL宣布青春奇幻视觉小说《ARIA BLUE I. 夏音》将于2027年2月25日登陆Steam，简繁体中文同步推出。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Elin",
+          "count": 1,
+          "summary": "独立开发者noa为更新停滞致歉，表示计划在2026年内恢复更新，并探讨了AI技术对游戏开发方式的影响。",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴5",
           "count": 1,
-          "summary": "《上古卷轴5》《007：初露锋芒》SteamDeck评级降至不支持。",
-          "summary_source": "rules"
+          "summary": "Valve下调了《上古卷轴5：天际》的Steam Deck兼容性评级，将其从“已验证”降至“不支持”，具体原因尚不明确。",
+          "summary_source": "llm"
         },
         {
-          "name": "天国：拯救",
+          "name": "东京叙事集",
           "count": 1,
-          "summary": "《天国：拯救》主创称独自用生成式工具开发中世纪RPG约一个月。",
-          "summary_source": "rules"
+          "summary": "开发团队在年末致谢信中透露，游戏目标是在2027年内发售，主机版也在计划中，团队已邀请CharacterBank参与开发。",
+          "summary_source": "llm"
         },
         {
-          "name": "女神异闻录",
+          "name": "仁王3",
           "count": 1,
-          "summary": "《女神异闻录》系列前导演桥野桂正执导新作 目标是打造“JRPG 3.0”。",
-          "summary_source": "rules"
+          "summary": "台湾光荣特库摩正式发布《仁王3》DLC第二弹“天草大乱”，新增岛原场景、终局挑战“修罗战场”及高难度模式。",
+          "summary_source": "llm"
         },
         {
-          "name": "守望先锋",
+          "name": "信长之野望･飞翔",
           "count": 1,
-          "summary": "《守望先锋》总监认为去掉“2”和一年推出10名英雄让游戏重焕活力。",
-          "summary_source": "rules"
+          "summary": "台湾光荣特库摩公开了与色情涂鸦联动的主题曲“剑之舞”介绍影片，并介绍了“大义名分”等游戏信息。",
+          "summary_source": "llm"
         },
         {
-          "name": "寂静岭",
+          "name": "冰汽时代1886",
           "count": 1,
-          "summary": "《寂静岭》制作人公布2026年个人五佳游戏 《生灵重塑》居首。",
-          "summary_source": "rules"
+          "summary": "11 bit studios宣布《冰汽时代1886》将允许玩家向火山口外扩张，并新增第三条社会发展路线及约12条新法令。",
+          "summary_source": "llm"
         },
         {
-          "name": "巫师3：狂猎",
+          "name": "分裂之门",
           "count": 1,
-          "summary": "Insider Gaming评出2027年值得玩的10款XGP游戏 《巫师3：狂猎》入选。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "星际公民",
-          "count": 1,
-          "summary": "《星际公民》众筹破10亿美元 《灰烬创世纪》陷入诉讼。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "最终幻想7：启示",
-          "count": 1,
-          "summary": "野村哲也称《最终幻想7：启示》结局将解开原作遗留的一大谜团。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "毁灭战士：黑暗时代",
-          "count": 1,
-          "summary": "非官方兼容层让GTX 1080 Ti运行《毁灭战士：黑暗时代》演示约64帧。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "王国之心4",
-          "count": 1,
-          "summary": "《王国之心4》联合总监重申2027年内完成开发并发售。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "符文工房6",
-          "count": 1,
-          "summary": "《符文工房6》制作人确认开发仍在继续 请玩家再等一小段时间。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "纪念碑谷3",
-          "count": 1,
-          "summary": "Epic喜加一第十二弹：免费领取《纪念碑谷3》。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "终极狩猎",
-          "count": 1,
-          "summary": "第一人称狩猎游戏《终极狩猎》预计12月28日开启抢先体验。",
-          "summary_source": "rules"
+          "summary": "开发商1047 Games反思扩张过快导致的问题，宣布将从200人规模回归小团队，并重建了不堪重负的服务器系统。",
+          "summary_source": "llm"
         }
       ]
     },
@@ -897,107 +998,6 @@
           "name": "鬼武者",
           "count": 1,
           "summary": "卡普空不愿玩家久等新作，游戏总监二井悟与制作人门胁明仁表示希望鬼武者系列能以更规律的节奏推出内容，不再等待二十年。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "article_count": 24,
-      "game_count": 18,
-      "untagged_count": 5,
-      "digest": "2026年12月19日游戏行业资讯丰富，涵盖硬件、新作发布、销量及市场动态。英伟达RTX 50系列显卡上市一年采用率近10%，《007：初露锋芒》续作官宣且首作销量破500万，《使命召唤：现代战争4》开启免费试玩。此外，《原子之心：The Cube》Steam页面公开，Bungie终止多个《命运》民间复刻项目，《幻兽帕鲁》因Epic失误被下架，GOG免费赠送《环形帝国》。",
-      "digest_source": "llm",
-      "input_hash": "bf002a1d85bd03fe",
-      "game_digests": [
-        {
-          "name": "硬件",
-          "count": 2,
-          "summary": "RTX 50系是10系以来采用速度最快的一代GPU 仅仅一年就达到了Steam 10%玩家；微星毁灭博士版RTX 5070在美开售，售价939.99美元，性能与标准款相同。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "007：初露锋芒",
-          "count": 1,
-          "summary": "IO Interactive宣布续作开发中，同时确认截至12月15日首作销量已突破500万份。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤：现代战争4",
-          "count": 1,
-          "summary": "《使命召唤：现代战争4》于12月18日至21日开放免费试玩，限时降价至48.99美元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心：The Cube",
-          "count": 1,
-          "summary": "共享世界RPG射击游戏《原子之心：The Cube》Steam页面公开，支持简体中文并公布25分钟实机。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "命运2",
-          "count": 1,
-          "summary": "Bungie与多个《命运》民间复刻项目会谈后终止开发，项目方称停更属于自主决定。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "女王魔域",
-          "count": 1,
-          "summary": "复古低像素风格RPG《女王魔域》销量突破五十万份，成为2026年最出圈的游戏之一。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦",
-          "count": 1,
-          "summary": "2026年全球二手市场最抢手游戏系列，eBay上《宝可梦》相关搜索位居首位，绿宝石与水晶卡带均价约160至225美元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 1,
-          "summary": "《巫师4》新增天球交汇带来的全新怪物，并对溺鬼等经典怪物进行了重做与美术优化。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "幻兽帕鲁",
-          "count": 1,
-          "summary": "Epic因自身失误下架《幻兽帕鲁》，取消原定联动并全额退款，游戏状态改为“即将推出”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "木筏求生",
-          "count": 1,
-          "summary": "开发商公布追加内容《深海》，计划于2027年初登陆PC、PS5和Xbox Series X|S。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "杀手",
-          "count": 1,
-          "summary": "IO Interactive称《007：初露锋芒》开发全程零AI介入，同时正在试验AI提效工作流。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "毁灭战士4",
-          "count": 1,
-          "summary": "《毁灭战士4》总监Hugo Martin表示系列仍有多种战斗风格可探索，未来可能采用独特战斗系统。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "环形帝国",
-          "count": 1,
-          "summary": "GOG在冬季特卖期间限时免费赠送RTS游戏《环形帝国》，领取活动持续至12月21日。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "皇牌空战8",
-          "count": 1,
-          "summary": "《皇牌空战8：希孚之翼》Steam试玩版上线，收录前四个任务且进度可继承。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "赤痕：绯红契约",
-          "count": 1,
-          "summary": "505 Games和ArtPlay公开新视频系列，介绍《赤痕：绯红契约》剧情与角色，故事体量为前作3倍以上。",
           "summary_source": "llm"
         }
       ]

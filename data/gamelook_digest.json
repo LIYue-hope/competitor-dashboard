@@ -1,34 +1,63 @@
 {
-  "generated_at": "2026-12-28T02:27:18.235554+00:00",
+  "generated_at": "2026-12-29T04:35:11.468305+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-28",
-      "article_count": 4,
-      "game_count": 3,
-      "untagged_count": 1,
-      "digest": "GameLook今日共报道4条资讯，涉及库洛游戏新作、Steam UGC生态及腾讯《欢乐麻将》适老化改造。库洛公布第四款自研产品《不完全燃烧》，引发业界对其动作玩法野心的关注；Steam《土豆兄弟》因工坊MOD“投毒”风险紧急封禁相关内容；腾讯《欢乐麻将》李宇曦透露32%玩家超50岁，正致力于解决长辈“看得清、玩得懂”的适老化难题。",
+      "date": "2026-12-29",
+      "article_count": 6,
+      "game_count": 1,
+      "untagged_count": 5,
+      "digest": "2026年12月29日，GameLook共发布6条资讯，其中5条未指向具体游戏，仅1条聚焦于《Body Cam》。当天整体焦点集中在海外PC市场，一款名为《Body Cam》的“照片级超写实FPS”游戏凭借3个月4亿元的惊人营收杀进全球TOP10，引发行业关注，腾讯已对该项目进行押注。",
       "digest_source": "llm",
-      "input_hash": "60b6f7af285fe58f",
+      "input_hash": "8a5b7dfd00474329",
+      "game_digests": [
+        {
+          "name": "Body Cam",
+          "count": 1,
+          "summary": "这款游戏当天的动态｜“照片级超写实FPS”《Body Cam》在3个月内爆赚4亿元，成功杀进全球TOP10，腾讯已对该项目进行押注。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "article_count": 7,
+      "game_count": 5,
+      "untagged_count": 2,
+      "digest": "2026年12月28日，游戏行业资讯聚焦于库洛新作《不完全燃烧》、Steam UGC生态下的《土豆兄弟》风波、年度报告显示《影之刃零》全球销量破600万套、腾讯《欢乐麻将》针对银发玩家的适老化设计，以及腾讯《虚环》二测期间出现的炸服现象。",
+      "digest_source": "llm",
+      "input_hash": "b7737977d6e57aba",
       "game_digests": [
         {
           "name": "不完全燃烧",
           "count": 1,
-          "summary": "库洛游戏正式公布了继《战场双马尾》《战双帕弥什》《鸣潮》之后的第四款自研产品，多人动作新游《不完全燃烧》。",
+          "summary": "库洛游戏公布了继《战场双马尾》《战双帕弥什》《鸣潮》之后的第四款自研产品《不完全燃烧》，这是一款多人动作新游，GameLook试玩后认为其体现了库洛最“反常识”的野心。",
           "summary_source": "llm"
         },
         {
           "name": "土豆兄弟",
           "count": 1,
-          "summary": "Steam UGC迎来“大投毒”时代，《土豆兄弟》因工坊MOD存在“投毒”风险，紧急封禁相关内容。",
+          "summary": "Steam UGC生态面临“投毒”威胁，《土豆兄弟》紧急封禁工坊并处理有毒MOD壁纸，引发了关于游戏安全与生态渗透的讨论。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 1,
+          "summary": "海外调研机构Alinea Analytics发布的2026年度报告显示，《影之刃零》在Steam新游中排名全球第11名，销量已突破600万套。",
           "summary_source": "llm"
         },
         {
           "name": "欢乐麻将",
           "count": 1,
-          "summary": "腾讯《欢乐麻将》李宇曦透露32%玩家超50岁，正致力于解决长辈“看得清、玩得懂”的适老化难题。",
+          "summary": "腾讯《欢乐麻将》制作人李宇曦透露，游戏中有32%的玩家年龄超过50岁，团队正致力于通过适老化设计让长辈看得清、玩得懂。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "虚环",
+          "count": 1,
+          "summary": "腾讯《虚环》开启二测「满月回」，在iOS、安卓和PC三端互通的大规模测试中出现了直接炸服的情况，节目效果拉满。",
           "summary_source": "llm"
         }
       ]

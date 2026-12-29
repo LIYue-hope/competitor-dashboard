@@ -1,18 +1,48 @@
 {
-  "generated_at": "2026-12-28T02:29:04.530227+00:00",
+  "generated_at": "2026-12-29T04:37:15.855218+00:00",
   "source": "游资网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-28",
-      "article_count": 1,
-      "game_count": 0,
-      "untagged_count": 1,
-      "digest": "12月28日游戏行业资讯主要聚焦于市场动态与厂商动向，当天共收录1条相关报道，未涉及具体游戏产品的动态更新，整体行业信息以宏观观察为主。按报道条数排序的游戏（含代表性标题与摘要）：",
+      "date": "2026-12-29",
+      "article_count": 8,
+      "game_count": 2,
+      "untagged_count": 6,
+      "digest": "今日游戏行业资讯聚焦于两款新作的深度解析与发售计划公布。4A Games公布了《地铁2039》的硬核机械设计理念与2027年2月4日的多平台发售计划；Hazelight团队新作《怪镇奇旅》则凭借《超级无敌掌门狗》与《史努比》风格的视觉融合及深度解谜玩法受到关注。",
       "digest_source": "llm",
-      "input_hash": "6a7a23792dbd9ee2",
-      "game_digests": []
+      "input_hash": "30cfc2f78ca8fc21",
+      "game_digests": [
+        {
+          "name": "地铁2039",
+          "count": 1,
+          "summary": "IGN First 报道了《地铁2039》的硬核机械设计，开发商4A Games依托团队专业背景，以工程学优先理念打造兼具实用性、合理性与射击手感的废土枪械，并确认游戏将于2027年2月4日登陆PS5等多平台。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "怪镇奇旅",
+          "count": 1,
+          "summary": "IGN发布前瞻报道，介绍了由《胡闹厨房》团队Hazelight打造的《怪镇奇旅》，该作视觉融合《超级无敌掌门狗》与《史努比》风格，主打跨维度营救与多分屏玩法，首发登陆Switch与PC。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "article_count": 9,
+      "game_count": 1,
+      "untagged_count": 8,
+      "digest": "当日游资网发布9条新闻，涉及游戏1款，其中未指向具体游戏8条。主要是《剑隐侠踪录》公测定档，具体内容包括其作为高自由度情怀武侠RPG公测时间、多平台互通情况，以及吕颂贤代言、陈致逸创作主题曲、公测时优化多项内容、预约可获丰厚奖励等，整体聚焦该游戏公测定档及相关亮点信息。",
+      "digest_source": "llm",
+      "input_hash": "32322203dfde2c82",
+      "game_digests": [
+        {
+          "name": "剑隐侠踪录",
+          "count": 1,
+          "summary": "高自由度情怀武侠RPG《剑隐侠踪录》公测定档2027年1月20日，吕颂贤邀你共闯江湖！。",
+          "summary_source": "rules"
+        }
+      ]
     },
     {
       "date": "2026-12-25",
