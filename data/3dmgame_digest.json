@@ -1,107 +1,208 @@
 {
-  "generated_at": "2026-12-29T04:24:19.312161+00:00",
+  "generated_at": "2026-12-30T02:46:36.109212+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "article_count": 38,
-      "game_count": 25,
-      "untagged_count": 8,
-      "digest": "2026年12月29日游戏行业资讯聚焦于《给他爱6》的刷钱漏洞争议、多款新游PV及发售信息公布，以及《塞尔达：时之笛 重制版》对Switch 2潜力的探讨。当天共报道25款游戏，其中《给他爱6》相关新闻最多，其余多为新作预告、发售定档或媒体评选。",
+      "game_count": 27,
+      "untagged_count": 4,
+      "digest": "今日游戏行业资讯聚焦于《给他爱6》肖像权案细节披露、多款经典与新作动态及促销数据。R星回应演员指控，称仅使用其声音；《博德之门3》与《艾尔登法环》包揽Steam冬促收入榜前两名；《战锤40K：黑暗异端》发售延期至2027年2月25日；此外还有《女神异闻录5》导演新作、系列重制计划及模组更新等消息。",
       "digest_source": "llm",
-      "input_hash": "955006974aca580f",
+      "input_hash": "80aa7bcbd498a0aa",
       "game_digests": [
         {
           "name": "给他爱6",
-          "count": 6,
-          "summary": "玩家OLL在X上展示了《给他爱6》中利用梯子复制藏物袋赚1000万美元的漏洞，最快不到5分钟可完成操作。",
+          "count": 8,
+          "summary": "R星回应肖像权案称仅使用原告声音，演员George Anthony Richardson起诉开发商在《给他爱6》中未经许可塑造角色Boobie Ike，双方对是否接受过肖像扫描存在分歧。",
           "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴5：天际",
+          "count": 1,
+          "summary": "Nexus Mods用户Praisetheford发布新MOD，借鉴《巫师3》重做第三人称战斗系统，增加闪避翻滚及成群敌人协同作战，优化近战攻击方向与力度。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "东方Project",
+          "count": 1,
+          "summary": "任天堂官网公开ZUN与《传说之下》创作者Toby Fox对谈，畅谈《东方Project》难度设定与音乐创作，ZUN对《东方红魔乡：新典》新版编曲表示满意。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光与影：33号远征队",
+          "count": 1,
+          "summary": "前索尼高管肖恩·雷登盛赞该作展现低预算下的创意潜力，认为其凭借十足创意和吸引人的角色设计，做出了3A大作规模的日式RPG。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环：士官长合集",
+          "count": 1,
+          "summary": "PC玩家发帖称联机时电脑遭黑客入侵，343 Studios尚未确认，独立模组团队Project Reclaimer已确认威胁并修复，但真实性遭部分玩家质疑。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "冰封之焰",
+          "count": 1,
+          "summary": "生存RPG更新至虚幻5引擎，需重开世界，新增60个能力节点，移除反作弊系统加入点对点联机，并优先发展合作玩法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "分裂之门2",
+          "count": 1,
+          "summary": "1047 Games创始人承认游戏为赶夏日游戏节过早发售，导致服务器崩溃、玩家无法登录，收获大量差评。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "博德之门3",
+          "count": 1,
+          "summary": "以360万美元周收入登顶Steam冬促收入榜，12月22日至28日售出约11.6万份，与《艾尔登法环》包揽前两名。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女神异闻录5",
+          "count": 1,
+          "summary": "导演桥野桂透露正开发全新RPG，目标是打造“JRPG 3.0”，推动日式角色扮演游戏迈入新阶段。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭",
+          "count": 1,
+          "summary": "科乐美制作人冈本基透露系列还有两波作品计划，目前已完成第一波三款游戏制作，未来将公布更多消息。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "岛屿生存者",
+          "count": 1,
+          "summary": "Epic喜加一第十四弹公布，求生沙盒游戏《岛屿生存者》限时24小时免费领取，支持中文。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异于天堂",
+          "count": 1,
+          "summary": "PS5实体版现身德国零售店，虽仅提前两周发售，但剧情可能随之曝光，此前流出的成就列表已透露部分线索。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战争机器：审判",
+          "count": 1,
+          "summary": "MOD作者OverkillLabs发布原生PC重编译版本，支持DLSS、FSR、HDR及超宽屏，解决该作长期无官方PC版的问题。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "战锤40K：黑暗异端",
+          "count": 1,
+          "summary": "Owlcat Games宣布发售延期至2027年2月25日，开发团队将利用多出的四周时间打磨游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "控制：共振",
+          "count": 1,
+          "summary": "总监米卡埃尔·卡苏里宁表示Remedy将《控制》定位为角色扮演游戏系列，未来新作将从不同角度尝试不同做法。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "article_count": 82,
+      "game_count": 58,
+      "untagged_count": 15,
+      "digest": "12月29日 3DMGame 共 82 条新闻，涉及 58 款游戏。报道最集中的是《给他爱6》（9 条）、《硬件》（2 条）、《NOIA-伊始之梦与终焉之境》（1 条）。另有 15 条未指向具体游戏的行业或平台资讯。",
+      "digest_source": "rules",
+      "input_hash": "f0fb9626e4e9dee5",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 9,
+          "summary": "据称《给他爱6》部分PC模组已能在越狱PS5上运行；演员理查森起诉R星 指控《给他爱6》擅用其肖像；《给他爱6》非官方PC移植开发者称RTX 5090限用6GB显存可达79帧（当天共 9 条）",
+          "summary_source": "rules"
+        },
+        {
+          "name": "硬件",
+          "count": 2,
+          "summary": "摩尔线程发布旗舰游戏显卡MTT S180 搭载96GB显存；华擎将在CES 2027展示SteamOS迷你主机 搭载RX 9060XT。",
+          "summary_source": "rules"
         },
         {
           "name": "NOIA-伊始之梦与终焉之境",
           "count": 1,
-          "summary": "二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV，Steam商店页已上线，玩家将以女主角夏伊身份进入悬疑故事。",
-          "summary_source": "llm"
+          "summary": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "SiN：重制版",
+          "count": 1,
+          "summary": "《SiN：重制版》负责人不熟悉原作 团队请老玩家协助取舍。",
+          "summary_source": "rules"
         },
         {
           "name": "Zero Hour",
           "count": 1,
-          "summary": "第一人称战术射击游戏《Zero Hour》正式登陆PS5和Xbox Series X|S，由孟加拉国工作室开发，强调缓慢节奏与团队配合。",
-          "summary_source": "llm"
+          "summary": "第一人称战术射击游戏《Zero Hour》正式登陆PS5和Xbox Series X/S。",
+          "summary_source": "rules"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "B社公布《上古卷轴6：哨兵》副标题，故事舞台指向落锤省，采用Creation Engine 3开发，Xbox高管马特·布希确认该作将是Xbox独占。",
-          "summary_source": "llm"
+          "summary": "B社2026年开发进展：《上古卷轴6》定名 《辐射5》仍在前期制作。",
+          "summary_source": "rules"
         },
         {
           "name": "世界大战：西伯利亚",
           "count": 1,
-          "summary": "《世界大战：西伯利亚》公开测试首周吸引10万名Steam玩家，同时在线人数最高达1250人，约20万玩家加入愿望单。",
-          "summary_source": "llm"
+          "summary": "《世界大战：西伯利亚》公开测试首周吸引10万名Steam玩家。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "初音未来：缤纷舞台",
+          "count": 1,
+          "summary": "《初音未来：缤纷舞台》12月29日起连续8天追加新曲。",
+          "summary_source": "rules"
         },
         {
           "name": "剑隐侠踪录",
           "count": 1,
-          "summary": "武侠RPG《剑隐侠踪录》繁体中文版公布，预计登陆iOS、Android和PC平台，由快哉风工作室开发，吕颂贤担任代言人。",
-          "summary_source": "llm"
+          "summary": "武侠RPG《剑隐侠踪录》繁体中文版公布 将登陆PC和手机平台。",
+          "summary_source": "rules"
         },
         {
           "name": "原子之心：The CUBE",
           "count": 1,
-          "summary": "《原子之心：The CUBE》主打合作PvE，灵感来自《星际战甲》和《命运》，开发商Mundfish透露游戏重心将放在PvE体验上。",
-          "summary_source": "llm"
+          "summary": "《原子之心：The CUBE》主打合作PvE 灵感来自《星际战甲》和《命运》。",
+          "summary_source": "rules"
         },
         {
           "name": "叫魂",
           "count": 1,
-          "summary": "第一人称心理恐怖游戏《叫魂》公开Demo现已上线Steam，玩家可免费体验「兴荣」篇，预计于2027年内正式发售。",
-          "summary_source": "llm"
+          "summary": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜。",
+          "summary_source": "rules"
         },
         {
           "name": "史莱姆牧场2",
           "count": 1,
-          "summary": "《史莱姆牧场2》NS2版定于2027年1月12日发售，开发商Monomi Park宣布了具体发售日期。",
-          "summary_source": "llm"
+          "summary": "《史莱姆牧场2》NS2版定于2027年1月12日发售。",
+          "summary_source": "rules"
         },
         {
           "name": "圣剑传说2：重制版",
           "count": 1,
-          "summary": "《圣剑传说2：重制版》民间HD-2D重制项目公开，计划在2027年3月推出，采用重新编译方式制作。",
-          "summary_source": "llm"
+          "summary": "《圣剑传说2：重制版》民间HD-2D重制项目公开 计划2027年3月推出。",
+          "summary_source": "rules"
         },
         {
           "name": "地底要塞",
           "count": 1,
-          "summary": "《地底要塞》开发商计划近期着手制作大型扩展，并洽谈主机移植事宜，目前游戏售价为2893日元。",
-          "summary_source": "llm"
+          "summary": "《地底要塞》开发商计划近期着手制作大型扩展 正洽谈主机移植。",
+          "summary_source": "rules"
         },
         {
-          "name": "塞尔达：时之笛 重制版",
+          "name": "塞尔达传说：时之笛",
           "count": 1,
-          "summary": "任天堂制作人青沼英二称《塞尔达：时之笛 重制版》尚未充分发挥Switch 2潜力，系列下一作仍有很大提升空间。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天国：拯救2",
-          "count": 1,
-          "summary": "外媒评选2027年值得玩的10款PS Plus二档游戏，《天国：拯救2》位列其中，该作以15世纪波希米亚为舞台。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 1,
-          "summary": "《巫师4》注重狩猎前的炼金与锻剑，玩家可凭树皮抓痕追踪怪物，开发团队表示战前准备是玩法设计重点。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异形：隔离",
-          "count": 1,
-          "summary": "Epic喜加一第十三弹公布《异形：隔离》，该游戏原价40美元，限时24小时可领取永久入库。",
-          "summary_source": "llm"
+          "summary": "《塞尔达传说：时之笛》被指太像马力欧 任天堂当年笑称希望如此。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -410,12 +511,12 @@
     },
     {
       "date": "2026-12-25",
-      "article_count": 64,
+      "article_count": 65,
       "game_count": 53,
-      "untagged_count": 9,
-      "digest": "今日游戏行业资讯涵盖硬件模组、厂商战略、新游发售预告及老游停运等多个方面。AMD玩家社区推出模组让RX 6800显卡支持6倍FSR帧生成；Pearl Abyss宣布将扩建内部工作室并行开发多款游戏；SNK计划招聘约200人主攻格斗与《合金弹头》IP重启；《女神异闻录4：复兴版》愿望单突破200万；《孤胆车神：幻影之城》宣布将于2027年2月22日停运。",
+      "untagged_count": 10,
+      "digest": "12月25日游戏资讯显示，AMD模组开发者让Radeon RX 6800显卡支持6倍FSR帧生成，Pearl Abyss宣布将扩建内部工作室并行开发多款游戏。此外，SNK计划招聘200人主攻格斗游戏与《合金弹头》，《女神异闻录4：复兴版》愿望单突破200万，而《孤胆车神：幻影之城》将于2027年2月22日停运。AMD模组NoExcuse-FG让Radeon RX 6800显卡支持6倍FSR帧生成，模组开发者扩大了DLSS 5和多帧生成功能的兼容范围。《红色沙漠》发售后 Pearl Abyss拟扩建内部工作室并行开发多款游戏，公司计划增设内部工作室并有能力收购外部团队。《Mortal Crown》Steam商店页面公开，预计2027年第二季度发售，主打第一人称黑暗奇幻动作RPG。动作肉鸽《一万》2027年登陆PC，玩家可招募敌人组队突围，主角埃琳娜修女需在即将被烧毁的森林中逃出生天。《上古卷轴OL》2027年第三赛季将重返冬堡，开发团队加大基础系统投入，新剧情基调更黑暗成熟。《人弱被人骑》将推出中文版，玩家操控不会战斗的魔物学者，通过制作道具支援队友并探索地图。《制服女友3》海外版预计2027年春登陆Steam，支持简繁中韩文，玩家将与8位女友展开恋爱故事。Xbox年末倒计时促销持续至明年1月6日，《双人成行》数字版降至7.99美元，打两折优惠。SNK计划招聘约200人，主攻格斗游戏和《合金弹头》并拟重启老IP，公司排定的中大型项目很多。Bungie称《命运2》恢复旧内容是为改善玩家体验并为未来做准备，公关经理回应称征服世界需要时间。《复仇者联盟5：毁灭之日》北美票房预计上映7天突破5亿美元，周三单日票房创北美影史非首映日纪录。《失落星船：马拉松》推出PvE远征模式数周后降至19.19美元，这是游戏发售以来的最低价。《女神异闻录4：复兴版》愿望单突破200万，Atlus公开了设计师副岛成记绘制的纪念插画。《女神异闻录：夜幕魅影》与《女神异闻录3：Reload》全球联动开启，五星限定联动角色伊丽莎白登场。《孤胆车神：幻影之城》将于2027年2月22日停运，上线不足一年，官方为老玩家准备了2万粉钻。",
       "digest_source": "llm",
-      "input_hash": "6a075e918ed7a137",
+      "input_hash": "0551de66e1bf6cb1",
       "game_digests": [
         {
           "name": "硬件",
@@ -426,86 +527,86 @@
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "Pearl Abyss首席执行官许镇荣表示，公司计划扩建内部工作室并行开发多款游戏，并有能力收购外部团队。",
-          "summary_source": "llm"
+          "summary": "《红色沙漠》发售后 Pearl Abyss拟扩建内部工作室并行开发多款游戏；Pearl Abyss回顾《红色沙漠》如何从网游前传变为单机开放世界游戏。",
+          "summary_source": "rules"
         },
         {
           "name": "Mortal Crown",
           "count": 1,
-          "summary": "Carlos Azuaga公开了第一人称黑暗奇幻动作RPG《Mortal Crown》的Steam商店页面，预计2027年第二季度发售。",
-          "summary_source": "llm"
+          "summary": "《Mortal Crown》Steam商店页面公开 预计2027年第二季度发售。",
+          "summary_source": "rules"
         },
         {
           "name": "一万",
           "count": 1,
-          "summary": "巴西工作室Coletivo Brejo公布了动作肉鸽游戏《一万》，玩家可招募敌人组队突围，计划于2027年登陆PC。",
-          "summary_source": "llm"
+          "summary": "动作肉鸽《一万》2027年登陆PC 可招募敌人组队突围。",
+          "summary_source": "rules"
         },
         {
           "name": "上古卷轴OL",
           "count": 1,
-          "summary": "游戏总监透露2027年第三赛季将重返冬堡，并加大基础系统投入，新剧情基调更黑暗成熟。",
-          "summary_source": "llm"
+          "summary": "《上古卷轴OL》2027年第三赛季将重返冬堡 开发团队加大基础系统投入。",
+          "summary_source": "rules"
         },
         {
           "name": "人弱被人骑",
           "count": 1,
-          "summary": "日本发行商Co-FUN GAMES宣布，由ROKURO社团开发的角色扮演游戏《人弱被人骑》将推出中文版。",
-          "summary_source": "llm"
+          "summary": "《人弱被人骑》将推出中文版 无法战斗的主角靠制作道具支援队友。",
+          "summary_source": "rules"
         },
         {
           "name": "制服女友3",
           "count": 1,
-          "summary": "日本厂商CAPSULE JAPAN宣布，校园恋爱文字冒险游戏《制服女友3》海外版将于2027年春季登陆Steam。",
-          "summary_source": "llm"
+          "summary": "《制服女友3》海外版预计2027年春登陆Steam 支持中文。",
+          "summary_source": "rules"
         },
         {
           "name": "双人成行",
           "count": 1,
-          "summary": "Xbox商店倒计时促销持续至明年1月6日，《双人成行》数字版降至7.99美元。",
-          "summary_source": "llm"
+          "summary": "Xbox年末倒计时促销持续至明年1月6日 《双人成行》数字版降至7.99美元。",
+          "summary_source": "rules"
         },
         {
           "name": "合金弹头",
           "count": 1,
-          "summary": "SNK正在全公司范围内招聘约200人，计划重启老IP，并将继续以格斗游戏和《合金弹头》为两大支柱。",
-          "summary_source": "llm"
+          "summary": "SNK计划招聘约200人 主攻格斗游戏和《合金弹头》并拟重启老IP。",
+          "summary_source": "rules"
         },
         {
           "name": "命运2",
           "count": 1,
-          "summary": "Bungie公关首席经理回应称，恢复旧内容是为了改善玩家体验并为未来做准备，并非为了“拯救这个系列”。",
-          "summary_source": "llm"
+          "summary": "Bungie称《命运2》恢复旧内容是为改善玩家体验并为未来做准备。",
+          "summary_source": "rules"
         },
         {
           "name": "复仇者联盟5：毁灭之日",
           "count": 1,
-          "summary": "《复仇者联盟5：毁灭之日》上映首周末过后，北美票房预计将在上映头7天内突破5亿美元。",
-          "summary_source": "llm"
+          "summary": "《复仇者联盟5：毁灭之日》北美票房预计上映7天突破5亿美元。",
+          "summary_source": "rules"
         },
         {
           "name": "失落星船：马拉松",
           "count": 1,
-          "summary": "游戏在推出PvE远征模式数周后，在Fanatical的售价已降至19.19美元或16.79英镑。",
-          "summary_source": "llm"
+          "summary": "《失落星船：马拉松》推出PvE远征模式数周后降至19.19美元。",
+          "summary_source": "rules"
         },
         {
           "name": "女神异闻录4：复兴版",
           "count": 1,
-          "summary": "Atlus宣布该作愿望单突破200万，并公开了设计师副岛成记绘制的纪念插画。",
-          "summary_source": "llm"
+          "summary": "《女神异闻录4：复兴版》愿望单突破200万 副岛成记绘制纪念图。",
+          "summary_source": "rules"
         },
         {
           "name": "女神异闻录：夜幕魅影",
           "count": 1,
-          "summary": "游戏开启与《女神异闻录3：Reload》的全球联动，上线5.6.1版本“月夜起舞的群青”。",
-          "summary_source": "llm"
+          "summary": "《女神异闻录：夜幕魅影》与《女神异闻录3：Reload》全球联动开启。",
+          "summary_source": "rules"
         },
         {
           "name": "孤胆车神：幻影之城",
           "count": 1,
-          "summary": "Level Infinite和Gameloft宣布，开放世界犯罪题材手游《孤胆车神：幻影之城》将于2027年2月22日停运。",
-          "summary_source": "llm"
+          "summary": "《孤胆车神：幻影之城》将于2027年2月22日停运 上线不足一年。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -909,95 +1010,6 @@
           "name": "卡普抓",
           "count": 1,
           "summary": "卡普空宣布线上抓娃娃游戏《卡普抓》将于2027年2月24日停服，付费货币将于1月24日停售，未使用货币可申请退款。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "article_count": 19,
-      "game_count": 13,
-      "untagged_count": 3,
-      "digest": "2026年12月20日游戏行业资讯聚焦于《巫师4》的长期叙事规划、《生化危机9》的极高口碑表现以及《战神：劳菲》的强劲预购数据，同时涉及《上古卷轴6》的传闻爆料、三上真司对《侠盗猎车3》的推广往事、系列销量里程碑及新作开发动态等。",
-      "digest_source": "llm",
-      "input_hash": "4c2b13ac7b0ada1c",
-      "game_digests": [
-        {
-          "name": "巫师4",
-          "count": 3,
-          "summary": "CDPR称本作暗藏系列续作伏笔，叙事总监透露玩家需等到《巫师5》或《巫师6》推出后才能察觉这些为后续故事铺设的关键线索。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化危机9",
-          "count": 2,
-          "summary": "《生化危机9：安魂曲》在PS商城评分最高游戏排行榜中位列第一，平均评分为4.88分，基于11.25万条用户评价。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "4chan出现匿名爆料称游戏舞台设定在落锤省与巴尔菲拉岛，包含哨兵城地图、精金塔将奈恩拉入新纪元、雪精灵攻城等未经证实的细节。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "侠盗猎车3",
-          "count": 1,
-          "summary": "生化危机之父三上真司曾海淘《侠盗猎车3》并恳请卡普空社长推动其日本本地化，该作于2003年正式登陆日本市场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光环",
-          "count": 1,
-          "summary": "Xbox数据显示《光环》系列累计销量超过9000万份，玩家总数达1.48亿，IP总营收超过75亿美元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "千年抵抗",
-          "count": 1,
-          "summary": "Epic商城假日特卖第四弹开启，科幻叙事冒险游戏《千年抵抗》限时24小时免费领取，该作曾入围2025年雨果奖。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "战神：劳菲",
-          "count": 1,
-          "summary": "SIE圣莫尼卡工作室开发的《战神：劳菲》预计将以约2000万美元的预购额位列2027年PS5游戏预购量第一。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "旧共和国武士",
-          "count": 1,
-          "summary": "萨博互动工作室强调《星球大战：旧共和国武士 重制版》将忠于原作精神，同时拓展此前玩家只能自行想象的情节内容。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星际战甲",
-          "count": 1,
-          "summary": "《星际战甲》创意总监丽贝卡·福特发帖回顾，承认2026年有起有落，但宣布该作迎来了史上最佳财年。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化奇兵",
-          "count": 1,
-          "summary": "肯·莱文澄清未实质参与《生化奇兵》重制版开发，该作由Certain Affinity和Lightkeeper负责，官方还宣布了新作《生化奇兵：Memento Mori》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "英雄联盟",
-          "count": 1,
-          "summary": "刘思慕透露安吉丽娜·朱莉在漫威晚宴上第一个找他聊天的话题是《英雄联盟》，两人聊了整整半天。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "质量效应",
-          "count": 1,
-          "summary": "《质量效应》男薛帕德配音演员马克·米尔透露，他最初更希望能演外星角色塞拉鲁族酒保，而非主角指挥官薛帕德。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "鬼武者",
-          "count": 1,
-          "summary": "卡普空不愿玩家久等新作，游戏总监二井悟与制作人门胁明仁表示希望鬼武者系列能以更规律的节奏推出内容，不再等待二十年。",
           "summary_source": "llm"
         }
       ]

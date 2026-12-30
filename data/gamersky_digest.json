@@ -1,106 +1,183 @@
 {
-  "generated_at": "2026-12-29T04:33:37.907393+00:00",
+  "generated_at": "2026-12-30T02:49:26.998832+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-29",
-      "article_count": 31,
-      "game_count": 15,
-      "untagged_count": 14,
-      "digest": "12月29日游戏行业资讯聚焦于《给他爱6》的Mod热潮与《黑神话》周边发售，同时《全民突击》停服、《最终幻想16》续作计划及《生化危机》联动传闻引发关注。万代新作开发、索尼任天堂合作及多款经典IP新作动态也占据重要篇幅。",
+      "date": "2026-12-30",
+      "article_count": 23,
+      "game_count": 11,
+      "untagged_count": 7,
+      "digest": "今日游戏资讯聚焦于《给他爱6》的漏洞与优化争议，以及《异于天堂》实体版疑似提前发售。此外，《战神》团队接触漫威开发绿巨人新作的消息引发关注，而《地铁》开发商因政治原因遭俄罗斯封杀。Epic商城免费赠送《岛屿生存者》，《影之刃零》入选Steam年度12强，多款大作公布发售或DLC计划。",
       "digest_source": "llm",
-      "input_hash": "8fcd243e9398fdd1",
+      "input_hash": "4a1b8af4a77c999a",
       "game_digests": [
         {
           "name": "给他爱6",
           "count": 3,
-          "summary": "数据挖掘者发现关闭黄色滤镜的选项目前仅存在于R星官方开发者调试菜单中。",
+          "summary": "数据挖掘者透露暗改内容，杰森和露西亚推进主线或睡觉时可能损失5点好感度。",
           "summary_source": "llm"
         },
         {
-          "name": "传说",
-          "count": 1,
-          "summary": "万代《传说》系列新作开发中，除《深渊传说》重制版外，系列上一款正统新作《破晓传说》距今已发售五年多。",
+          "name": "岛屿生存者",
+          "count": 2,
+          "summary": "Epic游戏商城今日免费赠送《岛屿生存者》，领取时间仅限当天，下一款神秘游戏将于12月31日0:00开放。",
           "summary_source": "llm"
         },
         {
-          "name": "全民突击",
-          "count": 1,
-          "summary": "腾讯首款3D枪战手游今日停服，该游戏已运营11年。",
+          "name": "异于天堂",
+          "count": 2,
+          "summary": "世嘉和RGG工作室的重磅大作《异于天堂》实体版已上架开卖，有零售商提前铺货，引发玩家讨论。",
           "summary_source": "llm"
         },
         {
-          "name": "塞尔达",
-          "count": 1,
-          "summary": "索尼和任天堂加深合作，网传制片人希望从主角们在旅途中结识的角色视角探索海拉鲁。",
+          "name": "战神",
+          "count": 2,
+          "summary": "曝新作隐藏机制，若玩家连死三次方块，同伴将点评“菜鸡操作”以取代常规难度提醒。",
           "summary_source": "llm"
         },
         {
-          "name": "宝可梦风波",
+          "name": "使命召唤",
           "count": 1,
-          "summary": "《宝可梦风波》大量实机泄露，疑似抛弃回合制，玩家可在对战过程中自由移动，远程招式也有了攻击范围。",
+          "summary": "动视微软曾考虑调整年更模式，《黑色行动7》将是该系列最后一款首发加入Game Pass的正传作品。",
           "summary_source": "llm"
         },
         {
-          "name": "寂静岭",
+          "name": "地铁",
           "count": 1,
-          "summary": "《寂静岭》制作人确认还有新作，目前仅公布了初代重制版，其他项目尚未揭晓。",
+          "summary": "《地铁》开发商因政治原因遭俄罗斯封杀，此前《潜行者》系列开发商也于2025年11月被列入同一名单。",
           "summary_source": "llm"
         },
         {
-          "name": "最终幻想16",
+          "name": "影之刃零",
           "count": 1,
-          "summary": "创意总监确认2027年将公布新内容，原版总监松野泰己曾表示若销量突破200万份可考虑推出续作。",
+          "summary": "Steam官方认证《影之刃零》卖爆，入选Steam年度12强，该榜单旨在评选2026年最具代表性的发行产品。",
           "summary_source": "llm"
         },
         {
-          "name": "洛奇英雄传",
+          "name": "数码宝贝",
           "count": 1,
-          "summary": "美女新游《洛奇英雄传》新作确认免费，将于明年1月7日开启全球公开测试，首次支持PC与PS5跨平台联机。",
+          "summary": "新作DLC规模惊人，相当于开发半部新作，玩家将扮演御园优太开启全新冒险。",
           "summary_source": "llm"
         },
         {
-          "name": "生化",
+          "name": "最后生还者3",
           "count": 1,
-          "summary": "曝卡普空秘密开发《生化》经典多人重制版，原版游戏支持最多4人在线合作，玩家可从8名幸存者中选择角色。",
+          "summary": "定档2028年底，主角并非艾莉。",
           "summary_source": "llm"
         },
         {
-          "name": "生化9",
+          "name": "漫威争锋",
           "count": 1,
-          "summary": "《生化9》DLC支持中配，Steam国区售价50元，猎狼小队年轻队员“尖齿”将担任前传DLC主角。",
+          "summary": "凤凰女琴·葛蕾「黑皇后」皮肤将于1月1日上线，造型尽显女王气质。",
           "summary_source": "llm"
         },
         {
           "name": "生化危机",
           "count": 1,
-          "summary": "曝《生化危机》将迎重磅联动，据传对象是《寂静岭》，卡普空与科乐美甚至讨论过共同打造联动游戏。",
+          "summary": "制作人熊泽雅登表示，完全可以想象里昂和克里斯继续参与系列后续故事，并想多用新人。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "article_count": 110,
+      "game_count": 39,
+      "untagged_count": 50,
+      "digest": "12月29日游戏行业资讯聚焦于《给他爱6》的持续火爆与PC版发售预热，国产恐怖游戏《叫魂》上线Demo，以及《明日方舟：终末地》与《流浪地球3》的联动官宣。此外，《影之刃零》Mod热度不减，腾讯《全民突击》停服，万代《传说》新作开发中，以及《女神异闻录6》与《宝可梦风波》的传闻引发关注。",
+      "digest_source": "llm",
+      "input_hash": "30aac922c0bbe943",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 15,
+          "summary": "R星新作《给他爱6》销量达6540万份，单周收入超2亿美元，PC版专区已上线，官方回应通关后回档是为了避免玩家空虚。",
           "summary_source": "llm"
         },
         {
-          "name": "神鬼寓言",
-          "count": 1,
-          "summary": "《神鬼寓言》不设恋爱上限，玩家可跨村多段婚姻，若同时拥有两段婚姻甚至可能被NPC敲诈。",
+          "name": "叫魂",
+          "count": 3,
+          "summary": "国产恐怖游戏《叫魂》Demo正式上线，玩家可在翡翠宾馆体验兴荣篇故事，游戏适配PS5手柄并提供动态模糊设置。",
           "summary_source": "llm"
         },
         {
-          "name": "艾尔登法环",
-          "count": 1,
-          "summary": "《艾尔登法环》电影风格确认，开拍前导演先玩游戏。",
+          "name": "影之刃零",
+          "count": 3,
+          "summary": "《影之刃零》Mod热度高涨，玩家制作了主角变身假面骑士及女角色穿衣Mod，游戏音乐会上海站将于12月31日开票。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "塞尔达",
+          "count": 2,
+          "summary": "《塞尔达》新作首月成绩惊人，首周末美国实体版销量超100万份，成为年度销售额前十中唯一的独占游戏，索尼与任天堂加深合作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "明日方舟：终末地",
+          "count": 2,
+          "summary": "《明日方舟：终末地》官宣联动《流浪地球3》，并曝光宣传PV，游戏由鹰角制作，登陆PC/PS5/Android/IOS平台。",
           "summary_source": "llm"
         },
         {
           "name": "鬼武者",
-          "count": 1,
-          "summary": "《鬼武者》动捕下猛料，演员面部表情稍有偏差就得重新拍摄。",
+          "count": 2,
+          "summary": "《鬼武者》日本大美女设定图公开引发讨论，游戏动捕工作正在进行中，面部表情稍有偏差需重新拍摄。",
           "summary_source": "llm"
         },
         {
-          "name": "黑神话",
+          "name": "NOIA-伊始之梦与终焉之境",
           "count": 1,
-          "summary": "《黑神话》品牌账户发布微博，公开一批全新的游戏衍生周边及服饰，本批次新品将于12月30日12点开售。",
+          "summary": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》正式首曝PV。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "仙剑奇侠传4重制",
+          "count": 1,
+          "summary": "《仙剑奇侠传4重制》官宣新消息，游戏基于Unreal5引擎开发，将完全重制原作内容。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "传说",
+          "count": 1,
+          "summary": "万代《传说》系列新作开发中，系列上一款正统新作《破晓传说》距今已有五年多。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "全民突击",
+          "count": 1,
+          "summary": "腾讯首款3D枪战手游《全民突击》今日停服，已运营11年。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "剑星",
+          "count": 1,
+          "summary": "前索尼高管吉田修平在访谈中将《剑星》总监金亨泰选为自己格外关注的业界人物。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "大宋",
+          "count": 1,
+          "summary": "零职业3D武侠经典MMO网游《大宋》删档内测于2027年1月5日上午10时正式开启。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女神异闻录6",
+          "count": 1,
+          "summary": "据传《女神异闻录6》将于明年3月公布，最快2027年内发售，PC版成就列表已在Steam API泄露。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宝可梦风波",
+          "count": 1,
+          "summary": "《宝可梦风波》大量实机画面泄露，疑似抛弃回合制，玩家可在对战过程中自由移动。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "寂静岭",
+          "count": 1,
+          "summary": "《寂静岭》制作人确认还有新作，除初代重制版外，还有两波后续作品即将到来。",
           "summary_source": "llm"
         }
       ]
@@ -909,107 +986,6 @@
           "name": "仁王3",
           "count": 1,
           "summary": "《仁王3》DLC第二弹“天草大乱”正式登陆PS5及Steam，四周目难度极高。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-20",
-      "article_count": 94,
-      "game_count": 31,
-      "untagged_count": 31,
-      "digest": "12月20日游戏资讯聚焦《给他爱6》民间移植版与选角传闻，以及《巫师4》怪物设计与选角争议；国产单机《黄天逆途》获腾讯投资并公布新图，同时《影之刃零》与《复联5》MOD等动态也引发关注。",
-      "digest_source": "llm",
-      "input_hash": "300864a90260be04",
-      "game_digests": [
-        {
-          "name": "给他爱6",
-          "count": 20,
-          "summary": "民间Linux移植版PengVIn在PortWatch VI上标注可玩度97.2%，约半数玩家跑至35帧，有望在AMD掌机上运行；瓦伦蒂娜扮演者约瑟芬·菲尼克斯喊话想再合作；日媒编辑挑战在游戏中当24小时守法公民。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 6,
-          "summary": "游戏总监塞巴斯蒂安·卡伦巴透露第二次天球交汇将带来新怪物并重做水鬼外观；CDPR证实剧情已埋下续作伏笔；法国媒体质疑Lady Gaga参演会破坏沉浸感并抢走主角风头。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 4,
-          "summary": "沐小葵新图展示扎发造型；脸模尹馨然在死斗中极限反杀苇名弦一郎；开发者分享戏梦山庄关卡制作感受；玩家对比发现游戏边攻击边防御的机制在ACT中独树一帜。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "黄天逆途",
-          "count": 4,
-          "summary": "开发团队公布多张新图并确认已获腾讯投资，此前众筹计划取消，发售日预计需等待两年。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条",
-          "count": 2,
-          "summary": "前首席美术总监拉科斯特回顾系列美术演变；外媒曝育碧正从零重制初代《刺客信条》，阿泰尔将回归。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异于天堂",
-          "count": 2,
-          "summary": "玩家对比实机画面与PS3游戏，认为画质存在倒退，复古风格引发审美争议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "1000xRESIST",
-          "count": 1,
-          "summary": "Epic游戏商城开启第四款神秘游戏免费领取。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Megabonk",
-          "count": 1,
-          "summary": "拥有374万粉丝的YouTube博主DaniDev公开开发者身份，表示允许买不起游戏的玩家玩盗版。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 1,
-          "summary": "任天堂公布Switch 2版宣传片，确认游戏将于2027年4月27日登陆，成为系列“电影化最终章”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "仁王3",
-          "count": 1,
-          "summary": "主创表示希望从全新角度探索系列，但尚未确认《仁王4》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "使命召唤",
-          "count": 1,
-          "summary": "动视高管此前豪言引发热议，市场研究机构报告显示其观点惨遭打脸。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光与影：33号远征队",
-          "count": 1,
-          "summary": "玩家分享开启DLSS 5后的游戏截图，角色面部特写极其逼真，睫毛发丝清晰可见。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原子之心",
-          "count": 1,
-          "summary": "Mundfish公布多人新作《魔方》25分钟实机演示，前作角色双子舞伶和季娜婆婆将回归。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "堕落之主2",
-          "count": 1,
-          "summary": "官方为中文配音投入大量资源，引发海外玩家羡慕。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "复联5",
-          "count": 1,
-          "summary": "《漫威蜘蛛侠2》MOD作者在电影上映三天后推出还原新战衣的MOD。",
           "summary_source": "llm"
         }
       ]

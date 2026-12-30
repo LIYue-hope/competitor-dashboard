@@ -1,26 +1,9 @@
 {
-  "crawled_at": "2026-12-29T04:17:14.958910+00:00",
+  "crawled_at": "2026-12-30T02:37:19.430882+00:00",
   "days": [
     {
-      "date": "2026-12-29",
-      "date_label": "12月29日 今天",
-      "games": [
-        {
-          "game_name": "元启世界",
-          "categories": [
-            "角色扮演"
-          ],
-          "score": null,
-          "event_desc": null,
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/yuanqishijie1/",
-          "has_afk_grinding_tag": false
-        }
-      ]
-    },
-    {
       "date": "2026-12-30",
-      "date_label": "12月30日 明天",
+      "date_label": "12月30日 今天",
       "games": [
         {
           "game_name": "愤怒的小鸟",
@@ -59,15 +42,15 @@
     },
     {
       "date": "2026-12-31",
-      "date_label": "12月31日 后天",
+      "date_label": "12月31日 明天",
       "games": [
         {
-          "game_name": "漫画群星集结",
+          "game_name": "漫画群星",
           "categories": [
             "MOBA"
           ],
           "score": null,
-          "event_desc": "12月31日首发",
+          "event_desc": "JUMP正版授权",
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/mhqxdjj/",
           "has_afk_grinding_tag": false
@@ -124,15 +107,15 @@
       "date_label": "01月06日 下周三",
       "games": [
         {
-          "game_name": "新大奉打更人",
+          "game_name": "纵横修仙界",
           "categories": [
-            "卡牌"
+            "角色扮演"
           ],
-          "score": "8.1",
-          "event_desc": "1月6日上线",
+          "score": null,
+          "event_desc": "预约领绝品时装",
           "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/xdfdgr/",
-          "has_afk_grinding_tag": false
+          "detail_url": "https://www.9game.cn/dhtj1/",
+          "has_afk_grinding_tag": true
         }
       ]
     },
@@ -174,17 +157,6 @@
       "date": "2027-01-12",
       "date_label": "01月12日",
       "games": [
-        {
-          "game_name": "梦幻合宠",
-          "categories": [
-            "回合"
-          ],
-          "score": "7.0",
-          "event_desc": "删档测试",
-          "status_tag": "首发",
-          "detail_url": "https://www.9game.cn/menghuanhechong1/",
-          "has_afk_grinding_tag": true
-        },
         {
           "game_name": "主公出击",
           "categories": [
@@ -239,6 +211,23 @@
           "event_desc": "神宠传奇",
           "status_tag": "首发",
           "detail_url": "https://www.9game.cn/zszmycs/",
+          "has_afk_grinding_tag": false
+        }
+      ]
+    },
+    {
+      "date": "2027-01-20",
+      "date_label": "01月20日",
+      "games": [
+        {
+          "game_name": "新大奉打更人",
+          "categories": [
+            "卡牌"
+          ],
+          "score": "8.1",
+          "event_desc": null,
+          "status_tag": "首发",
+          "detail_url": "https://www.9game.cn/xdfdgr/",
           "has_afk_grinding_tag": false
         }
       ]
