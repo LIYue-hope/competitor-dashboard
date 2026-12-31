@@ -1,29 +1,52 @@
 {
-  "generated_at": "2026-12-30T02:49:50.376650+00:00",
+  "generated_at": "2026-12-31T02:50:52.909673+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-30",
-      "article_count": 4,
+      "date": "2026-12-31",
+      "article_count": 3,
       "game_count": 2,
-      "untagged_count": 2,
-      "digest": "2026年12月30日，国内游戏行业聚焦于模拟经营与二次元赛道。贪玩旗下《暮光海岛》在微信小游戏畅销榜登顶第10，而鹰角网络《终末地》则公布团队规模破千人及新总部，并宣布2.0版本继续推进。",
+      "untagged_count": 1,
+      "digest": "2026年12月31日 GameLook发布新闻共3条，涉及游戏2款，整体围绕休闲游戏领域展开，一方面报道休闲爆款《Royal Smash》获5亿元融资、收入破亿并关注后续玩法复制问题，另一方面披露《望月》因更换UE5引擎及延期公告发布核心问题需调整的情况，内容聚焦出海游戏领域的具体动态与行业观察。",
       "digest_source": "llm",
-      "input_hash": "15125136cc4f3260",
+      "input_hash": "b2a0cd1270e3b78e",
+      "game_digests": [
+        {
+          "name": "Royal Smash",
+          "count": 1,
+          "summary": "获5亿元巨额融资！休闲爆款《Royal Smash》收入破亿，还想继续复制玩法？。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "望月",
+          "count": 1,
+          "summary": "《望月》背水一战！官宣换UE5引擎，项目组：“延期抱歉、核心问题要改到位”。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "article_count": 9,
+      "game_count": 2,
+      "untagged_count": 7,
+      "digest": "当天GameLook发布共9条新闻，涉及游戏2款，重点聚焦《暮光海岛》与《终末地》两项产品的动态，其中《暮光海岛》微信小游戏畅销榜排名相关报道突出模拟经营品类表现，以及《终末地》强调团队建设与2.0产品更新进展，整体体现二游市场在年度复盘与品类经营中的积极动向。",
+      "digest_source": "llm",
+      "input_hash": "408904527ac1b4d9",
       "game_digests": [
         {
           "name": "暮光海岛",
           "count": 1,
-          "summary": "贪玩《暮光海岛》在微信小游戏畅销榜登顶第10，该作主打海岛养蘑菇开荒玩法。",
-          "summary_source": "llm"
+          "summary": "贪玩发威了！《暮光海岛》微信小游戏畅销榜第10，在海岛养蘑菇开荒？。",
+          "summary_source": "rules"
         },
         {
           "name": "终末地",
           "count": 1,
-          "summary": "鹰角网络《终末地》公布团队规模已破千人，并启用9万平米新总部，宣布2.0版本继续推进。",
-          "summary_source": "llm"
+          "summary": "鹰角第二增长曲线！《终末地》一周年团队破千人、新总部9万平，2.0继续开大。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -226,23 +249,6 @@
           "name": "黄天逆途",
           "count": 1,
           "summary": "腾讯宣布投资3D修仙独游《黄天逆途》，此前该游戏曾因众筹取消和长时间停更引发关注。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-21",
-      "article_count": 6,
-      "game_count": 1,
-      "untagged_count": 5,
-      "digest": "GameLook今日共发布6条资讯，其中5条未指向具体游戏，仅1条报道了《异人之下》。当天游戏行业焦点集中在国漫改编作品上，魔方工作室凭借《异人之下》在畅销榜取得佳绩，引发粉丝圈层热议。",
-      "digest_source": "llm",
-      "input_hash": "841de050c5cfe01c",
-      "game_digests": [
-        {
-          "name": "异人之下",
-          "count": 1,
-          "summary": "魔方工作室《异人之下》勇夺畅销榜第4，漫画最新剧情揭开黑管真实身份正是失踪许久的张予德这一超级伏笔，粉丝圈子反响热烈。",
           "summary_source": "llm"
         }
       ]
