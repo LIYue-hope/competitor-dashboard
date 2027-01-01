@@ -1,29 +1,41 @@
 {
-  "generated_at": "2026-12-31T02:50:52.909673+00:00",
+  "generated_at": "2027-01-01T02:53:40.735774+00:00",
   "source": "GameLook",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-31",
-      "article_count": 3,
-      "game_count": 2,
-      "untagged_count": 1,
-      "digest": "2026年12月31日 GameLook发布新闻共3条，涉及游戏2款，整体围绕休闲游戏领域展开，一方面报道休闲爆款《Royal Smash》获5亿元融资、收入破亿并关注后续玩法复制问题，另一方面披露《望月》因更换UE5引擎及延期公告发布核心问题需调整的情况，内容聚焦出海游戏领域的具体动态与行业观察。",
+      "article_count": 7,
+      "game_count": 4,
+      "untagged_count": 3,
+      "digest": "2026年12月31日游戏行业资讯聚焦于多款游戏的商业表现、版号审批及项目延期。土耳其休闲游戏《Royal Smash》获5亿元融资并累计收入破亿；米哈游《雨之城》与网易《风华决战》过审；《恋与深空》凭借中式婚礼营销重回畅销榜第二；二次元项目《望月》因换用UE5引擎宣布延期。",
       "digest_source": "llm",
-      "input_hash": "b2a0cd1270e3b78e",
+      "input_hash": "55ccd69fe02e2024",
       "game_digests": [
         {
           "name": "Royal Smash",
           "count": 1,
-          "summary": "获5亿元巨额融资！休闲爆款《Royal Smash》收入破亿，还想继续复制玩法？。",
-          "summary_source": "rules"
+          "summary": "获5亿元巨额融资，累计收入破亿，欲复制玩法",
+          "summary_source": "llm"
+        },
+        {
+          "name": "恋与深空",
+          "count": 1,
+          "summary": "中式婚礼营销成功，官媒整版刊载，重回畅销榜第2",
+          "summary_source": "llm"
         },
         {
           "name": "望月",
           "count": 1,
-          "summary": "《望月》背水一战！官宣换UE5引擎，项目组：“延期抱歉、核心问题要改到位”。",
-          "summary_source": "rules"
+          "summary": "官宣换UE5引擎，项目组致歉称核心问题需改到位，宣布延期",
+          "summary_source": "llm"
+        },
+        {
+          "name": "雨之城",
+          "count": 1,
+          "summary": "米哈游《雨之城》与网易《风华决战》过审，本月共批226款国产7款进口游戏",
+          "summary_source": "llm"
         }
       ]
     },
@@ -202,53 +214,6 @@
           "name": "太吾绘卷",
           "count": 1,
           "summary": "《太吾绘卷》制作人茄子在2026年度中国游戏产业年会上分享了如何利用制作人思维与AI协作进行游戏创作的观点。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "article_count": 7,
-      "game_count": 6,
-      "untagged_count": 1,
-      "digest": "12月22日游戏行业资讯聚焦于多款产品的运营动态与市场表现，涵盖《不问凡尘》的AI游戏销量、乙女游戏《光与夜之恋》的3D脸模争议、育碧《刺客信条》的IP价值探讨、手游《哈利波特：魔法觉醒》的停服善后、乐元素《白银之城》的减负大改以及腾讯对3D修仙独游《黄天逆途》的投资。",
-      "digest_source": "llm",
-      "input_hash": "6d3dbea803848e53",
-      "game_digests": [
-        {
-          "name": "不问凡尘",
-          "count": 1,
-          "summary": "字节跳动旗下朝夕光年《不问凡尘》制作人昕玠在产业年会上表示，该作已爆卖近50万套，并探讨了玩家为何愿意为AI游戏买单。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "光与夜之恋",
-          "count": 1,
-          "summary": "运营四年的乙女游戏《光与夜之恋》因3D脸模被玩家吐槽太丑，制作组紧急致歉并承诺补偿200抽。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "刺客信条",
-          "count": 1,
-          "summary": "育碧上海总经理杨志宏在采访中回顾了《刺客信条》20年的发展历程，将其定义为从游戏品牌向全球流行文化符号的演变。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "哈利波特：魔法觉醒",
-          "count": 1,
-          "summary": "手游《哈利波特：魔法觉醒》宣布停服，报道重点分析了其停运后的善后方案是否体面。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "白银之城",
-          "count": 1,
-          "summary": "乐元素旗下大世界侦探冒险ARPG《白银之城》推出首次大改，通过减负送30抽及承诺优化动作设计来回应玩家诉求。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "黄天逆途",
-          "count": 1,
-          "summary": "腾讯宣布投资3D修仙独游《黄天逆途》，此前该游戏曾因众筹取消和长时间停更引发关注。",
           "summary_source": "llm"
         }
       ]

@@ -1,94 +1,160 @@
 {
-  "generated_at": "2026-12-31T02:45:12.152225+00:00",
+  "generated_at": "2027-01-01T02:51:52.586511+00:00",
   "source": "游侠网",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
       "date": "2026-12-31",
-      "article_count": 14,
-      "game_count": 5,
-      "untagged_count": 9,
-      "digest": "当日游侠网共发布14条新闻，涉及游戏5款，整体围绕游戏动态展开，包括多款游戏的产品更新、新模式推出、平台活动发布等内容，相关报道涉及仁王3、真三国无双2猛将传复刻版、羊蹄山之魂奇谭模式、蟹蟹寻宝奇遇、超级跑跑等游戏，呈现多元化游戏资讯发布情况。",
+      "article_count": 45,
+      "game_count": 24,
+      "untagged_count": 20,
+      "digest": "2026年12月31日游戏资讯聚焦于《异于天堂》发售前的偷跑风波与画面争议，以及《影之刃零》登顶Steam新游营收榜的佳绩。此外，多款游戏如《仁王3》、《双点医院》及《潜水员戴夫》在促销或DLC下架方面引发关注，同时《最终幻想7》系列新作与《星际争霸2》的安全问题也占据一定篇幅。",
       "digest_source": "llm",
-      "input_hash": "36197c2d5f6e3dcd",
+      "input_hash": "8e2179dd0b017786",
       "game_digests": [
+        {
+          "name": "异于天堂",
+          "count": 2,
+          "summary": "《异于天堂》偏绿滤镜遭玩家吐槽，画面观感不及《如龙6》，相关截图在社区引发热烈讨论，不少玩家在如龙吧对比两款游戏画面，误把老作品当成新作夸奖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA",
+          "count": 1,
+          "summary": "创作者Tiranda打造的3D版《GTA》改版演示视频曝光，距初代发售已近三十年，玩家既能步行穿梭城市，也能驾车驰骋，随时按下按键即可切回经典俯视视角。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "KUMITE: LAUNCH",
+          "count": 1,
+          "summary": "动作游戏《KUMITE: LAUNCH》将于明年4月1日登陆Steam，是一款节奏向武术动作游戏，核心目标是将对手击飞换取金币升级招式，拥有多样格斗技能与多场景BOSS战。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "东北澡堂物语",
+          "count": 1,
+          "summary": "模拟经营游戏《东北澡堂物语》商店页面现已公开，玩家可体验泡澡、搓澡、吃喝玩乐甚至住总统套房，澡堂不再只是洗去疲惫的地方。",
+          "summary_source": "llm"
+        },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "Steam公布2026年度新品收入榜，《仁王3》领跑JRPG，进入黄金档第13—24名，成为本年度收入最高的日式角色扮演新作，档位高于《最终幻想：共鸣》等竞品。",
+          "summary": "Steam公布2026年度新品收入榜，《仁王3》进入黄金档成为本年度收入最高的日式角色扮演新作，档位高于《最终幻想：共鸣》等竞品。",
           "summary_source": "llm"
         },
         {
-          "name": "真三国无双2猛将传复刻版",
+          "name": "十字军之王3",
           "count": 1,
-          "summary": "经典作品再优化！推出1.1.1补丁，调整Steam画质云同步，修复护卫兵攻击、武器排序、阿拉伯语文本等问题。",
+          "summary": "《十字军之王3》惊现诡异BUG，宫廷里国王和亲戚集体变成干瘪火柴人，真相是衣服没加载，藏在衣服底下的“防穿模底模”意外暴露。",
           "summary_source": "llm"
         },
         {
-          "name": "羊蹄山之魂 奇谭模式",
+          "name": "双点医院",
           "count": 1,
-          "summary": "索尼PS+1月会免公布，该模式领衔，为独立多人模式，不含单机本体。",
+          "summary": "《双点医院》Steam史降至19.8元，创历史最低价，明年1月4日恢复原价，Steam好评率91%，但后期玩法重复、偶有崩溃问题。",
           "summary_source": "llm"
         },
         {
-          "name": "蟹蟹寻宝奇遇",
+          "name": "安娜的冒险",
           "count": 1,
-          "summary": "本周Epic喜加一，《蟹蟹寻宝奇遇》限时免费领取，玩家扮演寄居蟹探索污染海洋并找回贝壳。",
+          "summary": "GOG商城开启限时喜加一，手绘点击冒险游戏《安娜的冒险》可免费领取，本作支持DRM-Free离线游玩，但GOG页面显示暂不支持简体中文。",
           "summary_source": "llm"
         },
         {
-          "name": "超级跑跑",
+          "name": "异常之石",
           "count": 1,
-          "summary": "跑酷玩法再扩容！第二届创意节带来14张新地图、配件尺寸自定义和地图搜索功能，推出跨年活动、限定奖励及贵族福利升级。",
+          "summary": "FuRyu恐怖TPS《异常之石》制作人接受采访，讲述转型开发契机，田中罗密欧等知名创作者参与剧本创作，官方小说、IP拓展等后续计划正在筹备。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 1,
+          "summary": "据外媒消息，《影之刃零》以2.7亿美元营收位列2026年Steam新游营收榜第三，仅次于《红色沙漠》的3.3亿美元和《生化危机：安魂曲》的2.9亿美元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "星际争霸2",
+          "count": 1,
+          "summary": "《星际争霸2》街机模式出现安全问题，部分自定义地图的预览图片位置被替换为恶意文件，游戏会自动下载这些文件，玩家无需加入地图即可触发下载。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想7",
+          "count": 1,
+          "summary": "《最终幻想7》角色设计师野村哲也解释，当年提议写死爱丽丝是为了打破“重要角色总能复活”的惯例，让“失去”成为玩家必须面对的真实重量。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想7：重生",
+          "count": 1,
+          "summary": "博主Claymore为《最终幻想7：重生》开发多人合作Mod，最多容纳9人联机，支持存档同步、魔晶石共享与动态Boss难度，项目仍在开发中。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "潜水员戴夫",
+          "count": 1,
+          "summary": "授权到期，《潜水员戴夫》哥斯拉和如龙联动DLC将于31日23点全平台下架，一款免费一款付费，不同平台领取方式有区别。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "潜行者2",
+          "count": 1,
+          "summary": "GSC Game World在新年前夜发布神秘视频《许愿》，官方未明确称其为DLC预告，视频中黑石派新线索引发猜测。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-30",
-      "article_count": 92,
-      "game_count": 64,
-      "untagged_count": 23,
-      "digest": "12月30日 游侠网 共 92 条新闻，涉及 64 款游戏。报道最集中的是《原神》（2 条）、《异于天堂》（2 条）、《战神：劳菲》（2 条）。另有 23 条未指向具体游戏的行业或平台资讯。另外还有《生化9》（2 条）、《超级变色龙》（2 条）、《BALL x PIT》（1 条）也有报道。",
-      "digest_source": "rules",
-      "input_hash": "e3779e09d8019e86",
+      "article_count": 95,
+      "game_count": 65,
+      "untagged_count": 24,
+      "digest": "Steam冬促期间《博德之门3》周收入登顶，拉瑞安宣布开发新《神界》；《原神》至冬篇剧情引热议并发布真人MV；《异于天堂》实体版提前现身德国；《战神：劳菲》探索范围扩大并测试秘密难度；《生化9》制作人透露将讲述新角色故事；《超级变色龙》获评年度最大黑马且销量破2200万。",
+      "digest_source": "llm",
+      "input_hash": "8baa1de45ca10dd5",
       "game_digests": [
+        {
+          "name": "博德之门3",
+          "count": 2,
+          "summary": "拉瑞安工作室宣布开发新《神界》，称本作只是开胃菜，并将于4月22日展示实机。",
+          "summary_source": "llm"
+        },
         {
           "name": "原神",
           "count": 2,
-          "summary": "至冬终章引热议！《原神》发调查问卷征集玩家真实反馈；《原神》冰神MV请来\"叶卡捷琳娜大帝\"本尊！夯爆了。",
-          "summary_source": "rules"
+          "summary": "至冬女皇特别EP《雪落》真人MV请来俄罗斯女演员玛丽娜·亚历山德罗娃出演“冰之女皇”。",
+          "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 2,
-          "summary": "《异于天堂》实体版游戏竟提前上架！可能要偷跑了；《异于天堂》实体版提前现身德国零售店!剧透风险上升。",
-          "summary_source": "rules"
+          "summary": "如龙工作室开发的《异于天堂》PS5实体版已提前出现在德国零售商Müller的门店货架上。",
+          "summary_source": "llm"
         },
         {
           "name": "战神：劳菲",
           "count": 2,
-          "summary": "曝《战神：劳菲》探索范围扩大 关键区域实现无缝衔接；曝《战神：劳菲》开发团队正在测试一种秘密难度模式。",
-          "summary_source": "rules"
+          "summary": "传闻称开发团队正在测试一种秘密难度模式，引入劳菲的同伴Phranque实时点评玩家战斗表现。",
+          "summary_source": "llm"
         },
         {
           "name": "生化9",
           "count": 2,
-          "summary": "《生化9》制作人渴望讲述格蕾丝和里昂之外的角色故事；《生化9》制作人称：克里斯、里昂两位老将短期不退场。",
-          "summary_source": "rules"
+          "summary": "制作人熊泽雅人透露除了格蕾丝和里昂，还有众多角色的故事渴望讲述，并确认克里斯、里昂短期内不退场。",
+          "summary_source": "llm"
         },
         {
           "name": "超级变色龙",
           "count": 2,
-          "summary": "外媒评选2026年最大黑马游戏： 《超级变色龙》夺冠；《超级变色龙》销量破2200万!明年推出全新活动与角色。",
-          "summary_source": "rules"
+          "summary": "外媒评选其为2026年最大黑马游戏，2026年销量已达到2200万份，确认2027年将推出新角色与活动。",
+          "summary_source": "llm"
         },
         {
           "name": "BALL x PIT",
           "count": 1,
-          "summary": "一直弹一直爽的《BALL x PIT》真是好玩爆了。",
-          "summary_source": "rules"
+          "summary": "类幸存者玩法游戏《BALL x PIT》被评价为只要在构筑深度和正反馈循环上创新，依然能唤醒玩家热血。",
+          "summary_source": "llm"
         },
         {
           "name": "BanG Dream! 交织的乐章",
@@ -99,151 +165,145 @@
         {
           "name": "CLANNAD",
           "count": 1,
-          "summary": "20多年前的神作画风太老?《CLANNAD》原画师无奈发声。",
-          "summary_source": "rules"
+          "summary": "原画师樋上いたる发文回应外界认为作品“画风老旧”的讨论。",
+          "summary_source": "llm"
         },
         {
           "name": "Easy Red 2",
           "count": 1,
-          "summary": "《Easy Red 2》硫黄岛战役免费上线！Steam冬促开启，本体及全DLC享65折。",
-          "summary_source": "rules"
+          "summary": "二战题材游戏《Easy Red 2》推出全新免费战役“硫黄岛战役”，Steam冬促开启，本体及全DLC享65折。",
+          "summary_source": "llm"
         },
         {
           "name": "FF7",
           "count": 1,
-          "summary": "《FF7》旗袍美男子系列：克劳德与萨菲罗斯妖艳魅人。",
-          "summary_source": "rules"
+          "summary": "MOCHI麻薯与FloatingLight Studio合作的“旗袍美男子COS系列”推出克劳德与萨菲罗斯1/6比例GK雕像。",
+          "summary_source": "llm"
         },
         {
           "name": "FF水晶编年史",
           "count": 1,
-          "summary": "四人同屏 在线组队!《FF水晶编年史》PC原生移植公开。",
-          "summary_source": "rules"
+          "summary": "社区项目FFCCOnline发布《最终幻想：水晶编年史》PC原生移植版，支持本地四人同屏及在线组队。",
+          "summary_source": "llm"
         },
         {
           "name": "Fate",
           "count": 1,
-          "summary": "《Fate/EXTRA Record》曝竞技区与DLC造型 明年发售。",
-          "summary_source": "rules"
+          "summary": "《Fate/EXTRA Record》公开竞技区介绍影片，并预告后续战斗舞台及付费DLC造型，定于明年发售。",
+          "summary_source": "llm"
         },
         {
           "name": "乌合之众",
           "count": 1,
-          "summary": "《乌合之众》定档热议，问题是时长短还是开发久?。",
-          "summary_source": "rules"
+          "summary": "推理游戏《乌合之众》定档引发热议，话题集中在游戏时长与开发周期上。",
+          "summary_source": "llm"
         },
         {
           "name": "亲爱的乘客",
           "count": 1,
-          "summary": "还没发售就被抄?《亲爱的乘客》山寨版爆火但差评飙升。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "他予回声",
-          "count": 1,
-          "summary": "《他予回声》全新偶像组合PH:X公开，二测定档一月中旬。",
-          "summary_source": "rules"
+          "summary": "一款尚未发售的飞机题材游戏《亲爱的乘客》遭遇高度相似的试玩版抢先登陆Steam，差评飙升。",
+          "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-29",
-      "article_count": 55,
-      "game_count": 36,
-      "untagged_count": 17,
-      "digest": "今日游侠网资讯涵盖多款游戏动态，包括《看门狗2》D加密被破解、《红色沙漠》全球销量破700万、《史莱姆牧场2》Switch 2版定档1月12日，以及《异形：隔离》Epic限时免费领取等热点。",
-      "digest_source": "llm",
-      "input_hash": "4e5f5399dc591ecc",
+      "article_count": 82,
+      "game_count": 57,
+      "untagged_count": 23,
+      "digest": "12月29日 游侠网 共 82 条新闻，涉及 57 款游戏。报道最集中的是《看门狗2》（2 条）、《红色沙漠》（2 条）、《Exodus》（1 条）。另有 23 条未指向具体游戏的行业或平台资讯。另外还有《FF7》（1 条）、《GTA2.5》（1 条）、《MC》（1 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "12f938804c625a8c",
       "game_digests": [
         {
           "name": "看门狗2",
           "count": 2,
-          "summary": "知名破解社区消息显示，新人破解者SAKURAA发布了《看门狗2》最新版Denuvo破解，该版本还顺带修复了新RTX显卡阴影闪烁等视觉问题。",
-          "summary_source": "llm"
+          "summary": "游侠早报：《看门狗2》遭破解！《异形：隔离》喜加一；老破解有Bug没人管？破解新人拿下《看门狗2》最新版。",
+          "summary_source": "rules"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "Pearl Abyss宣布《红色沙漠》全球销量突破700万份，大幅超越发售前目标；同时Switch 2版定档2027年上半年，目前处于基本可玩状态。",
-          "summary_source": "llm"
+          "summary": "Pearl Abyss官宣：《红色沙漠》全球销量突破700万份；《红色沙漠》NS2版定档2027年上半年！目前基本可玩。",
+          "summary_source": "rules"
         },
         {
           "name": "Exodus",
           "count": 1,
-          "summary": "外媒公布《质量效应》精神续作《Exodus》试玩数据，86%玩家选择“圣骑士”善良路线，仅13%选择“不朽者”野心路线。",
-          "summary_source": "llm"
+          "summary": "嘴上喊狠 数据却诚实 《Exodus》超八成玩家走善良线。",
+          "summary_source": "rules"
         },
         {
           "name": "FF7",
           "count": 1,
-          "summary": "Juicy Made推出JM001-B“绯夜战姬”1:1硅胶人偶，造型参考《最终幻想7》蒂法，公开页面未显示获得相关IP授权。",
-          "summary_source": "llm"
+          "summary": "《FF7》非官方蒂法1:1硅胶玩偶开售!有中文 触摸能发声。",
+          "summary_source": "rules"
         },
         {
           "name": "GTA2.5",
           "count": 1,
-          "summary": "前R星技术总监Obbe Vermeij透露，原《GTA2》开发团队曾启动代号为《GTA2.5》的夭折项目，计划以迈阿密为背景并采用等距视角。",
-          "summary_source": "llm"
+          "summary": "早就盯上迈阿密！前R星总监爆料夭折项目《GTA2.5》。",
+          "summary_source": "rules"
         },
         {
           "name": "MC",
           "count": 1,
-          "summary": "外媒报道YouTube上出现多批以《我的世界》为包装的争议频道，相关视频将挑战玩法与暗示性标题结合，4个频道播放量超500万。",
-          "summary_source": "llm"
+          "summary": "举报反被封!《MC》百万播放藏性暗示 主要受众还是小孩。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "NOIA-伊始之梦与终焉之境",
+          "count": 1,
+          "summary": "悬疑恋爱二次元互动影游《NOIA-伊始之梦与终焉之境》首曝PV。",
+          "summary_source": "rules"
         },
         {
           "name": "Xe4",
           "count": 1,
-          "summary": "爆料人Jaykihn在社交平台回应称，英特尔面向游戏玩家的Xe4“Druid”消费级独显不会有了。",
-          "summary_source": "llm"
+          "summary": "曝Intel《Xe4》独显不出了！新一代或无缘游戏显卡。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "全民突击",
+          "count": 1,
+          "summary": "腾讯首款3D枪战手游《全民突击》今日停服！运营11年。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "剑星",
+          "count": 1,
+          "summary": "钱多也不行！《剑星》发行商硬刚合作方接受完整卡带。",
+          "summary_source": "rules"
         },
         {
           "name": "千里之路",
           "count": 1,
-          "summary": "国风探索慢游《千里之路》开启初游测试招募，玩家将于2027年1月7日前往山水间体验。",
-          "summary_source": "llm"
+          "summary": "国风探索慢游《千里之路》初游测试开启招募，1月7日去山水间走走。",
+          "summary_source": "rules"
         },
         {
           "name": "原子之心",
           "count": 1,
-          "summary": "Mundfish CEO罗布·巴格拉图尼表示，《原子之心：立方体》将重度聚焦PvE，灵感直接取自《命运》《星际战甲》与《遗迹》。",
-          "summary_source": "llm"
+          "summary": "《原子之心》新作主打PvE 灵感取自星际战甲与命运。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "叫魂",
+          "count": 1,
+          "summary": "《叫魂》公开 Demo 现已上线，回到 1999 年的最后一夜。",
+          "summary_source": "rules"
         },
         {
           "name": "史莱姆牧场2",
           "count": 1,
-          "summary": "官方确认《史莱姆牧场2》将于2027年1月12日登陆Switch 2，并附带一件任天堂独占的游戏内玩具。",
-          "summary_source": "llm"
+          "summary": "《史莱姆牧场2》Switch 2定档1月12日！还带独占玩具。",
+          "summary_source": "rules"
         },
         {
           "name": "哈利波特",
           "count": 1,
-          "summary": "HBO剧版《哈利・波特》中饰演佩妮・德思礼的演员蓓尔・波利被扒出，她曾在2015年主演《少女日记》并包含大尺度全裸镜头。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达无双",
-          "count": 1,
-          "summary": "光荣特库摩确认《塞尔达无双：灾厄默示录 终极版》将于2027年2月25日登陆Switch 2，同时负责人松下龙太确认正开发多款新作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "复联5",
-          "count": 1,
-          "summary": "IGN采访伦敦国王学院宇宙学家解读《复仇者联盟：毁灭之日》中的“宇宙入侵”设定，指出影片中的多元宇宙概念与现实存在差异。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "幻兽帕鲁",
-          "count": 1,
-          "summary": "《幻兽帕鲁》开发商Pocketpair高管巴克利认为Steam不应封禁AI游戏，主张交给玩家评价和标签过滤自然淘汰。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异形：隔离",
-          "count": 1,
-          "summary": "Epic今日公布神秘喜加一，经典恐怖游戏《异形：隔离》免费领取，领取时间截至12月29日24点。",
-          "summary_source": "llm"
+          "summary": "新《哈利波特》佩妮姨妈演员被扒:曾全裸出演少女日记。",
+          "summary_source": "rules"
         }
       ]
     },
@@ -849,107 +909,6 @@
           "name": "堡垒之夜",
           "count": 1,
           "summary": "Epic更新条款禁止用《堡垒之夜》训练AI，新规将于2027年1月生效。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "article_count": 77,
-      "game_count": 56,
-      "untagged_count": 21,
-      "digest": "今日游戏行业资讯涵盖多款热门作品动态，CS2在线人数止跌回升，博德之门3港服价格创历史新低，原神公布新角色萍末，Bungie宣布2027年重振命运系列并暗示新作，Devolver接手发行《天佑伯明翰》并定档明年3月，高奇幻策略卡牌《叙世沙》首曝实机，东方肉弹幕免费版上线，七界梦谭定档2027年1月公测，天国拯救3曝出胡斯战争新情报。",
-      "digest_source": "llm",
-      "input_hash": "3ce0e282060cbd16",
-      "game_digests": [
-        {
-          "name": "CS2",
-          "count": 1,
-          "summary": "在线人数终结连跌，30天均值回升至78万，周度数据连续三周走高，12月12日Major半决赛峰值达135.4万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "STRANGER THAN HEAVEN",
-          "count": 1,
-          "summary": "SEGA Account特典公开，注册绑定账号即可获得游戏内武器“钢芯撬棍”，预计2027年1月15日发售。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "七界梦谭",
-          "count": 1,
-          "summary": "东方仙诡MMO定档2027年1月8日公测，全平台预约量已突破2000万，主打“化形”与“Z轴空战”等差异化玩法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "东方肉弹幕",
-          "count": 1,
-          "summary": "同人社团Area-0.0上线免费游玩版，PC与智能手机玩家均可下载，肌肉灵梦与魔理沙展开3D格斗动作对决。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "丝之歌",
-          "count": 1,
-          "summary": "第三章BOSS卡梅丽塔遭到削弱，玩家被其不蓄力冲刺打崩的几率将明显下降，补丁已于12月21日推送。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "传送门",
-          "count": 1,
-          "summary": "前Valve主创、曾参与打造《传送门》的设计师Kim Swift宣布成立新工作室Larkspur Interactive。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "博德之门3",
-          "count": 1,
-          "summary": "港服PS Store价格永久下调，PS5标准版常态售价由468港币降至428港币，降幅40港币，数字豪华版同步降价。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "原神",
-          "count": 1,
-          "summary": "公布新角色“萍末”，该角色将作为可游玩角色加入游戏。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "叙世沙",
-          "count": 1,
-          "summary": "高奇幻近古冒险策略RPG首曝实机，定位为二次元策略构筑卡牌，核心角色与海瑟安、赫卡蒂亚等亮相。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "命运",
-          "count": 1,
-          "summary": "Bungie承诺2027年建新家，将把大部分资源投入《命运2》旧内容解封，并搭建通往系列未来的桥梁。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "命运2",
-          "count": 1,
-          "summary": "Bungie宣布2027年重振本作，计划先重新上线此前封存的内容，再规划系列未来形态。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "声名狼藉：私生子",
-          "count": 1,
-          "summary": "原PS4独占作品在破解后的Switch 2上成功运行，社区测试视频引发热议。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天佑伯明翰",
-          "count": 1,
-          "summary": "改由Devolver Digital发行，确认将于2027年3月在Steam开启抢先体验。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天使之恋 Online 国际版",
-          "count": 1,
-          "summary": "半周年改版「时光梦境」登场，同时开启与台湾IP《虎爷实习中》的联动合作。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "天国拯救3",
-          "count": 1,
-          "summary": "外媒传闻将转向胡斯战争，首次实现数百名AI骑士同屏、无固定脚本的“活围城”，发售窗口指向2027财年。",
           "summary_source": "llm"
         }
       ]

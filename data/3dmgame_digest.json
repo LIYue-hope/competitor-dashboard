@@ -1,236 +1,337 @@
 {
-  "generated_at": "2026-12-31T02:41:16.518698+00:00",
+  "generated_at": "2027-01-01T02:48:14.651162+00:00",
   "source": "3DMGame",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-31",
-      "article_count": 36,
-      "game_count": 29,
-      "untagged_count": 3,
-      "digest": "12月31日游戏行业资讯聚焦于《给他爱6》的开发者反响、野村哲也对《最终幻想7》早期重制项目的回忆，以及多款游戏的新动态。R星为《侠盗猎车手Online》开启2027新年活动，国产虚幻5游戏《下一站青城》公布发售档期，Remedy承认《控制：共振》首发平衡性问题并下调首领血量，同时《最后生还者》第三季剧集改编计划公布。",
+      "date": "2027-01-01",
+      "article_count": 27,
+      "game_count": 18,
+      "untagged_count": 6,
+      "digest": "2027年1月1日游戏行业资讯聚焦于年度最佳游戏评选、新作开发进展及市场动态。外媒Eurogamer将《给他爱6》评为2026年最佳游戏，小岛秀夫公布《OD》将于2027年进入实机整合阶段，Methodical工作室透露《光环：战役进化》将包含单人及合作战役。此外，Steam冬促《斯大林格勒》降至历史低价，Epic商店《收获日3》成为假日活动最终免费游戏，而《神鬼寓言4》因配音演员合同纠纷取消部分语言配音。",
       "digest_source": "llm",
-      "input_hash": "5af5bd36562ff4de",
+      "input_hash": "6c2f690e0f48d024",
       "game_digests": [
         {
           "name": "给他爱6",
           "count": 4,
-          "summary": "多位开发者希望《给他爱6》保留怪诞设计，鼓励同行放手尝试，玩家选择能影响后续任务走向，Rockstar在设计上远没有一味求稳。",
+          "summary": "外媒Eurogamer公布2026年50佳游戏榜单，《给他爱6》位居榜首获评年度最佳，萨姆·巴洛称赞游戏在艺术、音乐及工程技术上令人惊叹，并指出其成功在于将开放世界自由与固定路线故事自然融合。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "OD",
+          "count": 1,
+          "summary": "小岛秀夫在社交平台公布《OD》开发进展，游戏还剩少量录制工作，2027年小岛工作室将开始在实机上整合游戏内容，目前尚未透露具体发售时间。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环：战役进化",
+          "count": 1,
+          "summary": "Methodical工作室招聘信息首度披露《光环》系列新作细节，确认本作是一款支持单人及合作战役的第一人称射击游戏，但竞技多人模式尚未确认。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "奥兰瑟",
+          "count": 1,
+          "summary": "化名为Satura Developer的开发者公布《奥兰瑟》技术演示，这是一款无需加载画面的AI打造科幻开放世界游戏，开发过程共消耗111.8亿个词元。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女王魔域",
+          "count": 1,
+          "summary": "《女王魔域》开发商Freshly Baked Games决定不做续作，未来作品将共享世界观，工作室成立之初就定下不制作续作但保持宇宙相连的核心原则。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "宝可梦集换式卡牌Pocket",
+          "count": 1,
+          "summary": "Card Gamer评选2027年十大高价卡牌，超梦☆以约8750美元的市场均价位居榜首，尽管有更高估值的卡牌，该榜单仍反映了收藏市场的热度。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "密特罗德：饕餮",
+          "count": 1,
+          "summary": "任天堂Switch 2独占游戏《密特罗德：饕餮》定于2027年1月28日发售，是《银河战士：生存恐惧》的续作，同月还将推出《星之卡比:跃然世界》和《黄昏血族》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "收获日3",
+          "count": 1,
+          "summary": "《收获日3》现已在Epic游戏商店开放免费领取，是2026假日活动的第16款也是最后一款神秘游戏，PC玩家可在2027年1月7日前申领。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "斯大林格勒",
+          "count": 1,
+          "summary": "Steam冬季特卖期间，即时战略游戏《斯大林格勒》打两折，售价从22元降至4.4元，追平了历史最低价。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "最终幻想14",
+          "count": 1,
+          "summary": "《最终幻想14》繁中版一名玩家因拒绝更改角色名遭停权3天，其索赔48万元的诉讼被新北地方法院驳回，法院认为角色名带有性暗示且合同未规定改名义务。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "流放之路2",
+          "count": 1,
+          "summary": "外媒盘点《流放之路2》五大被低估首领，吉奥诺伯爵作为第一幕压轴首领，其变异狼人形态及与玩家的旧账成为战斗亮点。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "燕云十六声",
+          "count": 1,
+          "summary": "外媒评选2026年度手游，《燕云十六声》获推荐，与《战锤幸存者》《宝可梦：冠军》等一同被列为年度佳作。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "生化危机9",
+          "count": 1,
+          "summary": "《生化危机9：安魂曲》在TGA上获得6项提名但均未获奖，外媒认为其虽未获奖但已拿下金摇杆奖，且在玩法上为系列30周年做出了新花样。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "神鬼寓言4",
+          "count": 1,
+          "summary": "《神鬼寓言4》将于2月23日发售，因法国配音演员拒绝微软AI训练条款，游戏首发将缺少法语、西班牙语和意大利语配音，仅提供字幕。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "红色沙漠",
+          "count": 1,
+          "summary": "《幻兽帕鲁》开发商Pocketpair负责人John Buckley称赞《红色沙漠》是2026年年度佳作，认为其开放世界规模可与《魔兽世界》等游戏媲美。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "article_count": 68,
+      "game_count": 53,
+      "untagged_count": 9,
+      "digest": "当日3DMGame新闻总数68条，涉及游戏53款，涵盖多款游戏动态，包括游戏破解、重制项目搁浅、续作设想、发售与销量资讯、联动担忧、运营调整及新版本上线等内容，整体呈现游戏行业各类动态的多样性与发展方向。",
+      "digest_source": "llm",
+      "input_hash": "62d60a5c7194a950",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 6,
+          "summary": "《给他爱6》破解PS5用QSSR模组发布，初测帧率提升约8.4%，验证了QSSR图像放大技术的效果，优化了PS5运行体验。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想7",
           "count": 2,
-          "summary": "野村哲也透露《最终幻想7》早期重制项目因人手不足搁浅，当时整个项目几乎只有他一个人在做。",
+          "summary": "野村哲也透露《最终幻想7》早期重制项目因人手不足搁浅，该项目原为单人完成，最终因团队人手问题无法推进。",
           "summary_source": "llm"
         },
         {
           "name": "007：初露锋芒",
           "count": 1,
-          "summary": "数毛社讨论《007：初露锋芒》续作设想，建议扩大沙盒关卡、完善战斗系统和飞车追逐，增加可破坏物件。",
+          "summary": "数毛社谈该续作设想，希望扩大沙盒关卡、完善战斗系统与飞车追逐玩法，为后续发展明确方向。",
           "summary_source": "llm"
         },
         {
           "name": "GTA4",
           "count": 1,
-          "summary": "R星前技术总监称前三作的成功让他开发《GTA4》时几乎没有压力。",
+          "summary": "前Rockstar技术总监称前三作成功使其开发《GTA4》时几乎没有压力，团队以正面心态推进新一代硬件开发。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "Red Dust Colony",
+          "count": 1,
+          "summary": "《Red Dust Colony》新增自动步行小径及调整供电系统，以火星殖民为背景的模拟经营游戏将优化运营流程。",
           "summary_source": "llm"
         },
         {
           "name": "万智牌",
           "count": 1,
-          "summary": "威世智宣布《万智牌》将于2027年起与《星球大战》展开多年联动，部分玩家担忧市场能否同时容纳两款以《星球大战》为题材的集换式卡牌游戏。",
+          "summary": "《万智牌》2027年起与《星球大战》展开多年联动，部分玩家担忧两款相关集换式卡牌游戏的市场竞争。",
           "summary_source": "llm"
         },
         {
           "name": "下一站青城",
           "count": 1,
-          "summary": "国产虚幻5单机游戏《下一站青城》将于2027年1月21日开启EA，完整版计划于2027年4月下旬发售。",
+          "summary": "国产虚幻5单机《下一站青城》于2027年1月21日开启EA，完整版计划2027年4月下旬发售，旨在聚焦内容深度补充。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "不问凡尘",
+          "count": 1,
+          "summary": "Steam修仙作品《不问凡尘》正式上线兔娘联动内容，推出AI短剧实现的合欢宗开山大师姐NPC。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "东北澡堂物语",
+          "count": 1,
+          "summary": "《东北澡堂物语》Steam商店页面正式公开，模拟经营游戏提供经营澡堂的重振家业体验。",
           "summary_source": "llm"
         },
         {
           "name": "仁王3",
           "count": 1,
-          "summary": "《仁王3》跻身Steam 2026年度新品收入榜黄金档，全球累计销量已突破100万份。",
+          "summary": "Valve公布该游戏跻身Steam 2026年度新品收入黄金档，光荣特库摩2月19日宣布PS5和PC平台全球累计销量突破100万份。",
           "summary_source": "llm"
         },
         {
           "name": "侠盗猎车手Online",
           "count": 1,
-          "summary": "《侠盗猎车手Online》开启2027新年活动，玩家可免费领取车辆、送披萨赚取5倍奖励。",
+          "summary": "Rockstar推出2027新年活动，可免费领车、享5倍奖励，柯兹中心抢劫任务换新目标，新活动持续至1月6日。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "勇闯雷霆峰",
+          "count": 1,
+          "summary": "ComicBook评选伊斯特伍德角色，乔纳森·赫姆洛克因潜行暗杀、环境解谜与登山生存结合最适配改编成游戏。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "十字军之王3",
+          "count": 1,
+          "summary": "《十字军之王3》出现玩家服装加载故障，角色身体因模型调整问题意外露出，引发玩家不适。",
           "summary_source": "llm"
         },
         {
           "name": "半条命2：第一部",
           "count": 1,
-          "summary": "Saber负责人期待游戏AI应用出现《半条命2：第一部》式标杆，认为神经网络可用于自动完成检查代码等日常重复工作。",
+          "summary": "Saber负责人期待游戏AI应用出现标杆，希望以类似《半条命2：第一部》为行业示范用好AI新能力。",
           "summary_source": "llm"
         },
         {
-          "name": "安娜的冒险",
+          "name": "双点医院",
           "count": 1,
-          "summary": "GOG免费领取点击冒险游戏《安娜的冒险》，截至发稿时免费领取还剩下61小时55分钟。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦",
-          "count": 1,
-          "summary": "三洋食品推出与《宝可梦》联动的方便面冬季活动，推出火/冰属性限定包装，买3杯可抽保温保冷袋。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "宝可梦集换式卡牌游戏",
-          "count": 1,
-          "summary": "《宝可梦集换式卡牌游戏》情人节礼盒将于2027年1月15日发售，首推10款心形闪卡。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "心灵杀手",
-          "count": 1,
-          "summary": "《控制：共振》导演透露山姆·莱克专注《心灵杀手》系列，引发玩家对《心灵杀手3》开发的猜测。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "控制：共振",
-          "count": 1,
-          "summary": "《控制：共振》首次更新下调部分首领血量，Remedy承认平衡测试不足，承认让两类玩家差距拉大。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "最后生还者",
-          "count": 1,
-          "summary": "IGN盘点2027年重点剧集，《最后生还者》第三季将转向艾比视角，改编《最后生还者2》余下的剧情。",
+          "summary": "《双点医院》在Steam售价19.8元创历史最低，2027年1月4日恢复原价，各DLC同步恢复。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-30",
-      "article_count": 84,
+      "article_count": 86,
       "game_count": 64,
-      "untagged_count": 10,
-      "digest": "12月30日 3DMGame 共 84 条新闻，涉及 64 款游戏。报道最集中的是《给他爱6》（10 条）、《超级变色龙》（2 条）、《七大罪：起源》（1 条）。另有 10 条未指向具体游戏的行业或平台资讯。",
-      "digest_source": "rules",
-      "input_hash": "808a5041d94bcd5f",
+      "untagged_count": 12,
+      "digest": "3DMGame今日共报道86条资讯，涵盖64款游戏。Rockstar新作《给他爱6》因经典选角引发热议；Steam年度榜单公布，《超级变色龙》跻身新作白金档；网石《七大罪：起源》更新3.0版本，推出“歼灭状态”梅里奥达斯；Xbox重刊《上古卷轴》系列回顾，但《上古卷轴6》发售日仍未公布；此外，还有《不义联盟3》定档2027年、任天堂公布ZUN与Toby Fox对谈、乐高高管将出席PGC伦敦站、以及《使命召唤：现代战争4》玩家K/D数据争议等资讯。",
+      "digest_source": "llm",
+      "input_hash": "9baed49ea3606cf7",
       "game_digests": [
         {
           "name": "给他爱6",
           "count": 10,
-          "summary": "《给他爱6》卡尔扮演者曾出演一拳打穿显示器的经典搞笑视频；从6小时缩至3小时！曝《给他爱6》关系积分扣分间隔减半；《给他爱6》肖像权案披露邮件 R星称仅使用原告声音（当天共 10 条）",
-          "summary_source": "rules"
+          "summary": "Rockstar新作《给他爱6》确认由鲍比·莫伊尼汉饰演卡尔，他在2011年的迷宫游戏打穿显示器视频里曾饰演主角好友，该选角引发网友热议。",
+          "summary_source": "llm"
         },
         {
           "name": "超级变色龙",
           "count": 2,
-          "summary": "Steam公布2026年度榜单《超级变色龙》跻身新作白金档；外媒评选2026年度最大黑马 《超级变色龙》夺冠。",
-          "summary_source": "rules"
+          "summary": "Steam公布2026年度榜单，《超级变色龙》与《极限竞速：地平线6》《生化危机：安魂曲》等大作一同跻身年度新作前12名，并进入最热门游戏白金档。",
+          "summary_source": "llm"
         },
         {
           "name": "七大罪：起源",
           "count": 1,
-          "summary": "《七大罪：起源》3.0上线 “歼灭状态”梅里奥达斯登场。",
-          "summary_source": "rules"
+          "summary": "网石集团宣布《七大罪：起源》推出3.0版本更新，核心亮点为“歼灭状态”梅里奥达斯，同时带来全新区域、主线故事及战斗系统改进。",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴",
           "count": 1,
-          "summary": "Xbox重刊《上古卷轴》系列回顾 《上古卷轴6》发售日仍未公布。",
-          "summary_source": "rules"
+          "summary": "Xbox重刊《上古卷轴》系列回顾长文，将每部作品描述为对“问题”的回答，但文章结尾仍未提及备受期待的《上古卷轴6》的发售日。",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴4",
           "count": 1,
-          "summary": "《上古卷轴4》发售20年后 玩家认出风景画中的奴隶棚屋。",
-          "summary_source": "rules"
+          "summary": "《上古卷轴4》发售20年后，玩家发现游戏中居民挂在墙上的风景画，竟然是奴隶棚屋的实景还原，细节高度吻合。",
+          "summary_source": "llm"
         },
         {
           "name": "上古卷轴5：天际",
           "count": 1,
-          "summary": "《上古卷轴5：天际》新MOD借鉴《巫师3》重做第三人称战斗。",
-          "summary_source": "rules"
+          "summary": "Nexus Mods用户为《上古卷轴5：天际》制作新MOD，借鉴《巫师3》重做第三人称战斗系统，增加闪避翻滚和成群敌人协同作战。",
+          "summary_source": "llm"
         },
         {
           "name": "不义联盟3",
           "count": 1,
-          "summary": "ComicBook评选2027年最值得期待的五款格斗游戏 《不义联盟3》居首。",
-          "summary_source": "rules"
+          "summary": "ComicBook评选2027年最值得期待的五款格斗游戏，《不义联盟3》位居榜首，确认约翰·斯图尔特版绿灯侠参战，计划于2027年4月发售。",
+          "summary_source": "llm"
         },
         {
           "name": "东方Project",
           "count": 1,
-          "summary": "任天堂公布ZUN与Toby Fox对谈 畅谈《东方Project》难度与音乐。",
-          "summary_source": "rules"
+          "summary": "任天堂官网公开ZUN与《传说之下》创作者Toby Fox的对谈，畅谈《东方Project》的难度设定与音乐创作，ZUN对《U.N. Owen Was Her?》新版编曲表示满意。",
+          "summary_source": "llm"
         },
         {
           "name": "乐高积木",
           "count": 1,
-          "summary": "乐高全球游戏负责人将出席PGC伦敦站，探讨跨媒体改编。",
-          "summary_source": "rules"
+          "summary": "乐高集团高级副总裁Fredrik Löving将出席1月18日PGC伦敦站，探讨跨媒体改编，他拥有20多年游戏行业经验，曾任职EA DICE。",
+          "summary_source": "llm"
         },
         {
           "name": "使命召唤：现代战争4",
           "count": 1,
-          "summary": "《使命召唤：现代战争4》玩家晒战绩，1.24击杀死亡比排进前6%。",
-          "summary_source": "rules"
+          "summary": "《使命召唤：现代战争4》玩家晒出战绩，K/D仅为1.24却排进前6%，另有玩家K/D 1.18排进前9%，引发关于玩家整体水平的讨论。",
+          "summary_source": "llm"
         },
         {
           "name": "光与影：33号远征队",
           "count": 1,
-          "summary": "前索尼高管称《光与影：33号远征队》展现较低预算下的创意潜力。",
-          "summary_source": "rules"
+          "summary": "前索尼高管肖恩·雷登称赞《光与影：33号远征队》展现了较低预算下的创意潜力，认为其角色、世界和故事设计达到了3A大作水准。",
+          "summary_source": "llm"
         },
         {
           "name": "光环：士官长合集",
           "count": 1,
-          "summary": "《光环：士官长合集》PC玩家称联机时电脑异常 官方尚未确认。",
-          "summary_source": "rules"
+          "summary": "PC玩家称在《光环：士官长合集》联机时电脑遭黑客入侵，343 Studios尚未确认，独立模组开发者已确认该威胁并修复。",
+          "summary_source": "llm"
         },
         {
           "name": "冰封之焰",
           "count": 1,
-          "summary": "《冰封之焰》升级至虚幻5需重开世界 新增60个能力节点。",
-          "summary_source": "rules"
+          "summary": "生存RPG《冰封之焰》更新至虚幻5引擎，需重开世界，新增60个能力节点，移除反作弊系统并优先发展合作玩法。",
+          "summary_source": "llm"
         },
         {
           "name": "分裂之门2",
           "count": 1,
-          "summary": "1047 Games创始人承认《分裂之门2》为赶夏日游戏节过早发售。",
-          "summary_source": "rules"
+          "summary": "1047 Games创始人承认游戏发售过早，为赶夏日游戏节展示机会，导致服务器功能未完成，公测期间出现崩溃和登录问题。",
+          "summary_source": "llm"
         },
         {
           "name": "勇者斗恶龙",
           "count": 1,
-          "summary": "《勇者斗恶龙》制作人称赞《艾尔登法环》保留反常规的高难度设计。",
-          "summary_source": "rules"
+          "summary": "《勇者斗恶龙》制作人市村龙太郎称赞《艾尔登法环》保留反常规的高难度设计，认为大型项目能保留这种疯狂创意非常难得。",
+          "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-29",
-      "article_count": 84,
+      "article_count": 85,
       "game_count": 59,
-      "untagged_count": 15,
-      "digest": "2026年12月29日游戏行业资讯丰富，涵盖多款新作发售、硬件发布及老游戏动态。摩尔线程发布旗舰显卡MTT S180，B社公布《上古卷轴6：哨兵》副标题，Nightdive开发《SiN：重制版》并寻求老玩家协助，同时《初音未来：缤纷舞台》开启连续8天的新曲追加活动，多款独立游戏如《叫魂》Demo上线及《史莱姆牧场2》NS2版定档。",
+      "untagged_count": 16,
+      "digest": "今日游戏行业资讯涵盖多款新作动态与硬件发布，重点包括《给他爱6》PS5模组工具更新、《暗影之路》新增装备系统、摩尔线程发布96GB显存旗舰显卡MTT S180，以及《上古卷轴6》定名《哨兵》等消息。",
       "digest_source": "llm",
-      "input_hash": "d3c895a92991cdd0",
+      "input_hash": "47b9ba9e565ede07",
       "game_digests": [
         {
           "name": "给他爱6",
           "count": 9,
-          "summary": "模组工具VIModLoader发布0.34测试版，允许越狱PS5运行PC版模组，但可能导致主机频繁关机。",
+          "summary": "模组工具VIModLoader发布0.34测试版，允许越狱PS5运行PC版模组，修复了主机误判版本问题。",
           "summary_source": "llm"
         },
         {
           "name": "暗影之路",
           "count": 2,
-          "summary": "开发团队确认将加入Jugu装备系统，玩家可通过收集战利品强化角色，丰富小队战术配置。",
+          "summary": "开发团队确认加入Jugu装备系统，玩家可通过收集战利品强化角色属性，丰富小队战术配置。",
           "summary_source": "llm"
         },
         {
           "name": "硬件",
           "count": 2,
-          "summary": "摩尔线程在MUSA开发者大会发布旗舰游戏显卡MTT S180，配备96GB显存及768位位宽，支持DXR 1.1等特性。",
+          "summary": "摩尔线程在MUSA开发者大会上发布旗舰游戏显卡MTT S180，配备96GB显存及768位位宽，支持DirectX 12 Ultimate。",
           "summary_source": "llm"
         },
         {
@@ -242,55 +343,55 @@
         {
           "name": "SiN：重制版",
           "count": 1,
-          "summary": "项目负责人佩里尔不熟悉原作，团队决定请教老玩家以保留游戏灵魂，并为主机调整操作方式。",
+          "summary": "开发团队因负责人不熟悉原作，邀请老玩家协助取舍，确保保留游戏灵魂并为主机调整操作方式。",
           "summary_source": "llm"
         },
         {
           "name": "Zero Hour",
           "count": 1,
-          "summary": "第一人称战术射击游戏登陆PS5和Xbox Series X|S，强调缓慢节奏与团队配合，背景设定在当代孟加拉国。",
+          "summary": "第一人称战术射击游戏登陆PS5和Xbox Series X|S，强调5v5对抗与团队配合，PC版内容亦有扩充。",
           "summary_source": "llm"
         },
         {
           "name": "上古卷轴6",
           "count": 1,
-          "summary": "B社公布副标题“哨兵”，故事舞台指向落锤省，采用Creation Engine 3开发，Xbox高管马修·布里斯比出席发布会。",
+          "summary": "B社公布副标题《哨兵》，故事舞台指向落锤省，采用Creation Engine 3开发，Xbox高管马修·布里斯比出席发布会。",
           "summary_source": "llm"
         },
         {
           "name": "世界大战：西伯利亚",
           "count": 1,
-          "summary": "公开测试首周吸引10万名Steam玩家，同时在线人数峰值达1250人，开发商计划根据反馈调整后续开发。",
+          "summary": "公开测试首周吸引10万名Steam玩家，同时在线人数峰值达1250人，愿望单数量约20万。",
           "summary_source": "llm"
         },
         {
           "name": "初音未来：缤纷舞台",
           "count": 1,
-          "summary": "12月29日起连续8天每日追加新曲，玩家可用“音乐卡”兑换游玩，同时进行年末登录活动。",
+          "summary": "12月29日起连续8天每日追加新曲，玩家可用音乐卡兑换游玩，同步进行年末登录活动。",
           "summary_source": "llm"
         },
         {
           "name": "剑隐侠踪录",
           "count": 1,
-          "summary": "武侠RPG公布繁体中文版，预计登陆iOS、Android和PC，由香港演员吕颂贤担任代言人。",
+          "summary": "武侠RPG公布繁体中文版，预计登陆iOS、Android和PC平台，由香港演员吕颂贤担任代言人。",
           "summary_source": "llm"
         },
         {
           "name": "原子之心：The CUBE",
           "count": 1,
-          "summary": "主打合作PvE玩法，灵感来自《星际战甲》和《命运》，开发商Mundfish CEO透露将全程聚焦PVE体验。",
+          "summary": "主打合作PvE玩法，灵感来自《星际战甲》和《命运》，玩家可单人或组队探索立方体世界。",
           "summary_source": "llm"
         },
         {
           "name": "叫魂",
           "count": 1,
-          "summary": "心理恐怖游戏Demo现已上线Steam，玩家将回到1999年白水县仙女镇，探寻翡翠宾馆的秘密往事。",
+          "summary": "心理恐怖游戏Demo在Steam上线，玩家将回到1999年白水县仙女镇，探寻翡翠宾馆的秘密往事。",
           "summary_source": "llm"
         },
         {
           "name": "史莱姆牧场2",
           "count": 1,
-          "summary": "NS2版定于2027年1月12日发售，Monomi Park宣布登陆任天堂Switch 2平台。",
+          "summary": "NS2版定于2027年1月12日发售，延续前作模拟农场经营玩法。",
           "summary_source": "llm"
         },
         {
@@ -302,7 +403,7 @@
         {
           "name": "地底要塞",
           "count": 1,
-          "summary": "开发商计划近期着手制作大型扩展并洽谈主机移植，目前游戏售价2459日元，1月5日前享八五折优惠。",
+          "summary": "开发商计划近期制作大型扩展并洽谈主机移植，游戏售价2893日元，1月5日前享八五折优惠。",
           "summary_source": "llm"
         }
       ]
@@ -909,107 +1010,6 @@
           "name": "只狼：影逝二度",
           "count": 1,
           "summary": "民间移植项目展示《只狼》在Switch 2底座模式下以1080p 60帧运行，作者称Switch 2硬件很有潜力。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "article_count": 90,
-      "game_count": 73,
-      "untagged_count": 13,
-      "digest": "2026年12月22日游戏行业资讯丰富，涵盖多款热门游戏的新角色公布、补丁更新、新作发售预告及厂商动态。原神公布新角色萍末，幻兽帕鲁发布v1.1.1补丁，流放之路2展示ExileCon 2026巨型雕像制作幕后，星球大战：旧共和国武士重制版预告费用或由Xbox承担。此外，THE SIGNAL：塞壬星计划定档2027年2月4日，七界梦谭定档2027年1月8日公测，传送门首席设计师创立新工作室。",
-      "digest_source": "llm",
-      "input_hash": "ba3d9bf30a88f044",
-      "game_digests": [
-        {
-          "name": "原神",
-          "count": 2,
-          "summary": "官方公布新角色萍末介绍，其真实身份为璃月老妇人萍姥姥，拥有水元素神之眼，称号为“歌尘浪市真君”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "幻兽帕鲁",
-          "count": 2,
-          "summary": "v1.1.1补丁上线，修复了突袭首领战崩溃、地下城缺失建筑及据点建造相关四类问题。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "星球大战：旧共和国武士",
-          "count": 2,
-          "summary": "爆料人透露Xbox可能承担该重制版预告片在TGA 2026亮相的费用，Saber Interactive无需为此付费。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "流放之路2",
-          "count": 2,
-          "summary": "开发商公开ExileCon 2026巨型雕像制作照，回顾活动筹备过程，游戏已结束抢先体验并推出正式版。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "HYPERyuki：单板滑雪辛迪加",
-          "count": 1,
-          "summary": "PC免费试玩版上线，提供三条雪道及四名可选角色，获玩家好评。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "SEGA 新创造球会2027",
-          "count": 1,
-          "summary": "游戏于12月16日推出Ver.3.0大型更新并更名，登录可领取巴萨11名★3 SP球员。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "THE SIGNAL：塞壬星计划",
-          "count": 1,
-          "summary": "将于2027年2月4日在Steam开启抢先体验，预计流程5至6小时。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "七界梦谭",
-          "count": 1,
-          "summary": "定档2027年1月8日公测，全平台预约量已突破两千万。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "万代南梦宫",
-          "count": 1,
-          "summary": "RG RX-78-2高达Ver.2.0书法联名套装开启抽选，售价14300日元。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "上古卷轴6",
-          "count": 1,
-          "summary": "彭博社记者施赖尔暗示游戏可能赶不上2028年发售，距离发售可能还有两年多时间。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "不义联盟3",
-          "count": 1,
-          "summary": "英国零售商泄露哈尔·乔丹造型，该造型仅为高级版包含的皮肤。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "东方肉弹幕",
-          "count": 1,
-          "summary": "免费版上线，玩家可在PC端操控肌肉灵梦与魔理沙进行4人混战。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "乌龙派出所～阿两的商店街物语～",
-          "count": 1,
-          "summary": "原作者秋本治老师设计的原创角色“爱”将在游戏中登场。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "传送门",
-          "count": 1,
-          "summary": "首席设计师金·斯威夫特创立新工作室Larkspur Interactive，首款游戏计划2027年公布。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "全小将",
-          "count": 1,
-          "summary": "玩法PV发布，游戏demo现已上线，国区定价36元。",
           "summary_source": "llm"
         }
       ]

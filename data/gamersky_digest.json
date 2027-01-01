@@ -1,94 +1,177 @@
 {
-  "generated_at": "2026-12-31T02:48:39.032869+00:00",
+  "generated_at": "2027-01-01T02:52:37.842650+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2026-12-31",
-      "article_count": 24,
-      "game_count": 13,
-      "untagged_count": 9,
-      "digest": "当日游民星空发布24条新闻，涉及13款游戏，整体内容围绕游戏版本更新、版本推广、销量表现、发售动态及平台内容变动等展开，涉及游戏涵盖民间PC移植、破解优化、新品发行、Steam榜单突破、MOD更新、DLC下架、会员福利等多类动态，整体信息密集，覆盖了多元游戏场景。",
+      "date": "2027-01-01",
+      "article_count": 30,
+      "game_count": 10,
+      "untagged_count": 16,
+      "digest": "2027年1月1日游戏资讯聚焦于《给他爱6》的持续热度，该作斩获393个年度游戏奖项，销量超越《上古卷轴5》与《巫师3》，并引发英国议会关注。此外，《收获日3》在Epic免费领取，《异于天堂》公布预载日期，《黑神话悟空》跻身豆瓣游戏TOP250。",
       "digest_source": "llm",
-      "input_hash": "8c1827ca2b1a36c9",
+      "input_hash": "0a8ad2c4b7f0e031",
       "game_digests": [
         {
           "name": "给他爱6",
-          "count": 2,
-          "summary": "PS5破解QSSR黑科技推出，提供8档输入分辨率自由切换，支持最高4K输出及画面锐度调节",
+          "count": 4,
+          "summary": "《给他爱6》斩获393个年度游戏奖项，销量超越《上古卷轴5》和《巫师3》，引发英国议会关注。",
           "summary_source": "llm"
         },
         {
-          "name": "蟹蟹寻宝奇遇",
+          "name": "收获日3",
           "count": 2,
-          "summary": "Epic神秘游戏喜加一，免费领取该游戏",
+          "summary": "Epic游戏商城开放《收获日3》免费领取，这是商城最后一款神秘游戏。",
           "summary_source": "llm"
         },
         {
-          "name": "GTA",
+          "name": "OD",
           "count": 1,
-          "summary": "初代迎来3D版，引入系列后续三部作品中的汽车、摩托车及角色皮肤，时隔近30年焕然一新",
+          "summary": "小岛秀夫公布《OD》进展，称今年将迎关键阶段，谍战动作新作《PHYSINT》同步开发。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "光环",
+          "count": 1,
+          "summary": "动视接手后的《光环》公布首批玩法细节，将保留核心战斗特色并鼓励不同战术打法。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "尼尔：机械纪元",
+          "count": 1,
+          "summary": "《尼尔：机械纪元》推出路径追踪MOD，2B等角色的头发模型由数万根独立发丝组成。",
           "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 1,
-          "summary": "如龙组新作已偷跑，提前半月玩上，该游戏原计划2027年1月15日发售，部分国家零售商已提前数周摆上货架",
+          "summary": "如龙组新作《异于天堂》不到50GB，PS5标准版将于1月13日开放预载。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "给他爱",
+          "count": 1,
+          "summary": "前R星开发者爆料称发行商花钱黑自己，导致舆论风波并带动了游戏销量。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "辐射3重制版",
+          "count": 1,
+          "summary": "微软或于今年夏季推出《辐射3重制版》，配合《辐射》真人剧第三季宣传。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "鬼武者",
+          "count": 1,
+          "summary": "《鬼武者》被玩家盘点为年度最大失望，甚至超过了《使命召唤23》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "黑神话悟空",
+          "count": 1,
+          "summary": "《黑神话悟空》跻身豆瓣游戏TOP250前50名。",
+          "summary_source": "llm"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "article_count": 127,
+      "game_count": 40,
+      "untagged_count": 57,
+      "digest": "12月31日游戏行业资讯聚焦于《给他爱6》的恋爱系统争议与演员风波，以及《异于天堂》PS5试玩版评分低迷和画面滤镜引发的讨论。此外，《影之刃零》与《红色沙漠》在Steam年度榜单表现亮眼，而《鸣潮》则发布了新角色实机演示。",
+      "digest_source": "llm",
+      "input_hash": "b0b9126dff8df381",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 19,
+          "summary": "R星在《给他爱6》更新中悄悄调整了露西亚与杰森的恋爱系统，大幅提高维持感情难度，引发玩家热议；演员迈克尔·加·怀特因称玩游戏浪费时间被喷后发文澄清。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "异于天堂",
+          "count": 5,
+          "summary": "如龙工作室新作《异于天堂》PS5试玩版评分惨淡，综合评分仅3.59分，且因大量偷跑照片曝光及被指画面滤镜不如十年前的游戏而备受争议。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
-          "count": 1,
-          "summary": "Steam官方认证卖爆，跻身2026年度新品白金榜，位列全年收入最高的12款新作",
+          "count": 3,
+          "summary": "国产动作游戏《影之刃零》在Steam冬促坚持原价仍大卖，成功入选Steam年度新品白金榜，跻身全年收入最高的12款新作之列。",
           "summary_source": "llm"
         },
         {
-          "name": "最终幻想7：重生",
-          "count": 1,
-          "summary": "MOD将支持多人联机，最多9人同行，可沿用原版存档，与好友分头探索，Boss难度随参战人数调整",
+          "name": "蟹蟹寻宝奇遇",
+          "count": 3,
+          "summary": "Epic商城开启《蟹蟹寻宝奇遇》免费领取活动，限时两小时，引发玩家抢领。",
           "summary_source": "llm"
         },
         {
-          "name": "毒液",
-          "count": 1,
-          "summary": "失眠组情报汇总，最快27年发售，项目因毒液配音演员去世而开发，但该说法后遭质疑",
+          "name": "最终幻想7",
+          "count": 2,
+          "summary": "《最终幻想7》总监滨口直树坦言做了12年该系列，并透露希望完结重制三部曲后再做一款RPG。",
           "summary_source": "llm"
         },
         {
-          "name": "潜水员戴夫",
-          "count": 1,
-          "summary": "两款DLC今晚永久下架，哥斯拉免费领，Xbox港服联动内容包折后约6元人民币",
-          "summary_source": "llm"
-        },
-        {
-          "name": "潜行者2",
-          "count": 1,
-          "summary": "突发神秘预告，疑暗示2027年出新DLC，采用与去年首次暗示资料片时如出一辙的预热方式",
+          "name": "最终幻想7重制",
+          "count": 2,
+          "summary": "《最终幻想7重制》终章引入全新职业系统，角色外观随职业改变，且销量已破900万份。",
           "summary_source": "llm"
         },
         {
           "name": "红色沙漠",
-          "count": 1,
-          "summary": "Steam收入表现惊人，跻身2026年度Best of榜单前12，Pearl Abyss旗下开放世界动作游戏表现亮眼，进入年度新品白金档与年度畅销游戏白金档",
+          "count": 2,
+          "summary": "Pearl Abyss旗下开放世界动作游戏《红色沙漠》在Steam年度榜单中表现亮眼，成功跻身年度新品收入白金档及年度畅销游戏白金档。",
           "summary_source": "llm"
         },
         {
-          "name": "羊蹄山之魂 奇谭模式",
-          "count": 1,
-          "summary": "索尼PS+1月会免公布，该模式领衔，为不同喜好的玩家提供丰富选择",
+          "name": "鸣潮",
+          "count": 2,
+          "summary": "库洛新作《不完全燃烧》宣布技术性测试结束，且官方宣布该游戏角色不抽卡，主卖外观；同时TGA放出《鸣潮》新角色哀莫西什实机演示。",
           "summary_source": "llm"
         },
         {
-          "name": "行尸走肉",
+          "name": "007黄金眼",
           "count": 1,
-          "summary": "游戏终极版曝光，完成分级R18+限制级，送审作品沿用2019年最终版名称",
+          "summary": "AI技术成功为1997年的N64原版《007黄金眼》画面进行翻新，连邦德的手表也得到了更新。",
           "summary_source": "llm"
         },
         {
-          "name": "马里奥",
+          "name": "FGO",
           "count": 1,
-          "summary": "曝任天堂发布会要来了，明年公布3D《马里奥》新作，第三方情报尚不确定直面会形式",
+          "summary": "索尼《FGO》成功移植至PS5平台，支持本地游玩，最高可达4K分辨率和41帧。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "GTA",
+          "count": 1,
+          "summary": "AI技术让《GTA》初代迎来3D版，时隔近30年焕然一新，引入了后续三部作品中的汽车、摩托车及角色皮肤。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "堕落之主2",
+          "count": 1,
+          "summary": "开发商CI Games创始人承诺，在公司新一轮融资期限内不会出售任何所持股份。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "大镖客2",
+          "count": 1,
+          "summary": "PS4平台可免费使用插帧插件运行《大镖客2》，实现110帧运行，但实际操作手感仍接近36帧。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "女神异闻录",
+          "count": 1,
+          "summary": "《女神异闻录》登上B站跨年晚会，希林娜依·高演唱了《Life Will Change》。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "妖骰奇谭",
+          "count": 1,
+          "summary": "西游题材骰子构筑肉鸽游戏《妖骰奇谭》在Steam平台开放Playtest申请。",
           "summary_source": "llm"
         }
       ]
@@ -897,107 +980,6 @@
           "name": "Project G.G.",
           "count": 1,
           "summary": "白金工作室《Project G.G.》暂停开发！公布六年后停摆",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-22",
-      "article_count": 150,
-      "game_count": 61,
-      "untagged_count": 59,
-      "digest": "今日游戏资讯聚焦于《给他爱6》的火爆表现，其首日六成PS5用户游玩且平均时长超8小时，甚至救活了PS Portal掌机。同时，《塞尔达传说》真人电影加侬多夫造型引发争议，索尼发布中文预告；如龙新作《异于天堂》因品质问题遭玩家批评；Epic今日免费赠送《我在地府打麻将》；《复联5》剧情被指神似《任天堂明星大乱斗》；顽皮狗公布员工最爱游戏名单，《影之刃零》上榜；卡普空《识质存在》与日清联动引发争议；IO Interactive透露《007》续作细节；R星解释《GTA4》主角回归机制；Snowcastle公布《Swords & Slippers》实机演示。",
-      "digest_source": "llm",
-      "input_hash": "55c77a176abc3b1f",
-      "game_digests": [
-        {
-          "name": "给他爱6",
-          "count": 17,
-          "summary": "Circana数据显示首日超六成PS5用户游玩，平均时长超8小时，甚至有玩家因体验过本作再玩《荒野大镖客2》而感到昼夜循环不适应，PS Portal远程游玩体验也获好评。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说",
-          "count": 3,
-          "summary": "索尼官方发布真人电影中文预告，加侬多夫造型因“太像普通大叔”引发玩家争议，IGN日本年度榜单中《塞尔达传说：时之笛》重制版位列第三。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异于天堂",
-          "count": 3,
-          "summary": "如龙新作《异于天堂》体验版引发争议，日本玩家批评其滤镜阴间、战斗别扭且配音糟糕，呼吁名越稔洋回归；官方宣布将于2027年1月15日发售，并公布新特典领取方法。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "我在地府打麻将",
-          "count": 3,
-          "summary": "Epic游戏商城今日开启神秘游戏免费领取活动，仅限当天有效，玩家可免费获取《我在地府打麻将》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达",
-          "count": 2,
-          "summary": "《塞尔达》真人电影与游戏角色对比 你满意吗？；IGN日本年度游戏排名出炉！《塞尔达》新作仅第三。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "复联5",
-          "count": 2,
-          "summary": "《复仇者联盟5：毁灭之日》剧情结构被指神似《任天堂明星大乱斗X》的“亚空间使者”，结尾也让人联想到《任天堂明星大乱斗 特别版》的“灯火之星”。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 2,
-          "summary": "顽皮狗公布员工最喜爱的2026年游戏名单，《影之刃零》与《给他爱6》、《生化危机9：安魂曲》等一同入选，助理测试员盛赞其远超预期。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "明末：渊虚之羽",
-          "count": 2,
-          "summary": "官方借冬至节气发文与玩家互动，开启一轮游戏激活码抽奖活动，并邀请玩家猜测游戏中哪把武器的名字最有冬至氛围。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化危机9：安魂曲",
-          "count": 2,
-          "summary": "卡普空发布节日短片，里昂配音演员尼克·阿波斯托利德斯给玩家创作的段子打分，后空翻逃避烦恼的段子以9.2分夺冠；制作人透露游戏可能还有聚焦艾达王的DLC。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "白银之城",
-          "count": 2,
-          "summary": "该作在PS5日服商店销量超越《给他爱6》位列第二，首个外媒评测出炉评分喜人，剧情被评价为出色。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "致命躯壳2",
-          "count": 2,
-          "summary": "发行商宣布全球销量突破100万份，约为前作的6倍，开发商预计将于2027年初推出下一次大型更新。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "识质存在",
-          "count": 2,
-          "summary": "卡普空宣布与日清合味道联动，角色戴安娜穿上杯面玩偶服，日清对此表示“非常抱歉”，卡普空则称赞这身打扮很时尚。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "007",
-          "count": 1,
-          "summary": "IO Interactive首席执行官透露续作将延续前作伏笔，继续讲述邦德成长故事，剧情独立于罗伯特·帕丁森主演的007新电影。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "GTA4",
-          "count": 1,
-          "summary": "R星北方工作室联合负责人解释了《GTA4》主角回归机制，称玩家通过经营杰森与露西亚的感情会影响《给他爱6》的结局。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Swords & Slippers",
-          "count": 1,
-          "summary": "童话题材动作游戏《Swords & Slippers》首次曝光18分钟实机演示，展示了完整的一局游戏流程。",
           "summary_source": "llm"
         }
       ]
