@@ -1,153 +1,236 @@
 {
-  "generated_at": "2027-01-01T02:52:37.842650+00:00",
+  "generated_at": "2027-01-02T02:46:05.778284+00:00",
   "source": "游民星空",
   "window_days": 10,
   "top_n": 15,
   "items": [
     {
-      "date": "2027-01-01",
-      "article_count": 30,
-      "game_count": 10,
-      "untagged_count": 16,
-      "digest": "2027年1月1日游戏资讯聚焦于《给他爱6》的持续热度，该作斩获393个年度游戏奖项，销量超越《上古卷轴5》与《巫师3》，并引发英国议会关注。此外，《收获日3》在Epic免费领取，《异于天堂》公布预载日期，《黑神话悟空》跻身豆瓣游戏TOP250。",
-      "digest_source": "llm",
-      "input_hash": "0a8ad2c4b7f0e031",
+      "date": "2027-01-02",
+      "article_count": 17,
+      "game_count": 7,
+      "untagged_count": 8,
+      "digest": "1月2日 游民星空 共 17 条新闻，涉及 7 款游戏。报道最集中的是《给他爱6》（3 条）、《GTA6》（1 条）、《仙剑奇侠传三问情篇》（1 条）。另有 8 条未指向具体游戏的行业或平台资讯。另外还有《传说》（1 条）、《十三机兵防卫圈》（1 条）、《复联5》（1 条）也有报道。",
+      "digest_source": "rules",
+      "input_hash": "47a281ff565e19e5",
       "game_digests": [
         {
           "name": "给他爱6",
+          "count": 3,
+          "summary": "太恐怖！《给他爱6》“红浩克”早期造型曝光；《给他爱6》男主演员晒童年照！太像游戏里的儿子；耗时4年还原《给他爱6》地图！玩家发现大量秘密。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "GTA6",
+          "count": 1,
+          "summary": "《GTA6》PC新盗版性能惊人！不开帧生成也能跑4K。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "仙剑奇侠传三问情篇",
+          "count": 1,
+          "summary": "《仙剑奇侠传三问情篇》新品来了！丰富特典 再续前缘。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "传说",
+          "count": 1,
+          "summary": "万代南梦宫《传说》完全新作确认！这次不是重制版。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "十三机兵防卫圈",
+          "count": 1,
+          "summary": "香草社《十三机兵防卫圈》也被移植PC！支持4K60帧。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "复联5",
+          "count": 1,
+          "summary": "《复联5》导演承认：Epic老大为剧情出谋划策。",
+          "summary_source": "rules"
+        },
+        {
+          "name": "银河战士",
+          "count": 1,
+          "summary": "任天堂《银河战士》新作封面曝光！独占登陆NS2。",
+          "summary_source": "rules"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "article_count": 140,
+      "game_count": 47,
+      "untagged_count": 61,
+      "digest": "2027年1月1日游戏资讯聚焦于《给他爱6》的持续热度，其泄露者逍遥法外、销量预估及Mod开发引发大量报道；同时《影之刃零》因PS5版Mod支持120帧及官方回应DLC催促引发关注；网易《无限大》公布新情报并定档1月15日；此外《收获日3》在Epic免费领取，《洛奇英雄传》官宣中配及测试开启，《昭和米国物语》确认10月28日发售。",
+      "digest_source": "llm",
+      "input_hash": "d4c68ec0e3e3423e",
+      "game_digests": [
+        {
+          "name": "给他爱6",
+          "count": 19,
+          "summary": "泄露者葱哥至今未落网逍遥法外4个月，游戏销量估达6500万份，Mod曝光支持84种义体植入物，再获447项年度游戏大奖。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "影之刃零",
+          "count": 7,
+          "summary": "PS5版迎民间Mod最高可达120帧，官方发文回应玩家催爆DLC，M站用户评分年度前10位列第九。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "无限大",
           "count": 4,
-          "summary": "《给他爱6》斩获393个年度游戏奖项，销量超越《上古卷轴5》和《巫师3》，引发英国议会关注。",
+          "summary": "网易《无限大》新情报官宣大雷御姐黑丝超短裙，将于2027年1月15日正式推出，攻入日本占领秋叶原。",
           "summary_source": "llm"
         },
         {
           "name": "收获日3",
           "count": 2,
-          "summary": "Epic游戏商城开放《收获日3》免费领取，这是商城最后一款神秘游戏。",
+          "summary": "Epic神秘游戏喜加一，《收获日3》免费领。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "昭和米国物语",
+          "count": 2,
+          "summary": "制作人希望它帮你记住2027，官方发新图重申今年10月28日发售送上新年祝福。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "洛奇英雄传",
+          "count": 2,
+          "summary": "PS5试玩版页面上线支持PS5Pro强化，官宣中配预载时间公布OBT测试将于1月7日正式开启。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "给他爱",
+          "count": 2,
+          "summary": "3D打印机竟能玩《给他爱》三部曲最高可达40帧，前R星开发者爆料发行商花钱黑自己。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "识质存在",
+          "count": 2,
+          "summary": "机器小女孩算人吗？卡普空总监给出答案，承认参考了《金刚狼3》等电影。",
           "summary_source": "llm"
         },
         {
           "name": "OD",
           "count": 1,
-          "summary": "小岛秀夫公布《OD》进展，称今年将迎关键阶段，谍战动作新作《PHYSINT》同步开发。",
+          "summary": "小岛秀夫新年公布《OD》进展今年将迎关键阶段。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "上古卷轴4",
+          "count": 1,
+          "summary": "历时15年《上古卷轴4》民间重制定档。",
+          "summary_source": "llm"
+        },
+        {
+          "name": "五等分的新娘",
+          "count": 1,
+          "summary": "新游官宣登陆PC手机五姐妹回归。",
           "summary_source": "llm"
         },
         {
           "name": "光环",
           "count": 1,
-          "summary": "动视接手后的《光环》公布首批玩法细节，将保留核心战斗特色并鼓励不同战术打法。",
+          "summary": "动视接手后的《光环》来了首批玩法细节曝光。",
           "summary_source": "llm"
         },
         {
-          "name": "尼尔：机械纪元",
+          "name": "剑星",
           "count": 1,
-          "summary": "《尼尔：机械纪元》推出路径追踪MOD，2B等角色的头发模型由数万根独立发丝组成。",
+          "summary": "玩家吐槽《剑星》拐角偷袭怪这设计到底满足了谁。",
           "summary_source": "llm"
         },
         {
-          "name": "异于天堂",
+          "name": "勇者斗恶龙12",
           "count": 1,
-          "summary": "如龙组新作《异于天堂》不到50GB，PS5标准版将于1月13日开放预载。",
+          "summary": "《勇者斗恶龙12》堀井雄二喊话玩家期待今年有戏。",
           "summary_source": "llm"
         },
         {
-          "name": "给他爱",
+          "name": "半条命3",
           "count": 1,
-          "summary": "前R星开发者爆料称发行商花钱黑自己，导致舆论风波并带动了游戏销量。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "辐射3重制版",
-          "count": 1,
-          "summary": "微软或于今年夏季推出《辐射3重制版》，配合《辐射》真人剧第三季宣传。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "鬼武者",
-          "count": 1,
-          "summary": "《鬼武者》被玩家盘点为年度最大失望，甚至超过了《使命召唤23》。",
-          "summary_source": "llm"
-        },
-        {
-          "name": "黑神话悟空",
-          "count": 1,
-          "summary": "《黑神话悟空》跻身豆瓣游戏TOP250前50名。",
+          "summary": "Steam发新年快乐玩家少废话我要玩《半条命3》。",
           "summary_source": "llm"
         }
       ]
     },
     {
       "date": "2026-12-31",
-      "article_count": 127,
-      "game_count": 40,
-      "untagged_count": 57,
-      "digest": "12月31日游戏行业资讯聚焦于《给他爱6》的恋爱系统争议与演员风波，以及《异于天堂》PS5试玩版评分低迷和画面滤镜引发的讨论。此外，《影之刃零》与《红色沙漠》在Steam年度榜单表现亮眼，而《鸣潮》则发布了新角色实机演示。",
+      "article_count": 123,
+      "game_count": 39,
+      "untagged_count": 55,
+      "digest": "2026年12月31日游戏行业资讯丰富，R星《给他爱6》因恋爱系统调整及演员言论引发热议，如龙工作室新作《异于天堂》试玩版评分低迷且画面遭批，国产游戏《影之刃零》与《红色沙漠》表现亮眼，分别入选Steam年度新品白金榜及登顶新游收入榜，此外《鸣潮》新角色实机曝光，多款经典老游戏迎来AI翻新。",
       "digest_source": "llm",
-      "input_hash": "b0b9126dff8df381",
+      "input_hash": "f6e500eb33c3f5e0",
       "game_digests": [
         {
           "name": "给他爱6",
-          "count": 19,
-          "summary": "R星在《给他爱6》更新中悄悄调整了露西亚与杰森的恋爱系统，大幅提高维持感情难度，引发玩家热议；演员迈克尔·加·怀特因称玩游戏浪费时间被喷后发文澄清。",
+          "count": 18,
+          "summary": "玩家批评游戏中的钓鱼机制只能放生过于无聊，认为玩法设计存在开倒车嫌疑。",
           "summary_source": "llm"
         },
         {
           "name": "异于天堂",
           "count": 5,
-          "summary": "如龙工作室新作《异于天堂》PS5试玩版评分惨淡，综合评分仅3.59分，且因大量偷跑照片曝光及被指画面滤镜不如十年前的游戏而备受争议。",
+          "summary": "玩家吐槽游戏画面使用了“屎绿滤镜”，认为不如十年前的游戏，并对比了如龙系列的水面反射效果。",
           "summary_source": "llm"
         },
         {
           "name": "影之刃零",
           "count": 3,
-          "summary": "国产动作游戏《影之刃零》在Steam冬促坚持原价仍大卖，成功入选Steam年度新品白金榜，跻身全年收入最高的12款新作之列。",
+          "summary": "3D美术师透露使用AI创作，虽然成品令人惊艳，但在规格和规范上仍未达到实际项目标准。",
           "summary_source": "llm"
         },
         {
           "name": "蟹蟹寻宝奇遇",
           "count": 3,
-          "summary": "Epic商城开启《蟹蟹寻宝奇遇》免费领取活动，限时两小时，引发玩家抢领。",
+          "summary": "Epic平台开启免费领取活动，玩家需在两小时内完成领取。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想7",
           "count": 2,
-          "summary": "《最终幻想7》总监滨口直树坦言做了12年该系列，并透露希望完结重制三部曲后再做一款RPG。",
+          "summary": "设计师野村哲也坦言，自己一直不喜欢奇幻作品中轻易让已故角色复活的做法，并为此被网暴十多年。",
           "summary_source": "llm"
         },
         {
           "name": "最终幻想7重制",
           "count": 2,
-          "summary": "《最终幻想7重制》终章引入全新职业系统，角色外观随职业改变，且销量已破900万份。",
+          "summary": "游戏在Steam平台以85%的折扣力度发售，销量突破900万份，有玩家质疑此举意在带动后续作品销量。",
           "summary_source": "llm"
         },
         {
           "name": "红色沙漠",
           "count": 2,
-          "summary": "Pearl Abyss旗下开放世界动作游戏《红色沙漠》在Steam年度榜单中表现亮眼，成功跻身年度新品收入白金档及年度畅销游戏白金档。",
+          "summary": "该作在Steam年度“Best of”榜单中进入年度新品收入白金档。",
           "summary_source": "llm"
         },
         {
           "name": "鸣潮",
           "count": 2,
-          "summary": "库洛新作《不完全燃烧》宣布技术性测试结束，且官方宣布该游戏角色不抽卡，主卖外观；同时TGA放出《鸣潮》新角色哀莫西什实机演示。",
+          "summary": "TGA官方放出新共鸣者哀莫西什实机演示，该角色将在4.1版本登场。",
           "summary_source": "llm"
         },
         {
           "name": "007黄金眼",
           "count": 1,
-          "summary": "AI技术成功为1997年的N64原版《007黄金眼》画面进行翻新，连邦德的手表也得到了更新。",
+          "summary": "AI技术对1997年N64原版ROM进行翻新，画面焕然一新，连邦德的经典手表也得到了翻新。",
           "summary_source": "llm"
         },
         {
           "name": "FGO",
           "count": 1,
-          "summary": "索尼《FGO》成功移植至PS5平台，支持本地游玩，最高可达4K分辨率和41帧。",
+          "summary": "索尼《FGO》被移植至PS5，支持本地召唤和挑战任务，最高可达4K分辨率和41帧。",
           "summary_source": "llm"
         },
         {
           "name": "GTA",
           "count": 1,
-          "summary": "AI技术让《GTA》初代迎来3D版，时隔近30年焕然一新，引入了后续三部作品中的汽车、摩托车及角色皮肤。",
+          "summary": "《GTA》初代迎来3D版翻新，引入了系列后续三部作品中的汽车、摩托车及角色皮肤。",
           "summary_source": "llm"
         },
         {
@@ -159,13 +242,13 @@
         {
           "name": "大镖客2",
           "count": 1,
-          "summary": "PS4平台可免费使用插帧插件运行《大镖客2》，实现110帧运行，但实际操作手感仍接近36帧。",
+          "summary": "PS4平台通过免费插帧插件实现110帧运行，但实际操作手感仍接近36帧，且存在额外输入延迟。",
           "summary_source": "llm"
         },
         {
           "name": "女神异闻录",
           "count": 1,
-          "summary": "《女神异闻录》登上B站跨年晚会，希林娜依·高演唱了《Life Will Change》。",
+          "summary": "《女神异闻录5》经典战歌《Life Will Change》在哔哩哔哩跨年晚会上被希林娜依·高演唱。",
           "summary_source": "llm"
         },
         {
@@ -879,107 +962,6 @@
           "name": "仁王3",
           "count": 1,
           "summary": "游民专访《仁王3》制作人柴田刚平及导演团队，感谢玩家们十年以来的支持。",
-          "summary_source": "llm"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-23",
-      "article_count": 133,
-      "game_count": 54,
-      "untagged_count": 37,
-      "digest": "当日游民星空共发布133条新闻，涉及游戏54款，未指向具体游戏37条。整体围绕多款游戏的发售、更新、争议及内容动态展开，涉及《给他爱6》《塞尔达》《影之刃零》《塞尔达传说》《抓抓地牢》《生化危机9》《古墓丽影》《巫师4》《异于天堂》《生化9》《神鬼寓言》《007 初露锋芒》《33远征队》《COD2027》等，游戏动态集中在发售、内容更新、预售热度与争议等层面，部分游戏存在发售延期、预售抢购及开发停滞等情况。",
-      "digest_source": "llm",
-      "input_hash": "1e18dc309c337113",
-      "game_digests": [
-        {
-          "name": "给他爱6",
-          "count": 12,
-          "summary": "全面超越《大镖客2》？对比细节曝光",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达",
-          "count": 10,
-          "summary": "\"《塞尔达》电影加侬怎么选了黑人?\"网友反驳",
-          "summary_source": "llm"
-        },
-        {
-          "name": "影之刃零",
-          "count": 8,
-          "summary": "官方旗舰店开业上新！多款吸睛新品公",
-          "summary_source": "llm"
-        },
-        {
-          "name": "塞尔达传说",
-          "count": 7,
-          "summary": "真人电影采用原创剧情！大量细节公开",
-          "summary_source": "llm"
-        },
-        {
-          "name": "抓抓地牢",
-          "count": 3,
-          "summary": "Epic神秘游戏喜加一！免费领",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化危机9",
-          "count": 3,
-          "summary": "DLC预购开启！Steam国区仅50元",
-          "summary_source": "llm"
-        },
-        {
-          "name": "古墓丽影",
-          "count": 2,
-          "summary": "新10分钟实机公布！全新关卡首曝",
-          "summary_source": "llm"
-        },
-        {
-          "name": "巫师4",
-          "count": 2,
-          "summary": "曝要效仿漫威多元宇宙！接上前作不同结局",
-          "summary_source": "llm"
-        },
-        {
-          "name": "异于天堂",
-          "count": 2,
-          "summary": "如龙《异于天堂》晒庆功照！评分低玩家却觉得好玩",
-          "summary_source": "llm"
-        },
-        {
-          "name": "生化9",
-          "count": 2,
-          "summary": "《生化9》《鬼泣》联动：里昂穿但丁皮肤 手斧换魔剑；《生化9》DLC换新人当主角！里昂被弃用：原因曝光。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "神鬼寓言",
-          "count": 2,
-          "summary": "《神鬼寓言》出轨代价惨重！离婚要分走一半家产；《神鬼寓言》可同时与多人结婚 生孩子有数量上限。",
-          "summary_source": "rules"
-        },
-        {
-          "name": "007 初露锋芒",
-          "count": 1,
-          "summary": "IGN 9分《007 初露锋芒》官方承认：给他爱6跳票帮大忙了",
-          "summary_source": "llm"
-        },
-        {
-          "name": "33远征队",
-          "count": 1,
-          "summary": "曝有新消息！新动向爆料 挑战机能极限",
-          "summary_source": "llm"
-        },
-        {
-          "name": "COD2027",
-          "count": 1,
-          "summary": "《COD2027》首次泄露：现代战争题材 人均武术大师",
-          "summary_source": "llm"
-        },
-        {
-          "name": "Project G.G.",
-          "count": 1,
-          "summary": "白金工作室《Project G.G.》暂停开发！公布六年后停摆",
           "summary_source": "llm"
         }
       ]
